@@ -83,8 +83,8 @@
    "high": 13,
    "low": 0.03,
    "mid": 0.25,
-   "usd": 0.13,
-   "usdFoil": 0.29
+   "usd": 0.14,
+   "usdFoil": 0.27
   }
  },
  "69bc5bc6d308c64675ca86ba": {
@@ -105,8 +105,8 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.1,
-   "usdFoil": 0.19
+   "usd": 0.09,
+   "usdFoil": 0.18
   }
  },
  "69bc5bc6d308c64675ca86bb": {
@@ -147,7 +147,7 @@
   "tcg": {
    "high": 15.8,
    "low": 0.05,
-   "mid": 0.24,
+   "mid": 0.23,
    "usd": 0.11
   }
  },
@@ -165,7 +165,7 @@
    "trendFoil": 2.78
   },
   "tcg": {
-   "usdFoil": 2.32
+   "usdFoil": 2.33
   }
  },
  "69bc5bc7d308c64675ca86be": {
@@ -186,8 +186,8 @@
    "high": 15,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.12,
-   "usdFoil": 0.27
+   "usd": 0.11,
+   "usdFoil": 0.28
   }
  },
  "69bc5bc7d308c64675ca86bf": {
@@ -208,7 +208,7 @@
    "high": 4.99,
    "low": 0.03,
    "mid": 0.25,
-   "usd": 0.17,
+   "usd": 0.18,
    "usdFoil": 0.55
   }
  },
@@ -252,7 +252,7 @@
    "high": 15,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.08,
+   "usd": 0.09,
    "usdFoil": 0.19
   }
  },
@@ -273,9 +273,9 @@
   "tcg": {
    "high": 3,
    "low": 0.4,
-   "mid": 0.69,
-   "usd": 0.58,
-   "usdFoil": 5.29
+   "mid": 0.66,
+   "usd": 0.6,
+   "usdFoil": 5.05
   }
  },
  "69bc5bc7d308c64675ca86c3": {
@@ -296,7 +296,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.16,
+   "usd": 0.15,
    "usdFoil": 0.23
   }
  },
@@ -341,7 +341,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.09,
-   "usdFoil": 0.23
+   "usdFoil": 0.22
   }
  },
  "69bc5bc7d308c64675ca86c6": {
@@ -363,7 +363,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.09,
-   "usdFoil": 0.17
+   "usdFoil": 0.16
   }
  },
  "69bc5bc7d308c64675ca86c7": {
@@ -384,7 +384,7 @@
    "high": 20.19,
    "low": 0.01,
    "mid": 0.23,
-   "usd": 0.15,
+   "usd": 0.16,
    "usdFoil": 0.34
   }
  },
@@ -406,8 +406,8 @@
    "high": 3.01,
    "low": 0.03,
    "mid": 0.25,
-   "usd": 0.15,
-   "usdFoil": 0.47
+   "usd": 0.14,
+   "usdFoil": 0.49
   }
  },
  "69bc5bc7d308c64675ca86c9": {
@@ -494,8 +494,8 @@
    "high": 10,
    "low": 0.2,
    "mid": 0.35,
-   "usd": 0.27,
-   "usdFoil": 1.64
+   "usd": 0.31,
+   "usdFoil": 1.62
   }
  },
  "69bc5bc7d308c64675ca86cd": {
@@ -517,7 +517,7 @@
    "low": 0.05,
    "mid": 0.24,
    "usd": 0.13,
-   "usdFoil": 0.26
+   "usdFoil": 0.24
   }
  },
  "69bc5bc7d308c64675ca86ce": {
@@ -538,7 +538,7 @@
    "high": 6.49,
    "low": 0.1,
    "mid": 0.25,
-   "usd": 0.2,
+   "usd": 0.21,
    "usdFoil": 0.44
   }
  },
@@ -573,7 +573,7 @@
    "trendFoil": 0.25
   },
   "tcg": {
-   "usdFoil": 0.31
+   "usdFoil": 0.34
   }
  },
  "69bc5bc8d308c64675ca86d1": {
@@ -590,7 +590,7 @@
    "trendFoil": 0.93
   },
   "tcg": {
-   "usdFoil": 0.75
+   "usdFoil": 0.74
   }
  },
  "69bc5bc8d308c64675ca86d2": {
@@ -607,7 +607,7 @@
    "trendFoil": 4.01
   },
   "tcg": {
-   "usdFoil": 2.31
+   "usdFoil": 2.44
   }
  },
  "69bc5bc8d308c64675ca86d3": {
@@ -624,7 +624,7 @@
    "trendFoil": 0.32
   },
   "tcg": {
-   "usdFoil": 0.25
+   "usdFoil": 0.24
   }
  },
  "69bc5bc8d308c64675ca86d4": {
@@ -641,7 +641,7 @@
    "trendFoil": 15.48
   },
   "tcg": {
-   "usdFoil": 18.86
+   "usdFoil": 17.94
   }
  },
  "69bc5bc8d308c64675ca86d5": {
@@ -675,7 +675,7 @@
    "trendFoil": 3.02
   },
   "tcg": {
-   "usdFoil": 1.61
+   "usdFoil": 1.6
   }
  },
  "69bc5bc8d308c64675ca86d7": {
@@ -743,7 +743,7 @@
    "trendFoil": 0.21
   },
   "tcg": {
-   "usdFoil": 0.2
+   "usdFoil": 0.24
   }
  },
  "69bc5bc8d308c64675ca86db": {
@@ -760,7 +760,7 @@
    "trendFoil": 0.41
   },
   "tcg": {
-   "usdFoil": 0.4
+   "usdFoil": 0.43
   }
  },
  "69bc5bc8d308c64675ca86dc": {
@@ -777,7 +777,7 @@
    "trendFoil": 0.32
   },
   "tcg": {
-   "usdFoil": 0.29
+   "usdFoil": 0.32
   }
  },
  "69bc5bc8d308c64675ca86dd": {
@@ -794,7 +794,7 @@
    "trendFoil": 6.31
   },
   "tcg": {
-   "usdFoil": 10.84
+   "usdFoil": 10.69
   }
  },
  "69bc5bc8d308c64675ca86de": {
@@ -811,7 +811,7 @@
    "trendFoil": 13.37
   },
   "tcg": {
-   "usdFoil": 14.02
+   "usdFoil": 14.12
   }
  },
  "69bc5bc8d308c64675ca86df": {
@@ -828,7 +828,7 @@
    "trendFoil": 44.93
   },
   "tcg": {
-   "usdFoil": 56.65
+   "usdFoil": 56.68
   }
  },
  "69bc5bc8d308c64675ca86e0": {
@@ -845,7 +845,7 @@
    "trendFoil": 49.63
   },
   "tcg": {
-   "usdFoil": 60.94
+   "usdFoil": 60.95
   }
  },
  "69bc5bc8d308c64675ca86e1": {
@@ -862,7 +862,7 @@
    "trendFoil": 15.06
   },
   "tcg": {
-   "usdFoil": 14.89
+   "usdFoil": 14.64
   }
  },
  "69bc5bc8d308c64675ca86e2": {
@@ -933,7 +933,7 @@
    "trendFoil": 3.91
   },
   "tcg": {
-   "usdFoil": 4.52
+   "usdFoil": 4.34
   }
  },
  "69bc5bc9d308c64675ca86e6": {
@@ -954,8 +954,8 @@
    "high": 8.6,
    "low": 0.1,
    "mid": 0.49,
-   "usd": 0.35,
-   "usdFoil": 3.05
+   "usd": 0.32,
+   "usdFoil": 3.02
   }
  },
  "69bc5bc9d308c64675ca86e7": {
@@ -976,7 +976,7 @@
    "high": 5,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.1,
+   "usd": 0.13,
    "usdFoil": 0.24
   }
  },
@@ -996,10 +996,10 @@
   },
   "tcg": {
    "high": 504.6,
-   "low": 1.5,
-   "mid": 3,
-   "usd": 2.09,
-   "usdFoil": 6.99
+   "low": 0.75,
+   "mid": 2.99,
+   "usd": 1.87,
+   "usdFoil": 7.15
   }
  },
  "69bc5bc9d308c64675ca86e9": {
@@ -1020,7 +1020,7 @@
    "high": 5,
    "low": 0.05,
    "mid": 0.25,
-   "usd": 0.15,
+   "usd": 0.13,
    "usdFoil": 0.33
   }
  },
@@ -1064,7 +1064,7 @@
    "high": 15,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.15,
+   "usd": 0.16,
    "usdFoil": 0.28
   }
  },
@@ -1239,7 +1239,7 @@
   "tcg": {
    "high": 4.99,
    "low": 0.01,
-   "mid": 0.29,
+   "mid": 0.3,
    "usd": 0.21,
    "usdFoil": 1.6
   }
@@ -1262,7 +1262,7 @@
    "high": 10,
    "low": 0.09,
    "mid": 0.3,
-   "usd": 0.23,
+   "usd": 0.25,
    "usdFoil": 0.66
   }
  },
@@ -1282,10 +1282,10 @@
   },
   "tcg": {
    "high": 10,
-   "low": 0.94,
+   "low": 0.5,
    "mid": 1.5,
-   "usd": 1.09,
-   "usdFoil": 1.82
+   "usd": 1.22,
+   "usdFoil": 1.87
   }
  },
  "69bc5bc9d308c64675ca86f6": {
@@ -1304,9 +1304,9 @@
   },
   "tcg": {
    "high": 3.01,
-   "low": 0.01,
+   "low": 0.02,
    "mid": 0.21,
-   "usd": 0.1,
+   "usd": 0.11,
    "usdFoil": 0.2
   }
  },
@@ -1328,8 +1328,8 @@
    "high": 10,
    "low": 0.35,
    "mid": 1.01,
-   "usd": 1.05,
-   "usdFoil": 2.96
+   "usd": 0.99,
+   "usdFoil": 2.87
   }
  },
  "69bc5bcad308c64675ca86f8": {
@@ -1350,7 +1350,7 @@
    "high": 3.06,
    "low": 0.02,
    "mid": 0.22,
-   "usd": 0.12,
+   "usd": 0.13,
    "usdFoil": 0.29
   }
  },
@@ -1373,7 +1373,7 @@
    "low": 0.01,
    "mid": 0.24,
    "usd": 0.13,
-   "usdFoil": 0.29
+   "usdFoil": 0.3
   }
  },
  "69bc5bcad308c64675ca86fa": {
@@ -1415,9 +1415,9 @@
   "tcg": {
    "high": 30,
    "low": 0.08,
-   "mid": 0.31,
+   "mid": 0.3,
    "usd": 0.2,
-   "usdFoil": 0.87
+   "usdFoil": 0.86
   }
  },
  "69bc5bcad308c64675ca86fc": {
@@ -1456,7 +1456,7 @@
    "trendFoil": 0.56
   },
   "tcg": {
-   "usdFoil": 0.36
+   "usdFoil": 0.38
   }
  },
  "69bc5bcad308c64675ca86fe": {
@@ -1490,7 +1490,7 @@
    "trendFoil": 1.46
   },
   "tcg": {
-   "usdFoil": 2.13
+   "usdFoil": 2.1
   }
  },
  "69bc5bcad308c64675ca8700": {
@@ -1507,7 +1507,7 @@
    "trendFoil": 0.44
   },
   "tcg": {
-   "usdFoil": 0.32
+   "usdFoil": 0.33
   }
  },
  "69bc5bcad308c64675ca8701": {
@@ -1524,7 +1524,7 @@
    "trendFoil": 0.13
   },
   "tcg": {
-   "usdFoil": 0.22
+   "usdFoil": 0.21
   }
  },
  "69bc5bcad308c64675ca8702": {
@@ -1592,7 +1592,7 @@
    "trendFoil": 1.6
   },
   "tcg": {
-   "usdFoil": 1.08
+   "usdFoil": 0.93
   }
  },
  "69bc5bcad308c64675ca8706": {
@@ -1626,7 +1626,7 @@
    "trendFoil": 0.57
   },
   "tcg": {
-   "usdFoil": 0.37
+   "usdFoil": 0.34
   }
  },
  "69bc5bcad308c64675ca8708": {
@@ -1677,7 +1677,7 @@
    "trendFoil": 0.02
   },
   "tcg": {
-   "usdFoil": 0.6
+   "usdFoil": 0.56
   }
  },
  "69bc5bcbd308c64675ca870b": {
@@ -1694,7 +1694,7 @@
    "trendFoil": 1.02
   },
   "tcg": {
-   "usdFoil": 0.5
+   "usdFoil": 0.52
   }
  },
  "69bc5bcbd308c64675ca870c": {
@@ -1728,7 +1728,7 @@
    "trendFoil": 1.51
   },
   "tcg": {
-   "usdFoil": 0.82
+   "usdFoil": 0.78
   }
  },
  "69bc5bcbd308c64675ca870e": {
@@ -1762,7 +1762,7 @@
    "trendFoil": 1.19
   },
   "tcg": {
-   "usdFoil": 0.45
+   "usdFoil": 0.43
   }
  },
  "69bc5bcbd308c64675ca8710": {
@@ -1779,7 +1779,7 @@
    "trendFoil": 18.24
   },
   "tcg": {
-   "usdFoil": 19.16
+   "usdFoil": 18.54
   }
  },
  "69bc5bcbd308c64675ca8711": {
@@ -1796,7 +1796,7 @@
    "trendFoil": 3.44
   },
   "tcg": {
-   "usdFoil": 2.54
+   "usdFoil": 2.48
   }
  },
  "69bc5bcbd308c64675ca8712": {
@@ -1817,7 +1817,7 @@
    "high": 3.08,
    "low": 0.05,
    "mid": 0.25,
-   "usd": 0.16,
+   "usd": 0.17,
    "usdFoil": 0.35
   }
  },
@@ -1905,8 +1905,8 @@
    "high": 5,
    "low": 0.02,
    "mid": 0.25,
-   "usd": 0.16,
-   "usdFoil": 0.42
+   "usd": 0.15,
+   "usdFoil": 0.43
   }
  },
  "69bc5bcbd308c64675ca8717": {
@@ -1948,7 +1948,7 @@
    "high": 14.99,
    "low": 0.05,
    "mid": 0.25,
-   "usd": 0.1,
+   "usd": 0.11,
    "usdFoil": 7.73
   }
  },
@@ -1966,7 +1966,7 @@
    "trendFoil": 3.79
   },
   "tcg": {
-   "usdFoil": 4.01
+   "usdFoil": 3.98
   }
  },
  "69bc5bcbd308c64675ca871a": {
@@ -1987,7 +1987,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.08,
+   "usd": 0.07,
    "usdFoil": 0.23
   }
  },
@@ -2009,7 +2009,7 @@
    "high": 5,
    "low": 0.04,
    "mid": 0.25,
-   "usd": 0.2,
+   "usd": 0.19,
    "usdFoil": 0.43
   }
  },
@@ -2053,8 +2053,8 @@
    "high": 4.99,
    "low": 0.04,
    "mid": 0.25,
-   "usd": 0.2,
-   "usdFoil": 0.77
+   "usd": 0.21,
+   "usdFoil": 0.78
   }
  },
  "69bc5bccd308c64675ca871e": {
@@ -2075,8 +2075,8 @@
    "high": 3.01,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.13,
-   "usdFoil": 0.3
+   "usd": 0.14,
+   "usdFoil": 0.29
   }
  },
  "69bc5bccd308c64675ca871f": {
@@ -2097,8 +2097,8 @@
    "high": 4.5,
    "low": 0.1,
    "mid": 0.3,
-   "usd": 0.26,
-   "usdFoil": 1
+   "usd": 0.27,
+   "usdFoil": 0.97
   }
  },
  "69bc5bccd308c64675ca8720": {
@@ -2119,8 +2119,8 @@
    "high": 5,
    "low": 0.01,
    "mid": 0.25,
-   "usd": 0.16,
-   "usdFoil": 1.21
+   "usd": 0.17,
+   "usdFoil": 1.2
   }
  },
  "69bc5bccd308c64675ca8721": {
@@ -2163,7 +2163,7 @@
    "high": 3.02,
    "low": 0.03,
    "mid": 0.25,
-   "usd": 0.17,
+   "usd": 0.16,
    "usdFoil": 0.34
   }
  },
@@ -2186,7 +2186,7 @@
    "low": 0.04,
    "mid": 0.25,
    "usd": 0.17,
-   "usdFoil": 1.43
+   "usdFoil": 1.42
   }
  },
  "69bc5bccd308c64675ca8724": {
@@ -2252,7 +2252,7 @@
    "low": 0.05,
    "mid": 0.24,
    "usd": 0.15,
-   "usdFoil": 0.26
+   "usdFoil": 0.25
   }
  },
  "69bc5bccd308c64675ca8727": {
@@ -2273,8 +2273,8 @@
    "high": 3.18,
    "low": 0.13,
    "mid": 0.32,
-   "usd": 0.24,
-   "usdFoil": 0.42
+   "usd": 0.26,
+   "usdFoil": 0.41
   }
  },
  "69bc5bccd308c64675ca8728": {
@@ -2294,9 +2294,9 @@
   "tcg": {
    "high": 10,
    "low": 0.25,
-   "mid": 0.6,
-   "usd": 0.48,
-   "usdFoil": 1.79
+   "mid": 0.61,
+   "usd": 0.46,
+   "usdFoil": 1.82
   }
  },
  "69bc5bccd308c64675ca8729": {
@@ -2317,7 +2317,7 @@
    "high": 10,
    "low": 0.2,
    "mid": 0.86,
-   "usd": 0.62,
+   "usd": 0.64,
    "usdFoil": 4.95
   }
  },
@@ -2340,7 +2340,7 @@
    "low": 0.09,
    "mid": 0.25,
    "usd": 0.17,
-   "usdFoil": 0.36
+   "usdFoil": 0.33
   }
  },
  "69bc5bccd308c64675ca872b": {
@@ -2374,7 +2374,7 @@
    "trendFoil": 0.08
   },
   "tcg": {
-   "usdFoil": 0.22
+   "usdFoil": 0.21
   }
  },
  "69bc5bccd308c64675ca872d": {
@@ -2391,7 +2391,7 @@
    "trendFoil": 0.21
   },
   "tcg": {
-   "usdFoil": 0.34
+   "usdFoil": 0.33
   }
  },
  "69bc5bccd308c64675ca872e": {
@@ -2408,7 +2408,7 @@
    "trendFoil": 0.25
   },
   "tcg": {
-   "usdFoil": 0.25
+   "usdFoil": 0.22
   }
  },
  "69bc5bccd308c64675ca872f": {
@@ -2459,7 +2459,7 @@
    "trendFoil": 2.47
   },
   "tcg": {
-   "usdFoil": 2.09
+   "usdFoil": 2.07
   }
  },
  "69bc5bcdd308c64675ca8732": {
@@ -2493,7 +2493,7 @@
    "trendFoil": 0.5
   },
   "tcg": {
-   "usdFoil": 0.48
+   "usdFoil": 0.45
   }
  },
  "69bc5bcdd308c64675ca8734": {
@@ -2527,7 +2527,7 @@
    "trendFoil": 17.36
   },
   "tcg": {
-   "usdFoil": 20.95
+   "usdFoil": 19.85
   }
  },
  "69bc5bcdd308c64675ca8736": {
@@ -2544,7 +2544,7 @@
    "trendFoil": 0.22
   },
   "tcg": {
-   "usdFoil": 0.29
+   "usdFoil": 0.27
   }
  },
  "69bc5bcdd308c64675ca8737": {
@@ -2561,7 +2561,7 @@
    "trendFoil": 0.12
   },
   "tcg": {
-   "usdFoil": 0.2
+   "usdFoil": 0.19
   }
  },
  "69bc5bcdd308c64675ca8738": {
@@ -2578,7 +2578,7 @@
    "trendFoil": 4.13
   },
   "tcg": {
-   "usdFoil": 2.55
+   "usdFoil": 2.63
   }
  },
  "69bc5bcdd308c64675ca8739": {
@@ -2595,7 +2595,7 @@
    "trendFoil": 7.27
   },
   "tcg": {
-   "usdFoil": 5.56
+   "usdFoil": 5.97
   }
  },
  "69bc5bcdd308c64675ca873a": {
@@ -2612,7 +2612,7 @@
    "trendFoil": 3.98
   },
   "tcg": {
-   "usdFoil": 2.34
+   "usdFoil": 2.39
   }
  },
  "69bc5bcdd308c64675ca873b": {
@@ -2629,7 +2629,7 @@
    "trendFoil": 4.69
   },
   "tcg": {
-   "usdFoil": 3.34
+   "usdFoil": 3.3
   }
  },
  "69bc5bcdd308c64675ca873c": {
@@ -2646,7 +2646,7 @@
    "trendFoil": 44
   },
   "tcg": {
-   "usdFoil": 70.59
+   "usdFoil": 69.16
   }
  },
  "69bc5bcdd308c64675ca873d": {
@@ -2663,7 +2663,7 @@
    "trendFoil": 20.54
   },
   "tcg": {
-   "usdFoil": 26.86
+   "usdFoil": 27.53
   }
  },
  "69bc5bcdd308c64675ca873e": {
@@ -2685,7 +2685,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.07,
-   "usdFoil": 0.32
+   "usdFoil": 0.31
   }
  },
  "69bc5bcdd308c64675ca873f": {
@@ -2706,7 +2706,7 @@
    "high": 15,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.04,
+   "usd": 0.05,
    "usdFoil": 0.15
   }
  },
@@ -2741,7 +2741,7 @@
    "trendFoil": 3.08
   },
   "tcg": {
-   "usdFoil": 2.86
+   "usdFoil": 2.78
   }
  },
  "69bc5bcdd308c64675ca8742": {
@@ -2807,7 +2807,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.14,
-   "usdFoil": 0.18
+   "usdFoil": 0.17
   }
  },
  "69bc5bced308c64675ca8745": {
@@ -2828,7 +2828,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.08,
+   "usd": 0.07,
    "usdFoil": 0.15
   }
  },
@@ -2850,8 +2850,8 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.14,
-   "usdFoil": 0.23
+   "usd": 0.15,
+   "usdFoil": 0.24
   }
  },
  "69bc5bced308c64675ca8747": {
@@ -2870,10 +2870,10 @@
   },
   "tcg": {
    "high": 10,
-   "low": 0.01,
+   "low": 0.09,
    "mid": 0.25,
-   "usd": 0.2,
-   "usdFoil": 1.4
+   "usd": 0.19,
+   "usdFoil": 1.42
   }
  },
  "69bc5bced308c64675ca8748": {
@@ -2894,7 +2894,7 @@
    "high": 5,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.12,
+   "usd": 0.13,
    "usdFoil": 0.23
   }
  },
@@ -2916,7 +2916,7 @@
    "high": 5,
    "low": 0.03,
    "mid": 0.2,
-   "usd": 0.1,
+   "usd": 0.12,
    "usdFoil": 0.45
   }
  },
@@ -2960,8 +2960,8 @@
    "high": 3.08,
    "low": 0.01,
    "mid": 0.25,
-   "usd": 0.14,
-   "usdFoil": 0.82
+   "usd": 0.15,
+   "usdFoil": 0.8
   }
  },
  "69bc5bced308c64675ca874c": {
@@ -3003,7 +3003,7 @@
   "tcg": {
    "high": 4.99,
    "low": 0.1,
-   "mid": 0.33,
+   "mid": 0.32,
    "usd": 0.22,
    "usdFoil": 0.9
   }
@@ -3048,8 +3048,8 @@
    "high": 3.08,
    "low": 0.1,
    "mid": 0.25,
-   "usd": 0.25,
-   "usdFoil": 0.84
+   "usd": 0.24,
+   "usdFoil": 0.86
   }
  },
  "69bc5bced308c64675ca8750": {
@@ -3070,7 +3070,7 @@
    "high": 3.08,
    "low": 0.03,
    "mid": 0.25,
-   "usd": 0.15,
+   "usd": 0.14,
    "usdFoil": 0.48
   }
  },
@@ -3156,10 +3156,10 @@
   },
   "tcg": {
    "high": 13.99,
-   "low": 0.1,
+   "low": 0.24,
    "mid": 0.49,
-   "usd": 0.37,
-   "usdFoil": 1.45
+   "usd": 0.36,
+   "usdFoil": 1.44
   }
  },
  "69bc5bced308c64675ca8755": {
@@ -3180,8 +3180,8 @@
    "high": 10,
    "low": 0.04,
    "mid": 0.25,
-   "usd": 0.16,
-   "usdFoil": 0.3
+   "usd": 0.15,
+   "usdFoil": 0.29
   }
  },
  "69bc5bced308c64675ca8756": {
@@ -3237,7 +3237,7 @@
    "trendFoil": 0.25
   },
   "tcg": {
-   "usdFoil": 0.21
+   "usdFoil": 0.2
   }
  },
  "69bc5bcfd308c64675ca8759": {
@@ -3271,7 +3271,7 @@
    "trendFoil": 0.11
   },
   "tcg": {
-   "usdFoil": 0.21
+   "usdFoil": 0.22
   }
  },
  "69bc5bcfd308c64675ca875b": {
@@ -3288,7 +3288,7 @@
    "trendFoil": 1.97
   },
   "tcg": {
-   "usdFoil": 0.64
+   "usdFoil": 0.62
   }
  },
  "69bc5bcfd308c64675ca875c": {
@@ -3322,7 +3322,7 @@
    "trendFoil": 0.1
   },
   "tcg": {
-   "usdFoil": 0.27
+   "usdFoil": 0.26
   }
  },
  "69bc5bcfd308c64675ca875e": {
@@ -3356,7 +3356,7 @@
    "trendFoil": 0.63
   },
   "tcg": {
-   "usdFoil": 0.42
+   "usdFoil": 0.41
   }
  },
  "69bc5bcfd308c64675ca8760": {
@@ -3373,7 +3373,7 @@
    "trendFoil": 6.9
   },
   "tcg": {
-   "usdFoil": 5.97
+   "usdFoil": 5.79
   }
  },
  "69bc5bcfd308c64675ca8761": {
@@ -3407,7 +3407,7 @@
    "trendFoil": 0.2
   },
   "tcg": {
-   "usdFoil": 0.31
+   "usdFoil": 0.26
   }
  },
  "69bc5bcfd308c64675ca8763": {
@@ -3424,7 +3424,7 @@
    "trendFoil": 1.94
   },
   "tcg": {
-   "usdFoil": 0.89
+   "usdFoil": 0.88
   }
  },
  "69bc5bcfd308c64675ca8764": {
@@ -3458,7 +3458,7 @@
    "trendFoil": 3.24
   },
   "tcg": {
-   "usdFoil": 5.52
+   "usdFoil": 5.44
   }
  },
  "69bc5bcfd308c64675ca8766": {
@@ -3475,7 +3475,7 @@
    "trendFoil": 2.69
   },
   "tcg": {
-   "usdFoil": 1.68
+   "usdFoil": 1.6
   }
  },
  "69bc5bcfd308c64675ca8767": {
@@ -3492,7 +3492,7 @@
    "trendFoil": 3.29
   },
   "tcg": {
-   "usdFoil": 2
+   "usdFoil": 1.99
   }
  },
  "69bc5bcfd308c64675ca8768": {
@@ -3509,7 +3509,7 @@
    "trendFoil": 6.28
   },
   "tcg": {
-   "usdFoil": 3.62
+   "usdFoil": 3.53
   }
  },
  "69bc5bcfd308c64675ca8769": {
@@ -3526,7 +3526,7 @@
    "trendFoil": 7.29
   },
   "tcg": {
-   "usdFoil": 5.34
+   "usdFoil": 5.19
   }
  },
  "69bc5bcfd308c64675ca876a": {
@@ -3543,7 +3543,7 @@
    "trendFoil": 5.12
   },
   "tcg": {
-   "usdFoil": 3.28
+   "usdFoil": 3.27
   }
  },
  "69bc5bcfd308c64675ca876b": {
@@ -3560,7 +3560,7 @@
    "trendFoil": 7.31
   },
   "tcg": {
-   "usdFoil": 3.32
+   "usdFoil": 3.34
   }
  },
  "69bc5bcfd308c64675ca876c": {
@@ -3602,7 +3602,7 @@
    "high": 25.99,
    "low": 0.05,
    "mid": 0.25,
-   "usd": 0.11
+   "usd": 0.1
   }
  },
  "69bc5bd0d308c64675ca876e": {
@@ -3619,7 +3619,7 @@
    "trendFoil": 4.28
   },
   "tcg": {
-   "usdFoil": 4.27
+   "usdFoil": 4.18
   }
  },
  "69bc5bd0d308c64675ca876f": {
@@ -3640,8 +3640,8 @@
    "high": 5,
    "low": 0.01,
    "mid": 0.23,
-   "usd": 0.14,
-   "usdFoil": 0.32
+   "usd": 0.16,
+   "usdFoil": 0.34
   }
  },
  "69bc5bd0d308c64675ca8770": {
@@ -3662,7 +3662,7 @@
    "high": 15,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.1,
+   "usd": 0.09,
    "usdFoil": 0.26
   }
  },
@@ -3684,7 +3684,7 @@
    "high": 3.1,
    "low": 0.1,
    "mid": 0.25,
-   "usd": 0.23,
+   "usd": 0.27,
    "usdFoil": 0.62
   }
  },
@@ -3750,8 +3750,8 @@
    "high": 10,
    "low": 0.1,
    "mid": 0.3,
-   "usd": 0.24,
-   "usdFoil": 1.4
+   "usd": 0.23,
+   "usdFoil": 1.38
   }
  },
  "69bc5bd0d308c64675ca8775": {
@@ -3769,11 +3769,11 @@
    "trendFoil": 2.99
   },
   "tcg": {
-   "high": 4.5,
+   "high": 4.39,
    "low": 0.1,
    "mid": 0.57,
-   "usd": 0.29,
-   "usdFoil": 2.78
+   "usd": 0.32,
+   "usdFoil": 2.74
   }
  },
  "69bc5bd0d308c64675ca8776": {
@@ -3794,8 +3794,8 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.08,
-   "usdFoil": 0.16
+   "usd": 0.09,
+   "usdFoil": 0.15
   }
  },
  "69bc5bd0d308c64675ca8777": {
@@ -3817,7 +3817,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.04,
-   "usdFoil": 0.13
+   "usdFoil": 0.14
   }
  },
  "69bc5bd0d308c64675ca8778": {
@@ -3882,7 +3882,7 @@
    "high": 15,
    "low": 0.01,
    "mid": 0.19,
-   "usd": 0.07,
+   "usd": 0.06,
    "usdFoil": 0.12
   }
  },
@@ -3904,8 +3904,8 @@
    "high": 4.99,
    "low": 0.2,
    "mid": 0.55,
-   "usd": 0.43,
-   "usdFoil": 1.74
+   "usd": 0.44,
+   "usdFoil": 1.66
   }
  },
  "69bc5bd0d308c64675ca877c": {
@@ -3946,10 +3946,10 @@
   },
   "tcg": {
    "high": 75,
-   "low": 0.1,
+   "low": 0.45,
    "mid": 0.7,
-   "usd": 0.58,
-   "usdFoil": 4.2
+   "usd": 0.57,
+   "usdFoil": 4.25
   }
  },
  "69bc5bd0d308c64675ca877e": {
@@ -3991,9 +3991,9 @@
   "tcg": {
    "high": 509.19,
    "low": 0.09,
-   "mid": 0.4,
+   "mid": 0.39,
    "usd": 0.28,
-   "usdFoil": 0.67
+   "usdFoil": 0.63
   }
  },
  "69bc5bd1d308c64675ca8780": {
@@ -4014,8 +4014,8 @@
    "high": 3.07,
    "low": 0.05,
    "mid": 0.25,
-   "usd": 0.23,
-   "usdFoil": 0.44
+   "usd": 0.22,
+   "usdFoil": 0.43
   }
  },
  "69bc5bd1d308c64675ca8781": {
@@ -4036,7 +4036,7 @@
    "high": 5.75,
    "low": 0.1,
    "mid": 0.25,
-   "usd": 0.2,
+   "usd": 0.19,
    "usdFoil": 1.85
   }
  },
@@ -4056,10 +4056,10 @@
   },
   "tcg": {
    "high": 70,
-   "low": 0.2,
-   "mid": 0.55,
-   "usd": 0.5,
-   "usdFoil": 3.01
+   "low": 0.33,
+   "mid": 0.53,
+   "usd": 0.43,
+   "usdFoil": 3.06
   }
  },
  "69bc5bd1d308c64675ca8783": {
@@ -4120,7 +4120,7 @@
    "trendFoil": 0.18
   },
   "tcg": {
-   "usdFoil": 0.25
+   "usdFoil": 0.21
   }
  },
  "69bc5bd1d308c64675ca8786": {
@@ -4176,7 +4176,7 @@
    "trendFoil": 0.71
   },
   "tcg": {
-   "usdFoil": 0.42
+   "usdFoil": 0.41
   }
  },
  "69bc5bd1d308c64675ca8789": {
@@ -4193,7 +4193,7 @@
    "trendFoil": 0.26
   },
   "tcg": {
-   "usdFoil": 0.32
+   "usdFoil": 0.35
   }
  },
  "69bc5bd1d308c64675ca878a": {
@@ -4210,7 +4210,7 @@
    "trendFoil": 2.99
   },
   "tcg": {
-   "usdFoil": 2.77
+   "usdFoil": 2.64
   }
  },
  "69bc5bd1d308c64675ca878b": {
@@ -4227,7 +4227,7 @@
    "trendFoil": 0.06
   },
   "tcg": {
-   "usdFoil": 0.65
+   "usdFoil": 0.63
   }
  },
  "69bc5bd1d308c64675ca878c": {
@@ -4244,7 +4244,7 @@
    "trendFoil": 0.24
   },
   "tcg": {
-   "usdFoil": 0.44
+   "usdFoil": 0.42
   }
  },
  "69bc5bd1d308c64675ca878d": {
@@ -4261,7 +4261,7 @@
    "trendFoil": 0.32
   },
   "tcg": {
-   "usdFoil": 0.33
+   "usdFoil": 0.34
   }
  },
  "69bc5bd1d308c64675ca878e": {
@@ -4278,7 +4278,7 @@
    "trendFoil": 0.52
   },
   "tcg": {
-   "usdFoil": 0.41
+   "usdFoil": 0.4
   }
  },
  "69bc5bd1d308c64675ca878f": {
@@ -4295,7 +4295,7 @@
    "trendFoil": 6.29
   },
   "tcg": {
-   "usdFoil": 5.26
+   "usdFoil": 5.29
   }
  },
  "69bc5bd1d308c64675ca8790": {
@@ -4329,7 +4329,7 @@
    "trendFoil": 1.93
   },
   "tcg": {
-   "usdFoil": 1.49
+   "usdFoil": 1.7
   }
  },
  "69bc5bd1d308c64675ca8792": {
@@ -4363,7 +4363,7 @@
    "trendFoil": 7.45
   },
   "tcg": {
-   "usdFoil": 4.46
+   "usdFoil": 4.4
   }
  },
  "69bc5bd2d308c64675ca8794": {
@@ -4380,7 +4380,7 @@
    "trendFoil": 2.41
   },
   "tcg": {
-   "usdFoil": 1.86
+   "usdFoil": 1.79
   }
  },
  "69bc5bd2d308c64675ca8795": {
@@ -4397,7 +4397,7 @@
    "trendFoil": 2.95
   },
   "tcg": {
-   "usdFoil": 2.11
+   "usdFoil": 2.02
   }
  },
  "69bc5bd2d308c64675ca8796": {
@@ -4414,7 +4414,7 @@
    "trendFoil": 1.29
   },
   "tcg": {
-   "usdFoil": 0.71
+   "usdFoil": 0.69
   }
  },
  "69bc5bd2d308c64675ca8797": {
@@ -4431,7 +4431,7 @@
    "trendFoil": 15.88
   },
   "tcg": {
-   "usdFoil": 15.14
+   "usdFoil": 14.47
   }
  },
  "69bc5bd2d308c64675ca8798": {
@@ -4448,7 +4448,7 @@
    "trendFoil": 1.6
   },
   "tcg": {
-   "usdFoil": 0.98
+   "usdFoil": 0.96
   }
  },
  "69bc5bd2d308c64675ca8799": {
@@ -4465,7 +4465,7 @@
    "trendFoil": 2.64
   },
   "tcg": {
-   "usdFoil": 1.39
+   "usdFoil": 1.37
   }
  },
  "69bc5bd2d308c64675ca879a": {
@@ -4508,8 +4508,8 @@
    "high": 3.04,
    "low": 0.01,
    "mid": 0.25,
-   "usd": 0.15,
-   "usdFoil": 0.48
+   "usd": 0.16,
+   "usdFoil": 0.49
   }
  },
  "69bc5bd2d308c64675ca879c": {
@@ -4530,7 +4530,7 @@
    "high": 10,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.08,
+   "usd": 0.09,
    "usdFoil": 0.18
   }
  },
@@ -4551,9 +4551,9 @@
   "tcg": {
    "high": 30,
    "low": 0.15,
-   "mid": 0.39,
-   "usd": 0.28,
-   "usdFoil": 1.06
+   "mid": 0.38,
+   "usd": 0.3,
+   "usdFoil": 1.01
   }
  },
  "69bc5bd2d308c64675ca879e": {
@@ -4638,10 +4638,10 @@
   },
   "tcg": {
    "high": 4.99,
-   "low": 0.2,
+   "low": 0.35,
    "mid": 0.82,
-   "usd": 0.54,
-   "usdFoil": 1.69
+   "usd": 0.52,
+   "usdFoil": 1.63
   }
  },
  "69bc5bd2d308c64675ca87a2": {
@@ -4661,8 +4661,7 @@
    "high": 6.88,
    "low": 0.06,
    "mid": 0.25,
-   "usd": 0.14,
-   "usdFoil": 5.59
+   "usd": 0.14
   }
  },
  "69bc5bd2d308c64675ca87a3": {
@@ -4679,7 +4678,7 @@
    "trendFoil": 3.47
   },
   "tcg": {
-   "usdFoil": 3.71
+   "usdFoil": 3.7
   }
  },
  "69bc5bd2d308c64675ca87a4": {
@@ -4722,7 +4721,7 @@
    "high": 3.03,
    "low": 0.01,
    "mid": 0.23,
-   "usd": 0.14,
+   "usd": 0.15,
    "usdFoil": 0.96
   }
  },
@@ -4745,7 +4744,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.05,
-   "usdFoil": 0.16
+   "usdFoil": 0.17
   }
  },
  "69bc5bd3d308c64675ca87a7": {
@@ -4766,8 +4765,8 @@
    "high": 3.05,
    "low": 0.03,
    "mid": 0.25,
-   "usd": 0.19,
-   "usdFoil": 0.26
+   "usd": 0.17,
+   "usdFoil": 0.24
   }
  },
  "69bc5bd3d308c64675ca87a8": {
@@ -4810,8 +4809,8 @@
    "high": 6.2,
    "low": 0.05,
    "mid": 0.25,
-   "usd": 0.19,
-   "usdFoil": 0.3
+   "usd": 0.18,
+   "usdFoil": 0.29
   }
  },
  "69bc5bd3d308c64675ca87aa": {
@@ -4830,10 +4829,10 @@
   },
   "tcg": {
    "high": 9,
-   "low": 2,
-   "mid": 4,
-   "usd": 3.31,
-   "usdFoil": 5.99
+   "low": 2.5,
+   "mid": 3.85,
+   "usd": 3.2,
+   "usdFoil": 5.91
   }
  },
  "69bc5bd3d308c64675ca87ab": {
@@ -4855,7 +4854,7 @@
    "low": 0.02,
    "mid": 0.23,
    "usd": 0.14,
-   "usdFoil": 0.3
+   "usdFoil": 0.28
   }
  },
  "69bc5bd3d308c64675ca87ac": {
@@ -4896,10 +4895,10 @@
   },
   "tcg": {
    "high": 504.87,
-   "low": 1.99,
-   "mid": 4.48,
-   "usd": 3.09,
-   "usdFoil": 5.18
+   "low": 2,
+   "mid": 4,
+   "usd": 2.97,
+   "usdFoil": 5.16
   }
  },
  "69bc5bd3d308c64675ca87ae": {
@@ -4940,7 +4939,7 @@
   },
   "tcg": {
    "high": 8.5,
-   "low": 0.01,
+   "low": 0.08,
    "mid": 0.3,
    "usd": 0.25,
    "usdFoil": 1.64
@@ -4986,7 +4985,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.11,
+   "usd": 0.12,
    "usdFoil": 0.26
   }
  },
@@ -5060,7 +5059,7 @@
    "trendFoil": 1.17
   },
   "tcg": {
-   "usdFoil": 1.28
+   "usdFoil": 1.31
   }
  },
  "69bc5bd3d308c64675ca87b6": {
@@ -5077,7 +5076,7 @@
    "trendFoil": 0.26
   },
   "tcg": {
-   "usdFoil": 0.39
+   "usdFoil": 0.36
   }
  },
  "69bc5bd3d308c64675ca87b7": {
@@ -5094,7 +5093,7 @@
    "trendFoil": 0.97
   },
   "tcg": {
-   "usdFoil": 0.96
+   "usdFoil": 0.95
   }
  },
  "69bc5bd3d308c64675ca87b8": {
@@ -5111,7 +5110,7 @@
    "trendFoil": 0.23
   },
   "tcg": {
-   "usdFoil": 0.23
+   "usdFoil": 0.17
   }
  },
  "69bc5bd3d308c64675ca87b9": {
@@ -5162,7 +5161,7 @@
    "trendFoil": 0.19
   },
   "tcg": {
-   "usdFoil": 0.3
+   "usdFoil": 0.28
   }
  },
  "69bc5bd4d308c64675ca87bc": {
@@ -5196,7 +5195,7 @@
    "trendFoil": 0.21
   },
   "tcg": {
-   "usdFoil": 0.2
+   "usdFoil": 0.21
   }
  },
  "69bc5bd4d308c64675ca87be": {
@@ -5247,7 +5246,7 @@
    "trendFoil": 0.4
   },
   "tcg": {
-   "usdFoil": 0.27
+   "usdFoil": 0.29
   }
  },
  "69bc5bd4d308c64675ca87c1": {
@@ -5264,7 +5263,7 @@
    "trendFoil": 0.02
   },
   "tcg": {
-   "usdFoil": 5.58
+   "usdFoil": 5.63
   }
  },
  "69bc5bd4d308c64675ca87c2": {
@@ -5298,7 +5297,7 @@
    "trendFoil": 1.91
   },
   "tcg": {
-   "usdFoil": 1.2
+   "usdFoil": 1.16
   }
  },
  "69bc5bd4d308c64675ca87c4": {
@@ -5315,7 +5314,7 @@
    "trendFoil": 2.87
   },
   "tcg": {
-   "usdFoil": 1.45
+   "usdFoil": 1.44
   }
  },
  "69bc5bd4d308c64675ca87c5": {
@@ -5332,7 +5331,7 @@
    "trendFoil": 12.72
   },
   "tcg": {
-   "usdFoil": 12.38
+   "usdFoil": 12.34
   }
  },
  "69bc5bd4d308c64675ca87c6": {
@@ -5349,7 +5348,7 @@
    "trendFoil": 3.38
   },
   "tcg": {
-   "usdFoil": 2.49
+   "usdFoil": 2.46
   }
  },
  "69bc5bd4d308c64675ca87c7": {
@@ -5366,7 +5365,7 @@
    "trendFoil": 3.39
   },
   "tcg": {
-   "usdFoil": 2.13
+   "usdFoil": 2.06
   }
  },
  "69bc5bd4d308c64675ca87c8": {
@@ -5383,7 +5382,7 @@
    "trendFoil": 0.34
   },
   "tcg": {
-   "usdFoil": 0.3
+   "usdFoil": 0.32
   }
  },
  "69bc5bd4d308c64675ca87c9": {
@@ -5400,7 +5399,7 @@
    "trendFoil": 4.45
   },
   "tcg": {
-   "usdFoil": 5.61
+   "usdFoil": 5.44
   }
  },
  "69bc5bd4d308c64675ca87ca": {
@@ -5417,7 +5416,7 @@
    "trendFoil": 0.24
   },
   "tcg": {
-   "usdFoil": 0.2
+   "usdFoil": 0.21
   }
  },
  "69bc5bd4d308c64675ca87cb": {
@@ -5434,7 +5433,7 @@
    "trendFoil": 2.09
   },
   "tcg": {
-   "usdFoil": 2.13
+   "usdFoil": 2.04
   }
  },
  "69bc5bd4d308c64675ca87cc": {
@@ -5451,7 +5450,7 @@
    "trendFoil": 0.13
   },
   "tcg": {
-   "usdFoil": 0.22
+   "usdFoil": 0.21
   }
  },
  "69bc5bd4d308c64675ca87cd": {
@@ -5468,7 +5467,7 @@
    "trendFoil": 3.37
   },
   "tcg": {
-   "usdFoil": 1.79
+   "usdFoil": 1.77
   }
  },
  "69bc5bd5d308c64675ca87ce": {
@@ -5485,7 +5484,7 @@
    "trendFoil": 0.2
   },
   "tcg": {
-   "usdFoil": 0.22
+   "usdFoil": 0.21
   }
  },
  "69bc5bd5d308c64675ca87cf": {
@@ -5507,7 +5506,7 @@
  },
  "69bc5bd5d308c64675ca87d0": {
   "tcg": {
-   "usdFoil": 0.64
+   "usdFoil": 0.68
   }
  },
  "69bc5bd5d308c64675ca87d1": {
@@ -5524,7 +5523,7 @@
    "trendFoil": 3.05
   },
   "tcg": {
-   "usdFoil": 4.65
+   "usdFoil": 4.64
   }
  },
  "69bc5bd5d308c64675ca87d2": {
@@ -5558,7 +5557,7 @@
    "trendFoil": 1.04
   },
   "tcg": {
-   "usdFoil": 0.68
+   "usdFoil": 0.65
   }
  },
  "69bc5bd5d308c64675ca87d4": {
@@ -5592,7 +5591,7 @@
    "trendFoil": 1.46
   },
   "tcg": {
-   "usdFoil": 0.77
+   "usdFoil": 0.75
   }
  },
  "69bc5bd5d308c64675ca87d6": {
@@ -5609,7 +5608,7 @@
    "trendFoil": 3.45
   },
   "tcg": {
-   "usdFoil": 0.22
+   "usdFoil": 0.23
   }
  },
  "69bc5bd5d308c64675ca87d7": {
@@ -5626,7 +5625,7 @@
    "trendFoil": 3.72
   },
   "tcg": {
-   "usdFoil": 4.29
+   "usdFoil": 4.27
   }
  },
  "69bc5bd5d308c64675ca87d8": {
@@ -5660,7 +5659,7 @@
    "trendFoil": 3.7
   },
   "tcg": {
-   "usdFoil": 3.53
+   "usdFoil": 3.48
   }
  },
  "69bc5bd5d308c64675ca87da": {
@@ -5677,7 +5676,7 @@
    "trendFoil": 0.25
   },
   "tcg": {
-   "usdFoil": 0.27
+   "usdFoil": 0.28
   }
  },
  "69bc5bd5d308c64675ca87db": {
@@ -5694,7 +5693,7 @@
    "trendFoil": 1.26
   },
   "tcg": {
-   "usdFoil": 0.87
+   "usdFoil": 0.84
   }
  },
  "69bc5bd5d308c64675ca87dc": {
@@ -5711,7 +5710,7 @@
    "trendFoil": 0.21
   },
   "tcg": {
-   "usdFoil": 0.31
+   "usdFoil": 0.3
   }
  },
  "69bc5bd5d308c64675ca87dd": {
@@ -5728,7 +5727,7 @@
    "trendFoil": 1.91
   },
   "tcg": {
-   "usdFoil": 1.91
+   "usdFoil": 1.8
   }
  },
  "69bc5bd5d308c64675ca87de": {
@@ -5762,7 +5761,7 @@
    "trendFoil": 19.38
   },
   "tcg": {
-   "usdFoil": 14.39
+   "usdFoil": 13.98
   }
  },
  "69bc5bd5d308c64675ca87e0": {
@@ -5806,7 +5805,7 @@
    "low": 0.01,
    "mid": 0.25,
    "usd": 0.2,
-   "usdFoil": 0.99
+   "usdFoil": 1
   }
  },
  "69bc5bd6d308c64675ca87e2": {
@@ -5849,8 +5848,8 @@
    "high": 3.12,
    "low": 0.09,
    "mid": 0.25,
-   "usd": 0.12,
-   "usdFoil": 0.44
+   "usd": 0.13,
+   "usdFoil": 0.42
   }
  },
  "69bc5bd6d308c64675ca87e4": {
@@ -5893,8 +5892,8 @@
    "high": 5,
    "low": 0.1,
    "mid": 0.29,
-   "usd": 0.21,
-   "usdFoil": 0.87
+   "usd": 0.22,
+   "usdFoil": 0.88
   }
  },
  "69bc5bd6d308c64675ca87e6": {
@@ -5915,7 +5914,7 @@
    "high": 3.07,
    "low": 0.09,
    "mid": 0.22,
-   "usd": 0.16,
+   "usd": 0.15,
    "usdFoil": 0.39
   }
  },
@@ -5959,8 +5958,8 @@
    "high": 3.01,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.11,
-   "usdFoil": 0.28
+   "usd": 0.12,
+   "usdFoil": 0.27
   }
  },
  "69bc5bd6d308c64675ca87e9": {
@@ -6025,7 +6024,7 @@
    "high": 3.08,
    "low": 0.04,
    "mid": 0.23,
-   "usd": 0.13,
+   "usd": 0.14,
    "usdFoil": 0.31
   }
  },
@@ -6047,7 +6046,7 @@
    "high": 5,
    "low": 0.01,
    "mid": 0.25,
-   "usd": 0.22,
+   "usd": 0.2,
    "usdFoil": 1.62
   }
  },
@@ -6068,7 +6067,7 @@
   "tcg": {
    "high": 3.21,
    "low": 0.09,
-   "mid": 0.3,
+   "mid": 0.29,
    "usd": 0.2,
    "usdFoil": 0.76
   }
@@ -6089,10 +6088,10 @@
   },
   "tcg": {
    "high": 3.23,
-   "low": 0.01,
+   "low": 0.05,
    "mid": 0.28,
    "usd": 0.18,
-   "usdFoil": 2.38
+   "usdFoil": 2.27
   }
  },
  "69bc5bd6d308c64675ca87ef": {
@@ -6135,8 +6134,8 @@
    "high": 3.16,
    "low": 0.09,
    "mid": 0.26,
-   "usd": 0.2,
-   "usdFoil": 0.65
+   "usd": 0.21,
+   "usdFoil": 0.63
   }
  },
  "69bc5bd6d308c64675ca87f1": {
@@ -6177,7 +6176,7 @@
   },
   "tcg": {
    "high": 3.03,
-   "low": 0.05,
+   "low": 0.04,
    "mid": 0.2,
    "usd": 0.14,
    "usdFoil": 0.29
@@ -6201,8 +6200,8 @@
    "high": 15,
    "low": 0.01,
    "mid": 0.34,
-   "usd": 0.28,
-   "usdFoil": 1.15
+   "usd": 0.29,
+   "usdFoil": 1.16
   }
  },
  "69bc5bd6d308c64675ca87f4": {
@@ -6223,8 +6222,8 @@
    "high": 3.23,
    "low": 0.01,
    "mid": 0.3,
-   "usd": 0.26,
-   "usdFoil": 1.49
+   "usd": 0.25,
+   "usdFoil": 1.5
   }
  },
  "69bc5bd7d308c64675ca87f5": {
@@ -6245,8 +6244,8 @@
    "high": 3.16,
    "low": 0.01,
    "mid": 0.27,
-   "usd": 0.23,
-   "usdFoil": 1.36
+   "usd": 0.25,
+   "usdFoil": 1.33
   }
  },
  "69bc5bd7d308c64675ca87f6": {
@@ -6267,8 +6266,8 @@
    "high": 3.99,
    "low": 0.01,
    "mid": 0.27,
-   "usd": 0.2,
-   "usdFoil": 0.94
+   "usd": 0.22,
+   "usdFoil": 0.92
   }
  },
  "69bc5bd7d308c64675ca87f7": {
@@ -6289,7 +6288,7 @@
    "high": 5,
    "low": 0.01,
    "mid": 0.25,
-   "usd": 0.23,
+   "usd": 0.27,
    "usdFoil": 2.45
   }
  },
@@ -6307,7 +6306,7 @@
    "trendFoil": 130.06
   },
   "tcg": {
-   "usdFoil": 193.82
+   "usdFoil": 191.41
   }
  },
  "69bc5bd7d308c64675ca87f9": {
@@ -6341,7 +6340,7 @@
    "trendFoil": 35.26
   },
   "tcg": {
-   "usdFoil": 59.5
+   "usdFoil": 59.77
   }
  },
  "69bc5bd7d308c64675ca87fb": {
@@ -6375,7 +6374,7 @@
    "trendFoil": 87.81
   },
   "tcg": {
-   "usdFoil": 83.39
+   "usdFoil": 83.06
   }
  },
  "69bc5bd7d308c64675ca87fd": {
@@ -6409,7 +6408,7 @@
    "trendFoil": 30.24
   },
   "tcg": {
-   "usdFoil": 27.59
+   "usdFoil": 27.49
   }
  },
  "69bc5bd7d308c64675ca87ff": {
@@ -6431,7 +6430,7 @@
  },
  "69bc5bd7d308c64675ca8800": {
   "tcg": {
-   "usdFoil": 211.02
+   "usdFoil": 210.2
   }
  },
  "69bc5bd7d308c64675ca8801": {
@@ -6453,7 +6452,7 @@
    "trendFoil": 85.93
   },
   "tcg": {
-   "usdFoil": 63.91
+   "usdFoil": 63.43
   }
  },
  "69bc5bd7d308c64675ca8803": {
@@ -6487,7 +6486,7 @@
    "trendFoil": 37.24
   },
   "tcg": {
-   "usdFoil": 43.49
+   "usdFoil": 43.1
   }
  },
  "69bc5bd7d308c64675ca8805": {
@@ -6584,7 +6583,7 @@
    "trendFoil": 66.49
   },
   "tcg": {
-   "usdFoil": 85.95
+   "usdFoil": 84.63
   }
  },
  "69bc5bd8d308c64675ca880b": {
@@ -6596,7 +6595,7 @@
    "trendFoil": 494.39
   },
   "tcg": {
-   "usdFoil": 679.6
+   "usdFoil": 681.86
   }
  },
  "69bc5bd8d308c64675ca880c": {
@@ -6613,7 +6612,7 @@
    "trendFoil": 76.27
   },
   "tcg": {
-   "usdFoil": 85.35
+   "usdFoil": 85.14
   }
  },
  "69bc5bd8d308c64675ca880d": {
@@ -6647,7 +6646,7 @@
    "trendFoil": 60.57
   },
   "tcg": {
-   "usdFoil": 85.43
+   "usdFoil": 84.61
   }
  },
  "69bc5bd8d308c64675ca880f": {
@@ -6693,7 +6692,7 @@
    "trendFoil": 9.78
   },
   "tcg": {
-   "usdFoil": 7.34
+   "usdFoil": 7.31
   }
  },
  "69bc5bd8d308c64675ca8812": {
@@ -6708,7 +6707,7 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.2,
+   "mid": 0.19,
    "usd": 0.1
   }
  },
@@ -6716,15 +6715,15 @@
   "tcg": {
    "high": 3.03,
    "low": 0.05,
-   "mid": 0.24,
-   "usd": 0.18
+   "mid": 0.23,
+   "usd": 0.19
   }
  },
  "69bc5bd8d308c64675ca8815": {
   "tcg": {
    "high": 17,
    "low": 0.01,
-   "mid": 0.23,
+   "mid": 0.22,
    "usd": 0.21
   }
  },
@@ -6741,8 +6740,8 @@
   "tcg": {
    "high": 10,
    "low": 2.26,
-   "mid": 4.35,
-   "usd": 4.1
+   "mid": 4.28,
+   "usd": 4.18
   }
  },
  "69bc5bd8d308c64675ca8817": {
@@ -6775,7 +6774,7 @@
   "tcg": {
    "high": 3.74,
    "low": 0.16,
-   "mid": 0.44,
+   "mid": 0.45,
    "usd": 0.36
   }
  },
@@ -6825,7 +6824,7 @@
   },
   "tcg": {
    "high": 4.5,
-   "low": 0.25,
+   "low": 0.24,
    "mid": 0.65,
    "usd": 0.48
   }
@@ -6894,8 +6893,8 @@
   "tcg": {
    "high": 10.95,
    "low": 1.06,
-   "mid": 2.07,
-   "usd": 1.69
+   "mid": 2.15,
+   "usd": 1.71
   }
  },
  "69bc5bd9d308c64675ca8820": {
@@ -6911,8 +6910,8 @@
   "tcg": {
    "high": 68.5,
    "low": 2.87,
-   "mid": 3.45,
-   "usd": 3.14
+   "mid": 3.42,
+   "usd": 3.2
   }
  },
  "69bc5bd9d308c64675ca8821": {
@@ -6929,7 +6928,7 @@
    "high": 18.87,
    "low": 0.1,
    "mid": 0.49,
-   "usd": 0.41
+   "usd": 0.42
   }
  },
  "69bc5bd9d308c64675ca8822": {
@@ -6963,7 +6962,7 @@
    "high": 20.51,
    "low": 1.39,
    "mid": 2.38,
-   "usd": 1.6
+   "usd": 1.63
   }
  },
  "69bc5bd9d308c64675ca8824": {
@@ -6979,7 +6978,7 @@
   "tcg": {
    "high": 12.98,
    "low": 0.3,
-   "mid": 0.9,
+   "mid": 0.87,
    "usd": 0.59
   }
  },
@@ -7014,8 +7013,8 @@
   "tcg": {
    "high": 100,
    "low": 1.47,
-   "mid": 4.36,
-   "usd": 1.91
+   "mid": 4.29,
+   "usd": 1.94
   }
  },
  "69bc5bd9d308c64675ca8827": {
@@ -7047,9 +7046,9 @@
   },
   "tcg": {
    "high": 29.99,
-   "low": 10,
+   "low": 11,
    "mid": 16.49,
-   "usd": 13.36
+   "usd": 13.11
   }
  },
  "69bc5bd9d308c64675ca8829": {
@@ -7066,7 +7065,7 @@
    "high": 4.95,
    "low": 0.38,
    "mid": 0.75,
-   "usd": 0.69
+   "usd": 0.68
   }
  },
  "69bc5bd9d308c64675ca882a": {
@@ -7082,7 +7081,7 @@
   "tcg": {
    "high": 100,
    "low": 6.25,
-   "mid": 7.94,
+   "mid": 7.92,
    "usd": 7.25
   }
  },
@@ -7099,8 +7098,8 @@
   "tcg": {
    "high": 5.95,
    "low": 0.29,
-   "mid": 0.74,
-   "usd": 0.61
+   "mid": 0.75,
+   "usd": 0.6
   }
  },
  "69bc5bd9d308c64675ca882c": {
@@ -7134,7 +7133,7 @@
    "high": 3,
    "low": 0.19,
    "mid": 0.49,
-   "usd": 0.43
+   "usd": 0.4
   }
  },
  "69bc5bd9d308c64675ca882e": {
@@ -7168,7 +7167,7 @@
    "trendFoil": 3.02
   },
   "tcg": {
-   "usdFoil": 0.95
+   "usdFoil": 0.97
   }
  },
  "69bc5bdad308c64675ca8830": {
@@ -7185,7 +7184,7 @@
    "trendFoil": 3.11
   },
   "tcg": {
-   "usdFoil": 2.87
+   "usdFoil": 2.96
   }
  },
  "69bc5bdad308c64675ca8831": {
@@ -7219,7 +7218,7 @@
    "trendFoil": 0.54
   },
   "tcg": {
-   "usdFoil": 0.59
+   "usdFoil": 0.62
   }
  },
  "69bc5bdad308c64675ca8833": {
@@ -7236,7 +7235,7 @@
    "trendFoil": 1.86
   },
   "tcg": {
-   "usdFoil": 3.78
+   "usdFoil": 3.82
   }
  },
  "69bc5bdad308c64675ca8834": {
@@ -7253,7 +7252,7 @@
    "trendFoil": 0.46
   },
   "tcg": {
-   "usdFoil": 0.6
+   "usdFoil": 0.69
   }
  },
  "69bc5bdad308c64675ca8835": {
@@ -7274,7 +7273,7 @@
    "high": 3,
    "low": 0.03,
    "mid": 0.2,
-   "usd": 0.1,
+   "usd": 0.11,
    "usdFoil": 0.29
   }
  },
@@ -7309,7 +7308,7 @@
    "trendFoil": 0.15
   },
   "tcg": {
-   "usdFoil": 0.14
+   "usdFoil": 0.13
   }
  },
  "69bc5bdad308c64675ca8838": {
@@ -7343,7 +7342,7 @@
    "trendFoil": 0.15
   },
   "tcg": {
-   "usdFoil": 0.19
+   "usdFoil": 0.21
   }
  },
  "69bc5bdad308c64675ca883a": {
@@ -7399,7 +7398,7 @@
    "trendFoil": 0.26
   },
   "tcg": {
-   "usdFoil": 0.28
+   "usdFoil": 0.27
   }
  },
  "69bc5bdad308c64675ca883d": {
@@ -7436,7 +7435,7 @@
   "tcg": {
    "high": 6.06,
    "low": 0.01,
-   "mid": 0.19,
+   "mid": 0.18,
    "usd": 0.07,
    "usdFoil": 0.17
   }
@@ -7467,7 +7466,7 @@
    "trendFoil": 70.36
   },
   "tcg": {
-   "usdFoil": 114.88
+   "usdFoil": 114.68
   }
  },
  "69bc5bdbd308c64675ca8841": {
@@ -7484,7 +7483,7 @@
    "trendFoil": 29.77
   },
   "tcg": {
-   "usdFoil": 29.95
+   "usdFoil": 30.24
   }
  },
  "69bc5bdbd308c64675ca8842": {
@@ -7501,7 +7500,7 @@
    "trendFoil": 1.17
   },
   "tcg": {
-   "usdFoil": 0.91
+   "usdFoil": 0.9
   }
  },
  "69bc5bdbd308c64675ca8843": {
@@ -7518,7 +7517,7 @@
    "trendFoil": 14.79
   },
   "tcg": {
-   "usdFoil": 16.8
+   "usdFoil": 18.47
   }
  },
  "69bc5bdbd308c64675ca8844": {
@@ -7535,7 +7534,7 @@
    "trendFoil": 17.21
   },
   "tcg": {
-   "usdFoil": 17.99
+   "usdFoil": 18.76
   }
  },
  "69bc5bdbd308c64675ca8845": {
@@ -7556,7 +7555,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.19,
-   "usd": 0.08,
+   "usd": 0.07,
    "usdFoil": 0.25
   }
  },
@@ -7574,7 +7573,7 @@
    "trendFoil": 0.19
   },
   "tcg": {
-   "usdFoil": 0.18
+   "usdFoil": 0.2
   }
  },
  "69bc5bdbd308c64675ca8847": {
@@ -7693,7 +7692,7 @@
    "trendFoil": 0.55
   },
   "tcg": {
-   "usdFoil": 0.42
+   "usdFoil": 0.39
   }
  },
  "69bc5bdbd308c64675ca884e": {
@@ -7727,7 +7726,7 @@
    "trendFoil": 1.4
   },
   "tcg": {
-   "usdFoil": 0.91
+   "usdFoil": 0.87
   }
  },
  "69bc5bdbd308c64675ca8850": {
@@ -7744,7 +7743,7 @@
    "trendFoil": 0.29
   },
   "tcg": {
-   "usdFoil": 0.19
+   "usdFoil": 0.2
   }
  },
  "69bc5bdcd308c64675ca8851": {
@@ -7761,7 +7760,7 @@
    "trendFoil": 8.42
   },
   "tcg": {
-   "usdFoil": 4.08
+   "usdFoil": 4.09
   }
  },
  "69bc5bdcd308c64675ca8852": {
@@ -7778,7 +7777,7 @@
    "trendFoil": 0.15
   },
   "tcg": {
-   "usdFoil": 0.17
+   "usdFoil": 0.19
   }
  },
  "69bc5bdcd308c64675ca8853": {
@@ -7812,7 +7811,7 @@
    "trendFoil": 13.32
   },
   "tcg": {
-   "usdFoil": 13.73
+   "usdFoil": 13.29
   }
  },
  "69bc5bdcd308c64675ca8855": {
@@ -7846,7 +7845,7 @@
    "trendFoil": 0.15
   },
   "tcg": {
-   "usdFoil": 0.14
+   "usdFoil": 0.15
   }
  },
  "69bc5bdcd308c64675ca8857": {
@@ -7863,7 +7862,7 @@
    "trendFoil": 186.11
   },
   "tcg": {
-   "usdFoil": 199.21
+   "usdFoil": 199.99
   }
  },
  "69bc5bdcd308c64675ca8858": {
@@ -7875,7 +7874,7 @@
    "trendFoil": 1729.02
   },
   "tcg": {
-   "usdFoil": 1582.07
+   "usdFoil": 1570.78
   }
  },
  "69bc5bdcd308c64675ca8859": {
@@ -7909,7 +7908,7 @@
    "trendFoil": 26.47
   },
   "tcg": {
-   "usdFoil": 36.35
+   "usdFoil": 36.28
   }
  },
  "69bc5bdcd308c64675ca885b": {
@@ -7989,7 +7988,7 @@
    "trendFoil": 45.69
   },
   "tcg": {
-   "usdFoil": 47.65
+   "usdFoil": 47.49
   }
  },
  "69bc5bdcd308c64675ca8860": {
@@ -8023,7 +8022,7 @@
    "trendFoil": 35.25
   },
   "tcg": {
-   "usdFoil": 42.44
+   "usdFoil": 42.42
   }
  },
  "69bc5bdcd308c64675ca8862": {
@@ -8040,7 +8039,7 @@
    "trendFoil": 29.13
   },
   "tcg": {
-   "usdFoil": 28.65
+   "usdFoil": 28.4
   }
  },
  "69bc5bdcd308c64675ca8863": {
@@ -8061,8 +8060,8 @@
    "high": 15,
    "low": 0.05,
    "mid": 0.2,
-   "usd": 0.14,
-   "usdFoil": 0.35
+   "usd": 0.15,
+   "usdFoil": 0.36
   }
  },
  "69bc5bddd308c64675ca8864": {
@@ -8083,7 +8082,7 @@
    "high": 1.78,
    "low": 0.07,
    "mid": 0.25,
-   "usd": 0.17,
+   "usd": 0.18,
    "usdFoil": 0.4
   }
  },
@@ -8122,7 +8121,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.23,
-   "usd": 0.16,
+   "usd": 0.15,
    "usdFoil": 0.29
   }
  },
@@ -8209,7 +8208,7 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.2,
+   "mid": 0.19,
    "usd": 0.07,
    "usdFoil": 0.2
   }
@@ -8231,7 +8230,7 @@
   "tcg": {
    "high": 4.99,
    "low": 0.01,
-   "mid": 0.2,
+   "mid": 0.19,
    "usd": 0.09,
    "usdFoil": 0.29
   }
@@ -8267,7 +8266,7 @@
    "trendFoil": 0.13
   },
   "tcg": {
-   "usdFoil": 0.17
+   "usdFoil": 0.16
   }
  },
  "69bc5bddd308c64675ca886e": {
@@ -8289,7 +8288,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.12,
-   "usdFoil": 0.25
+   "usdFoil": 0.27
   }
  },
  "69bc5bddd308c64675ca886f": {
@@ -8309,9 +8308,9 @@
   "tcg": {
    "high": 3,
    "low": 0.1,
-   "mid": 0.4,
-   "usd": 0.28,
-   "usdFoil": 1.28
+   "mid": 0.39,
+   "usd": 0.27,
+   "usdFoil": 1.25
   }
  },
  "69bc5bddd308c64675ca8870": {
@@ -8345,7 +8344,7 @@
    "trendFoil": 4.19
   },
   "tcg": {
-   "usdFoil": 5.44
+   "usdFoil": 4.94
   }
  },
  "69bc5bddd308c64675ca8872": {
@@ -8379,7 +8378,7 @@
    "trendFoil": 0.26
   },
   "tcg": {
-   "usdFoil": 0.29
+   "usdFoil": 0.31
   }
  },
  "69bc5bddd308c64675ca8874": {
@@ -8413,7 +8412,7 @@
    "trendFoil": 2.91
   },
   "tcg": {
-   "usdFoil": 2.2
+   "usdFoil": 2.28
   }
  },
  "69bc5bddd308c64675ca8876": {
@@ -8452,7 +8451,7 @@
    "trendFoil": 1.46
   },
   "tcg": {
-   "usdFoil": 0.84
+   "usdFoil": 0.81
   }
  },
  "69bc5bded308c64675ca8878": {
@@ -8493,10 +8492,10 @@
   },
   "tcg": {
    "high": 4.99,
-   "low": 0.2,
-   "mid": 0.86,
-   "usd": 0.71,
-   "usdFoil": 3.71
+   "low": 0.33,
+   "mid": 0.85,
+   "usd": 0.75,
+   "usdFoil": 3.85
   }
  },
  "69bc5bded308c64675ca887a": {
@@ -8517,8 +8516,8 @@
    "high": 3.86,
    "low": 0.01,
    "mid": 0.21,
-   "usd": 0.13,
-   "usdFoil": 0.35
+   "usd": 0.14,
+   "usdFoil": 0.36
   }
  },
  "69bc5bded308c64675ca887b": {
@@ -8535,7 +8534,7 @@
    "trendFoil": 3.82
   },
   "tcg": {
-   "usdFoil": 5.22
+   "usdFoil": 4.67
   }
  },
  "69bc5bded308c64675ca887c": {
@@ -8552,7 +8551,7 @@
    "trendFoil": 1.99
   },
   "tcg": {
-   "usdFoil": 0.69
+   "usdFoil": 0.68
   }
  },
  "69bc5bded308c64675ca887d": {
@@ -8586,7 +8585,7 @@
    "trendFoil": 16.76
   },
   "tcg": {
-   "usdFoil": 16.92
+   "usdFoil": 16.99
   }
  },
  "69bc5bded308c64675ca887f": {
@@ -8603,7 +8602,7 @@
    "trendFoil": 0.14
   },
   "tcg": {
-   "usdFoil": 0.16
+   "usdFoil": 0.15
   }
  },
  "69bc5bded308c64675ca8880": {
@@ -8620,7 +8619,7 @@
    "trendFoil": 1.29
   },
   "tcg": {
-   "usdFoil": 0.7
+   "usdFoil": 0.67
   }
  },
  "69bc5bded308c64675ca8881": {
@@ -8654,7 +8653,7 @@
    "trendFoil": 2.88
   },
   "tcg": {
-   "usdFoil": 3.29
+   "usdFoil": 3.36
   }
  },
  "69bc5bded308c64675ca8883": {
@@ -8675,7 +8674,7 @@
    "high": 9,
    "low": 0.03,
    "mid": 0.2,
-   "usd": 0.13,
+   "usd": 0.14,
    "usdFoil": 0.32
   }
  },
@@ -8693,7 +8692,7 @@
    "trendFoil": 44.52
   },
   "tcg": {
-   "usdFoil": 53.6
+   "usdFoil": 52.68
   }
  },
  "69bc5bded308c64675ca8885": {
@@ -8710,7 +8709,7 @@
    "trendFoil": 57.19
   },
   "tcg": {
-   "usdFoil": 84.46
+   "usdFoil": 84.29
   }
  },
  "69bc5bded308c64675ca8886": {
@@ -8731,7 +8730,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.07,
+   "usd": 0.06,
    "usdFoil": 0.19
   }
  },
@@ -8749,7 +8748,7 @@
    "trendFoil": 2.95
   },
   "tcg": {
-   "usdFoil": 1.31
+   "usdFoil": 1.5
   }
  },
  "69bc5bded308c64675ca8888": {
@@ -8787,7 +8786,7 @@
    "high": 9,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.1,
+   "usd": 0.09,
    "usdFoil": 0.26
   }
  },
@@ -8808,9 +8807,9 @@
   "tcg": {
    "high": 4.99,
    "low": 0.01,
-   "mid": 0.63,
+   "mid": 0.6,
    "usd": 0.42,
-   "usdFoil": 1.91
+   "usdFoil": 1.84
   }
  },
  "69bc5bdfd308c64675ca888b": {
@@ -8849,7 +8848,7 @@
    "trendFoil": 0.11
   },
   "tcg": {
-   "usdFoil": 0.29
+   "usdFoil": 0.23
   }
  },
  "69bc5bdfd308c64675ca888d": {
@@ -8869,8 +8868,8 @@
   "tcg": {
    "high": 9,
    "low": 0.01,
-   "mid": 0.2,
-   "usd": 0.1,
+   "mid": 0.19,
+   "usd": 0.09,
    "usdFoil": 0.27
   }
  },
@@ -8888,7 +8887,7 @@
    "trendFoil": 0.31
   },
   "tcg": {
-   "usdFoil": 0.27
+   "usdFoil": 0.25
   }
  },
  "69bc5bdfd308c64675ca888f": {
@@ -8905,7 +8904,7 @@
    "trendFoil": 0.11
   },
   "tcg": {
-   "usdFoil": 0.19
+   "usdFoil": 0.18
   }
  },
  "69bc5bdfd308c64675ca8890": {
@@ -8948,7 +8947,7 @@
    "high": 3.79,
    "low": 0.01,
    "mid": 0.19,
-   "usd": 0.07,
+   "usd": 0.08,
    "usdFoil": 0.23
   }
  },
@@ -8969,9 +8968,9 @@
   "tcg": {
    "high": 5,
    "low": 1.2,
-   "mid": 1.82,
-   "usd": 1.34,
-   "usdFoil": 3.29
+   "mid": 1.8,
+   "usd": 1.46,
+   "usdFoil": 3.31
   }
  },
  "69bc5bdfd308c64675ca8893": {
@@ -8992,7 +8991,7 @@
    "high": 7.88,
    "low": 0.03,
    "mid": 0.2,
-   "usd": 0.12,
+   "usd": 0.14,
    "usdFoil": 0.31
   }
  },
@@ -9061,7 +9060,7 @@
    "trendFoil": 2.48
   },
   "tcg": {
-   "usdFoil": 3.58
+   "usdFoil": 3.74
   }
  },
  "69bc5bdfd308c64675ca8898": {
@@ -9078,7 +9077,7 @@
    "trendFoil": 0.55
   },
   "tcg": {
-   "usdFoil": 0.66
+   "usdFoil": 0.75
   }
  },
  "69bc5bdfd308c64675ca8899": {
@@ -9117,7 +9116,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.1,
-   "usdFoil": 0.26
+   "usdFoil": 0.27
   }
  },
  "69bc5bdfd308c64675ca889b": {
@@ -9137,9 +9136,9 @@
   "tcg": {
    "high": 9,
    "low": 0.25,
-   "mid": 0.53,
-   "usd": 0.5,
-   "usdFoil": 1.8
+   "mid": 0.54,
+   "usd": 0.48,
+   "usdFoil": 1.89
   }
  },
  "69bc5be0d308c64675ca889c": {
@@ -9241,7 +9240,7 @@
    "trendFoil": 2.09
   },
   "tcg": {
-   "usdFoil": 1.83
+   "usdFoil": 1.9
   }
  },
  "69bc5be0d308c64675ca88a2": {
@@ -9275,7 +9274,7 @@
    "trendFoil": 2.09
   },
   "tcg": {
-   "usdFoil": 1.24
+   "usdFoil": 1.29
   }
  },
  "69bc5be0d308c64675ca88a4": {
@@ -9436,7 +9435,7 @@
    "trendFoil": 0.31
   },
   "tcg": {
-   "usdFoil": 0.43
+   "usdFoil": 0.42
   }
  },
  "69bc5be0d308c64675ca88ac": {
@@ -9470,7 +9469,7 @@
    "trendFoil": 2.08
   },
   "tcg": {
-   "usdFoil": 1.01
+   "usdFoil": 0.99
   }
  },
  "69bc5be0d308c64675ca88ae": {
@@ -9509,7 +9508,7 @@
    "trendFoil": 56.71
   },
   "tcg": {
-   "usdFoil": 71.54
+   "usdFoil": 71.82
   }
  },
  "69bc5be1d308c64675ca88b0": {
@@ -9526,7 +9525,7 @@
    "trendFoil": 26.81
   },
   "tcg": {
-   "usdFoil": 39.91
+   "usdFoil": 39.65
   }
  },
  "69bc5be1d308c64675ca88b1": {
@@ -9555,7 +9554,7 @@
    "trendFoil": 582.91
   },
   "tcg": {
-   "usdFoil": 613.58
+   "usdFoil": 619.39
   }
  },
  "69bc5be1d308c64675ca88b3": {
@@ -9572,7 +9571,7 @@
    "trendFoil": 2.42
   },
   "tcg": {
-   "usdFoil": 2.58
+   "usdFoil": 2.56
   }
  },
  "69bc5be1d308c64675ca88b4": {
@@ -9589,7 +9588,7 @@
    "trendFoil": 6.82
   },
   "tcg": {
-   "usdFoil": 4.77
+   "usdFoil": 4.76
   }
  },
  "69bc5be1d308c64675ca88b5": {
@@ -9606,7 +9605,7 @@
    "trendFoil": 6.32
   },
   "tcg": {
-   "usdFoil": 4.98
+   "usdFoil": 4.95
   }
  },
  "69bc5be1d308c64675ca88b6": {
@@ -9623,7 +9622,7 @@
    "trendFoil": 1.43
   },
   "tcg": {
-   "usdFoil": 0.8
+   "usdFoil": 0.83
   }
  },
  "69bc5be1d308c64675ca88b7": {
@@ -9640,7 +9639,7 @@
    "trendFoil": 5.12
   },
   "tcg": {
-   "usdFoil": 2.59
+   "usdFoil": 2.71
   }
  },
  "69bc5be1d308c64675ca88b8": {
@@ -9708,7 +9707,7 @@
    "trendFoil": 0.43
   },
   "tcg": {
-   "usdFoil": 0.43
+   "usdFoil": 0.45
   }
  },
  "69bc5be1d308c64675ca88bc": {
@@ -9725,7 +9724,7 @@
    "trendFoil": 0.47
   },
   "tcg": {
-   "usdFoil": 0.36
+   "usdFoil": 0.38
   }
  },
  "69bc5be1d308c64675ca88bd": {
@@ -9810,7 +9809,7 @@
    "trendFoil": 3.57
   },
   "tcg": {
-   "usdFoil": 4.92
+   "usdFoil": 4.68
   }
  },
  "69bc5be1d308c64675ca88c2": {
@@ -9827,7 +9826,7 @@
    "trendFoil": 0.07
   },
   "tcg": {
-   "usdFoil": 0.19
+   "usdFoil": 0.18
   }
  },
  "69bc5be1d308c64675ca88c3": {
@@ -9869,8 +9868,8 @@
   "tcg": {
    "high": 9,
    "low": 0.03,
-   "mid": 0.21,
-   "usd": 0.16,
+   "mid": 0.2,
+   "usd": 0.14,
    "usdFoil": 0.33
   }
  },
@@ -9888,7 +9887,7 @@
    "trendFoil": 7.6
   },
   "tcg": {
-   "usdFoil": 5.74
+   "usdFoil": 5.7
   }
  },
  "69bc5be2d308c64675ca88c6": {
@@ -9909,8 +9908,8 @@
    "high": 3,
    "low": 0.09,
    "mid": 0.3,
-   "usd": 0.28,
-   "usdFoil": 0.64
+   "usd": 0.23,
+   "usdFoil": 0.63
   }
  },
  "69bc5be2d308c64675ca88c7": {
@@ -9930,8 +9929,8 @@
   "tcg": {
    "high": 3.98,
    "low": 0.01,
-   "mid": 0.26,
-   "usd": 0.17,
+   "mid": 0.25,
+   "usd": 0.18,
    "usdFoil": 1.32
   }
  },
@@ -9953,8 +9952,8 @@
    "high": 9,
    "low": 0.01,
    "mid": 0.21,
-   "usd": 0.13,
-   "usdFoil": 0.31
+   "usd": 0.15,
+   "usdFoil": 0.3
   }
  },
  "69bc5be2d308c64675ca88c9": {
@@ -9974,7 +9973,7 @@
   "tcg": {
    "high": 15,
    "low": 0.01,
-   "mid": 0.17,
+   "mid": 0.16,
    "usd": 0.03,
    "usdFoil": 0.13
   }
@@ -9996,7 +9995,7 @@
   "tcg": {
    "high": 3.79,
    "low": 0.01,
-   "mid": 0.17,
+   "mid": 0.16,
    "usd": 0.05,
    "usdFoil": 0.19
   }
@@ -10017,9 +10016,9 @@
   },
   "tcg": {
    "low": 0.4,
-   "mid": 0.96,
-   "usd": 0.7,
-   "usdFoil": 2.55
+   "mid": 0.93,
+   "usd": 0.68,
+   "usdFoil": 2.57
   }
  },
  "69bc5be2d308c64675ca88cc": {
@@ -10038,9 +10037,9 @@
   },
   "tcg": {
    "high": 8,
-   "low": 0.1,
-   "mid": 0.29,
-   "usd": 0.26,
+   "low": 0.13,
+   "mid": 0.28,
+   "usd": 0.24,
    "usdFoil": 2.41
   }
  },
@@ -10063,7 +10062,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.11,
-   "usdFoil": 0.28
+   "usdFoil": 0.29
   }
  },
  "69bc5be2d308c64675ca88ce": {
@@ -10083,9 +10082,9 @@
   "tcg": {
    "high": 9,
    "low": 0.05,
-   "mid": 0.25,
+   "mid": 0.24,
    "usd": 0.15,
-   "usdFoil": 0.51
+   "usdFoil": 0.52
   }
  },
  "69bc5be2d308c64675ca88cf": {
@@ -10127,7 +10126,7 @@
   "tcg": {
    "high": 12,
    "low": 0.01,
-   "mid": 0.17,
+   "mid": 0.16,
    "usd": 0.04,
    "usdFoil": 0.2
   }
@@ -10151,7 +10150,7 @@
    "low": 0.05,
    "mid": 0.25,
    "usd": 0.19,
-   "usdFoil": 0.55
+   "usdFoil": 0.56
   }
  },
  "69bc5be2d308c64675ca88d2": {
@@ -10212,7 +10211,7 @@
    "trendFoil": 0.37
   },
   "tcg": {
-   "usdFoil": 0.44
+   "usdFoil": 0.47
   }
  },
  "69bc5be2d308c64675ca88d5": {
@@ -10231,10 +10230,10 @@
   },
   "tcg": {
    "high": 4.19,
-   "low": 0.1,
-   "mid": 0.55,
-   "usd": 0.48,
-   "usdFoil": 2.97
+   "low": 0.25,
+   "mid": 0.52,
+   "usd": 0.45,
+   "usdFoil": 2.91
   }
  },
  "69bc5be2d308c64675ca88d6": {
@@ -10251,7 +10250,7 @@
    "trendFoil": 0.34
   },
   "tcg": {
-   "usdFoil": 0.3
+   "usdFoil": 0.34
   }
  },
  "69bc5be3d308c64675ca88d7": {
@@ -10319,7 +10318,7 @@
    "trendFoil": 2.83
   },
   "tcg": {
-   "usdFoil": 1.43
+   "usdFoil": 1.46
   }
  },
  "69bc5be3d308c64675ca88db": {
@@ -10336,7 +10335,7 @@
    "trendFoil": 0.17
   },
   "tcg": {
-   "usdFoil": 0.28
+   "usdFoil": 0.22
   }
  },
  "69bc5be3d308c64675ca88dc": {
@@ -10353,7 +10352,7 @@
    "trendFoil": 2.46
   },
   "tcg": {
-   "usdFoil": 1.62
+   "usdFoil": 1.63
   }
  },
  "69bc5be3d308c64675ca88dd": {
@@ -10370,7 +10369,7 @@
    "trendFoil": 0.74
   },
   "tcg": {
-   "usdFoil": 3.19
+   "usdFoil": 2.79
   }
  },
  "69bc5be3d308c64675ca88de": {
@@ -10387,7 +10386,7 @@
    "trendFoil": 0.12
   },
   "tcg": {
-   "usdFoil": 0.16
+   "usdFoil": 0.17
   }
  },
  "69bc5be3d308c64675ca88df": {
@@ -10421,7 +10420,7 @@
    "trendFoil": 1.4
   },
   "tcg": {
-   "usdFoil": 0.9
+   "usdFoil": 0.84
   }
  },
  "69bc5be3d308c64675ca88e1": {
@@ -10472,7 +10471,7 @@
    "trendFoil": 21.33
   },
   "tcg": {
-   "usdFoil": 29.79
+   "usdFoil": 29.72
   }
  },
  "69bc5be3d308c64675ca88e4": {
@@ -10489,7 +10488,7 @@
    "trendFoil": 68.87
   },
   "tcg": {
-   "usdFoil": 85.13
+   "usdFoil": 84.94
   }
  },
  "69bc5be3d308c64675ca88e5": {
@@ -10506,7 +10505,7 @@
    "trendFoil": 65.37
   },
   "tcg": {
-   "usdFoil": 99.94
+   "usdFoil": 100.02
   }
  },
  "69bc5be3d308c64675ca88e6": {
@@ -10523,7 +10522,7 @@
    "trendFoil": 28.45
   },
   "tcg": {
-   "usdFoil": 41.24
+   "usdFoil": 41.3
   }
  },
  "69bc5be3d308c64675ca88e7": {
@@ -10615,7 +10614,7 @@
    "trendFoil": 49.81
   },
   "tcg": {
-   "usdFoil": 41.87
+   "usdFoil": 41.15
   }
  },
  "69bc5be4d308c64675ca88ed": {
@@ -10632,7 +10631,7 @@
    "trendFoil": 41.81
   },
   "tcg": {
-   "usdFoil": 57.17
+   "usdFoil": 56.52
   }
  },
  "69bc5be4d308c64675ca88ee": {
@@ -10652,8 +10651,8 @@
   "tcg": {
    "high": 9,
    "low": 0.01,
-   "mid": 0.16,
-   "usd": 0.03,
+   "mid": 0.15,
+   "usd": 0.02,
    "usdFoil": 0.13
   }
  },
@@ -10671,7 +10670,7 @@
    "trendFoil": 0.61
   },
   "tcg": {
-   "usdFoil": 0.33
+   "usdFoil": 0.34
   }
  },
  "69bc5be4d308c64675ca88f0": {
@@ -10693,7 +10692,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.12,
-   "usdFoil": 0.3
+   "usdFoil": 0.28
   }
  },
  "69bc5be4d308c64675ca88f1": {
@@ -10736,7 +10735,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.11,
+   "usd": 0.12,
    "usdFoil": 0.28
   }
  },
@@ -10776,7 +10775,7 @@
    "trendFoil": 0.62
   },
   "tcg": {
-   "usdFoil": 0.33
+   "usdFoil": 0.34
   }
  },
  "69bc5be4d308c64675ca88f5": {
@@ -10858,7 +10857,7 @@
    "high": 9,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.1,
+   "usd": 0.11,
    "usdFoil": 0.23
   }
  },
@@ -10924,7 +10923,7 @@
    "high": 9,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.11,
+   "usd": 0.12,
    "usdFoil": 0.28
   }
  },
@@ -10986,7 +10985,7 @@
    "trendFoil": 1.55
   },
   "tcg": {
-   "usdFoil": 0.86
+   "usdFoil": 0.82
   }
  },
  "69bc5be5d308c64675ca88ff": {
@@ -11025,7 +11024,7 @@
    "trendFoil": 0.08
   },
   "tcg": {
-   "usdFoil": 0.21
+   "usdFoil": 0.22
   }
  },
  "69bc5be5d308c64675ca8901": {
@@ -11042,7 +11041,7 @@
    "trendFoil": 27.7
   },
   "tcg": {
-   "usdFoil": 25.1
+   "usdFoil": 25.16
   }
  },
  "69bc5be5d308c64675ca8902": {
@@ -11093,7 +11092,7 @@
    "trendFoil": 1.41
   },
   "tcg": {
-   "usdFoil": 0.88
+   "usdFoil": 0.82
   }
  },
  "69bc5be5d308c64675ca8905": {
@@ -11110,7 +11109,7 @@
    "trendFoil": 3.31
   },
   "tcg": {
-   "usdFoil": 3.26
+   "usdFoil": 3.48
   }
  },
  "69bc5be5d308c64675ca8906": {
@@ -11149,7 +11148,7 @@
    "trendFoil": 1.16
   },
   "tcg": {
-   "usdFoil": 0.64
+   "usdFoil": 0.66
   }
  },
  "69bc5be5d308c64675ca8908": {
@@ -11183,7 +11182,7 @@
    "trendFoil": 0.99
   },
   "tcg": {
-   "usdFoil": 0.6
+   "usdFoil": 0.57
   }
  },
  "69bc5be5d308c64675ca890a": {
@@ -11200,7 +11199,7 @@
    "trendFoil": 12.42
   },
   "tcg": {
-   "usdFoil": 11.87
+   "usdFoil": 11.77
   }
  },
  "69bc5be5d308c64675ca890b": {
@@ -11217,7 +11216,7 @@
    "trendFoil": 13.06
   },
   "tcg": {
-   "usdFoil": 11.18
+   "usdFoil": 11.08
   }
  },
  "69bc5be5d308c64675ca890c": {
@@ -11256,7 +11255,7 @@
    "trendFoil": 3.24
   },
   "tcg": {
-   "usdFoil": 1.71
+   "usdFoil": 1.73
   }
  },
  "69bc5be5d308c64675ca890e": {
@@ -11277,7 +11276,7 @@
    "high": 3.78,
    "low": 0.01,
    "mid": 0.16,
-   "usd": 0.06,
+   "usd": 0.05,
    "usdFoil": 0.18
   }
  },
@@ -11432,7 +11431,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.13,
-   "usdFoil": 0.22
+   "usdFoil": 0.23
   }
  },
  "69bc5be6d308c64675ca8916": {
@@ -11453,7 +11452,7 @@
    "high": 9,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.12,
+   "usd": 0.13,
    "usdFoil": 0.24
   }
  },
@@ -11495,9 +11494,9 @@
   },
   "tcg": {
    "high": 9,
-   "low": 0.16,
+   "low": 0.1,
    "mid": 0.32,
-   "usd": 0.27,
+   "usd": 0.26,
    "usdFoil": 0.81
   }
  },
@@ -11601,7 +11600,7 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.16,
+   "mid": 0.15,
    "usd": 0.04,
    "usdFoil": 0.16
   }
@@ -11624,7 +11623,7 @@
    "high": 5,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.1,
+   "usd": 0.11,
    "usdFoil": 0.32
   }
  },
@@ -11647,7 +11646,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.11,
-   "usdFoil": 0.26
+   "usdFoil": 0.25
   }
  },
  "69bc5be6d308c64675ca8920": {
@@ -11690,7 +11689,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.15,
+   "usd": 0.14,
    "usdFoil": 0.25
   }
  },
@@ -11731,7 +11730,7 @@
    "trendFoil": 0.13
   },
   "tcg": {
-   "high": 10,
+   "high": 3,
    "low": 0.01,
    "mid": 0.15,
    "usd": 0.05,
@@ -11755,9 +11754,9 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.18,
+   "mid": 0.17,
    "usd": 0.08,
-   "usdFoil": 0.22
+   "usdFoil": 0.23
   }
  },
  "69bc5be7d308c64675ca8925": {
@@ -11822,8 +11821,8 @@
    "high": 1.89,
    "low": 0.01,
    "mid": 0.21,
-   "usd": 0.19,
-   "usdFoil": 0.59
+   "usd": 0.21,
+   "usdFoil": 0.57
   }
  },
  "69bc5be7d308c64675ca8928": {
@@ -11843,7 +11842,7 @@
   "tcg": {
    "high": 15,
    "low": 0.01,
-   "mid": 0.16,
+   "mid": 0.15,
    "usd": 0.04,
    "usdFoil": 0.17
   }
@@ -11866,7 +11865,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.12,
+   "usd": 0.13,
    "usdFoil": 0.3
   }
  },
@@ -11888,7 +11887,7 @@
    "low": 0.05,
    "mid": 0.28,
    "usd": 0.24,
-   "usdFoil": 0.82
+   "usdFoil": 0.81
   }
  },
  "69bc5be7d308c64675ca892b": {
@@ -11908,8 +11907,8 @@
   "tcg": {
    "high": 9,
    "low": 0.01,
-   "mid": 0.21,
-   "usd": 0.13,
+   "mid": 0.2,
+   "usd": 0.14,
    "usdFoil": 0.32
   }
  },
@@ -11952,9 +11951,9 @@
   "tcg": {
    "high": 4.29,
    "low": 0.2,
-   "mid": 0.52,
-   "usd": 0.42,
-   "usdFoil": 1.49
+   "mid": 0.5,
+   "usd": 0.43,
+   "usdFoil": 1.36
   }
  },
  "69bc5be7d308c64675ca892e": {
@@ -11975,7 +11974,7 @@
    "high": 3.87,
    "low": 0.03,
    "mid": 0.21,
-   "usd": 0.17,
+   "usd": 0.16,
    "usdFoil": 0.28
   }
  },
@@ -11993,7 +11992,7 @@
    "trendFoil": 1.06
   },
   "tcg": {
-   "usdFoil": 0.69
+   "usdFoil": 0.7
   }
  },
  "69bc5be7d308c64675ca8930": {
@@ -12010,7 +12009,7 @@
    "trendFoil": 2.78
   },
   "tcg": {
-   "usdFoil": 1.37
+   "usdFoil": 1.34
   }
  },
  "69bc5be7d308c64675ca8931": {
@@ -12075,7 +12074,7 @@
    "high": 9,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.1,
+   "usd": 0.11,
    "usdFoil": 0.27
   }
  },
@@ -12097,8 +12096,8 @@
    "high": 3.88,
    "low": 0.03,
    "mid": 0.2,
-   "usd": 0.13,
-   "usdFoil": 0.34
+   "usd": 0.14,
+   "usdFoil": 0.35
   }
  },
  "69bc5be7d308c64675ca8935": {
@@ -12119,7 +12118,7 @@
    "high": 9,
    "low": 0.03,
    "mid": 0.2,
-   "usd": 0.11,
+   "usd": 0.12,
    "usdFoil": 0.42
   }
  },
@@ -12164,7 +12163,7 @@
    "low": 0.03,
    "mid": 0.2,
    "usd": 0.1,
-   "usdFoil": 0.24
+   "usdFoil": 0.23
   }
  },
  "69bc5be8d308c64675ca8938": {
@@ -12186,7 +12185,7 @@
    "low": 0.02,
    "mid": 0.25,
    "usd": 0.15,
-   "usdFoil": 0.63
+   "usdFoil": 0.61
   }
  },
  "69bc5be8d308c64675ca8939": {
@@ -12207,8 +12206,8 @@
    "high": 9,
    "low": 0.05,
    "mid": 0.25,
-   "usd": 0.18,
-   "usdFoil": 0.61
+   "usd": 0.16,
+   "usdFoil": 0.62
   }
  },
  "69bc5be8d308c64675ca893a": {
@@ -12230,7 +12229,7 @@
    "low": 0.02,
    "mid": 0.25,
    "usd": 0.17,
-   "usdFoil": 0.59
+   "usdFoil": 0.6
   }
  },
  "69bc5be8d308c64675ca893b": {
@@ -12251,8 +12250,8 @@
    "high": 9,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.11,
-   "usdFoil": 0.27
+   "usd": 0.12,
+   "usdFoil": 0.28
   }
  },
  "69bc5be8d308c64675ca893c": {
@@ -12273,7 +12272,7 @@
    "high": 9,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.14,
+   "usd": 0.15,
    "usdFoil": 0.35
   }
  },
@@ -12296,7 +12295,7 @@
    "low": 0.01,
    "mid": 0.18,
    "usd": 0.1,
-   "usdFoil": 0.29
+   "usdFoil": 0.28
   }
  },
  "69bc5be8d308c64675ca893e": {
@@ -12338,9 +12337,9 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.18,
+   "mid": 0.17,
    "usd": 0.1,
-   "usdFoil": 0.21
+   "usdFoil": 0.2
   }
  },
  "69bc5be8d308c64675ca8940": {
@@ -12384,7 +12383,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.14,
-   "usdFoil": 0.28
+   "usdFoil": 0.31
   }
  },
  "69bc5be8d308c64675ca8942": {
@@ -12428,7 +12427,7 @@
    "low": 0.05,
    "mid": 0.2,
    "usd": 0.13,
-   "usdFoil": 0.36
+   "usdFoil": 0.37
   }
  },
  "69bc5be8d308c64675ca8944": {
@@ -12474,7 +12473,7 @@
    "trendFoil": 28.55
   },
   "tcg": {
-   "usdFoil": 40.6
+   "usdFoil": 40.15
   }
  },
  "69bc5be8d308c64675ca8947": {
@@ -12491,7 +12490,7 @@
    "trendFoil": 46.35
   },
   "tcg": {
-   "usdFoil": 47.59
+   "usdFoil": 47.31
   }
  },
  "69bc5be8d308c64675ca8948": {
@@ -12578,7 +12577,7 @@
    "trendFoil": 28.91
   },
   "tcg": {
-   "usdFoil": 30.82
+   "usdFoil": 30.19
   }
  },
  "69bc5be9d308c64675ca894e": {
@@ -12612,7 +12611,7 @@
    "trendFoil": 0.17
   },
   "tcg": {
-   "usdFoil": 0.16
+   "usdFoil": 0.15
   }
  },
  "69bc5be9d308c64675ca8950": {
@@ -12629,7 +12628,7 @@
    "trendFoil": 0.09
   },
   "tcg": {
-   "usdFoil": 0.13
+   "usdFoil": 0.14
   }
  },
  "69bc5be9d308c64675ca8951": {
@@ -12707,7 +12706,7 @@
    "trendFoil": 13.25
   },
   "tcg": {
-   "usdFoil": 13.71
+   "usdFoil": 13.63
   }
  },
  "69bc5be9d308c64675ca8955": {
@@ -12728,8 +12727,8 @@
    "high": 3,
    "low": 0.04,
    "mid": 0.21,
-   "usd": 0.17,
-   "usdFoil": 0.46
+   "usd": 0.15,
+   "usdFoil": 0.47
   }
  },
  "69bc5be9d308c64675ca8956": {
@@ -12749,7 +12748,7 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.18,
+   "mid": 0.17,
    "usd": 0.07,
    "usdFoil": 0.26
   }
@@ -12772,7 +12771,7 @@
    "high": 55,
    "low": 0.2,
    "mid": 0.49,
-   "usd": 0.41,
+   "usd": 0.46,
    "usdFoil": 2.39
   }
  },
@@ -12790,7 +12789,7 @@
    "trendFoil": 2.42
   },
   "tcg": {
-   "usdFoil": 1.42
+   "usdFoil": 1.46
   }
  },
  "69bc5be9d308c64675ca8959": {
@@ -12807,7 +12806,7 @@
    "trendFoil": 1.37
   },
   "tcg": {
-   "usdFoil": 0.99
+   "usdFoil": 0.98
   }
  },
  "69bc5be9d308c64675ca895a": {
@@ -12824,7 +12823,7 @@
    "trendFoil": 1.89
   },
   "tcg": {
-   "usdFoil": 0.92
+   "usdFoil": 0.9
   }
  },
  "69bc5be9d308c64675ca895b": {
@@ -12863,7 +12862,7 @@
    "trendFoil": 2.93
   },
   "tcg": {
-   "usdFoil": 3.04
+   "usdFoil": 3.14
   }
  },
  "69bc5be9d308c64675ca895d": {
@@ -12897,7 +12896,7 @@
    "trendFoil": 9.25
   },
   "tcg": {
-   "usdFoil": 4.05
+   "usdFoil": 3.79
   }
  },
  "69bc5bead308c64675ca895f": {
@@ -12926,7 +12925,7 @@
    "trendFoil": 36.26
   },
   "tcg": {
-   "usdFoil": 35.78
+   "usdFoil": 35.8
   }
  },
  "69bc5bead308c64675ca8961": {
@@ -12948,7 +12947,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.08,
-   "usdFoil": 0.22
+   "usdFoil": 0.23
   }
  },
  "69bc5bead308c64675ca8962": {
@@ -12969,7 +12968,7 @@
    "high": 3,
    "low": 0.03,
    "mid": 0.2,
-   "usd": 0.14,
+   "usd": 0.16,
    "usdFoil": 0.3
   }
  },
@@ -12987,7 +12986,7 @@
    "trendFoil": 0.18
   },
   "tcg": {
-   "usdFoil": 0.13
+   "usdFoil": 0.14
   }
  },
  "69bc5bead308c64675ca8964": {
@@ -13004,7 +13003,7 @@
    "trendFoil": 41.5
   },
   "tcg": {
-   "usdFoil": 54.49
+   "usdFoil": 51.92
   }
  },
  "69bc5bead308c64675ca8965": {
@@ -13021,7 +13020,7 @@
    "trendFoil": 44.74
   },
   "tcg": {
-   "usdFoil": 52.43
+   "usdFoil": 52.66
   }
  },
  "69bc5bead308c64675ca8966": {
@@ -13038,7 +13037,7 @@
    "trendFoil": 2.62
   },
   "tcg": {
-   "usdFoil": 1.55
+   "usdFoil": 1.58
   }
  },
  "69bc5bead308c64675ca8967": {
@@ -13055,7 +13054,7 @@
    "trendFoil": 0.07
   },
   "tcg": {
-   "usdFoil": 0.1
+   "usdFoil": 0.09
   }
  },
  "69bc5bead308c64675ca8968": {
@@ -13072,7 +13071,7 @@
    "trendFoil": 2.78
   },
   "tcg": {
-   "usdFoil": 2.01
+   "usdFoil": 2.02
   }
  },
  "69bc5bead308c64675ca8969": {
@@ -13089,7 +13088,7 @@
    "trendFoil": 1.25
   },
   "tcg": {
-   "usdFoil": 0.56
+   "usdFoil": 0.57
   }
  },
  "69bc5bead308c64675ca896a": {
@@ -13106,7 +13105,7 @@
    "trendFoil": 0.23
   },
   "tcg": {
-   "usdFoil": 0.23
+   "usdFoil": 0.22
   }
  },
  "69bc5bead308c64675ca896b": {
@@ -13123,7 +13122,7 @@
    "trendFoil": 2.38
   },
   "tcg": {
-   "usdFoil": 2.39
+   "usdFoil": 2.61
   }
  },
  "69bc5bead308c64675ca896c": {
@@ -13144,7 +13143,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.19,
-   "usd": 0.17,
+   "usd": 0.16,
    "usdFoil": 0.16
   }
  },
@@ -13162,7 +13161,7 @@
    "trendFoil": 2.15
   },
   "tcg": {
-   "usdFoil": 1.08
+   "usdFoil": 1.1
   }
  },
  "69bc5bead308c64675ca896e": {
@@ -13179,7 +13178,7 @@
    "trendFoil": 4.18
   },
   "tcg": {
-   "usdFoil": 2.24
+   "usdFoil": 2.26
   }
  },
  "69bc5bead308c64675ca896f": {
@@ -13216,7 +13215,7 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.16,
+   "mid": 0.15,
    "usd": 0.08,
    "usdFoil": 0.19
   }
@@ -13235,7 +13234,7 @@
    "trendFoil": 2.67
   },
   "tcg": {
-   "usdFoil": 1.61
+   "usdFoil": 1.57
   }
  },
  "69bc5bebd308c64675ca8972": {
@@ -13308,7 +13307,7 @@
    "trendFoil": 0.28
   },
   "tcg": {
-   "usdFoil": 0.29
+   "usdFoil": 0.26
   }
  },
  "69bc5bebd308c64675ca8976": {
@@ -13325,7 +13324,7 @@
    "trendFoil": 5.22
   },
   "tcg": {
-   "usdFoil": 5.45
+   "usdFoil": 5.47
   }
  },
  "69bc5bebd308c64675ca8977": {
@@ -13359,7 +13358,7 @@
    "trendFoil": 16.78
   },
   "tcg": {
-   "usdFoil": 15.89
+   "usdFoil": 16.03
   }
  },
  "69bc5bebd308c64675ca8979": {
@@ -13420,7 +13419,7 @@
    "trendFoil": 1.38
   },
   "tcg": {
-   "usdFoil": 0.61
+   "usdFoil": 0.62
   }
  },
  "69bc5bebd308c64675ca897c": {
@@ -13437,7 +13436,7 @@
    "trendFoil": 4.68
   },
   "tcg": {
-   "usdFoil": 3.03
+   "usdFoil": 3.05
   }
  },
  "69bc5bebd308c64675ca897d": {
@@ -13471,7 +13470,7 @@
    "trendFoil": 0.19
   },
   "tcg": {
-   "usdFoil": 0.19
+   "usdFoil": 0.17
   }
  },
  "69bc5bebd308c64675ca897f": {
@@ -13488,7 +13487,7 @@
    "trendFoil": 2.5
   },
   "tcg": {
-   "usdFoil": 1.4
+   "usdFoil": 1.43
   }
  },
  "69bc5bebd308c64675ca8980": {
@@ -13505,7 +13504,7 @@
    "trendFoil": 0.12
   },
   "tcg": {
-   "usdFoil": 0.14
+   "usdFoil": 0.15
   }
  },
  "69bc5bebd308c64675ca8981": {
@@ -13522,7 +13521,7 @@
    "trendFoil": 48.42
   },
   "tcg": {
-   "usdFoil": 52.78
+   "usdFoil": 53.38
   }
  },
  "69bc5bebd308c64675ca8982": {
@@ -13556,7 +13555,7 @@
    "trendFoil": 34.02
   },
   "tcg": {
-   "usdFoil": 51.84
+   "usdFoil": 51.7
   }
  },
  "69bc5becd308c64675ca8984": {
@@ -13653,7 +13652,7 @@
    "trendFoil": 0.89
   },
   "tcg": {
-   "usdFoil": 0.35
+   "usdFoil": 0.36
   }
  },
  "69bc5becd308c64675ca898a": {
@@ -13687,7 +13686,7 @@
    "trendFoil": 0.17
   },
   "tcg": {
-   "usdFoil": 0.22
+   "usdFoil": 0.21
   }
  },
  "69bc5becd308c64675ca898c": {
@@ -13704,7 +13703,7 @@
    "trendFoil": 24.95
   },
   "tcg": {
-   "usdFoil": 34.89
+   "usdFoil": 34.76
   }
  },
  "69bc5becd308c64675ca898d": {
@@ -13733,7 +13732,7 @@
    "trendFoil": 0.09
   },
   "tcg": {
-   "usdFoil": 0.14
+   "usdFoil": 0.15
   }
  },
  "69bc5becd308c64675ca8990": {
@@ -13753,7 +13752,7 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.19,
+   "mid": 0.18,
    "usd": 0.09,
    "usdFoil": 0.25
   }
@@ -13789,7 +13788,7 @@
    "trendFoil": 8.66
   },
   "tcg": {
-   "usdFoil": 12.42
+   "usdFoil": 13.02
   }
  },
  "69bc5becd308c64675ca8993": {
@@ -13809,7 +13808,7 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.18,
+   "mid": 0.17,
    "usd": 0.08,
    "usdFoil": 0.18
   }
@@ -13845,7 +13844,7 @@
    "trendFoil": 2.48
   },
   "tcg": {
-   "usdFoil": 1.86
+   "usdFoil": 1.83
   }
  },
  "69bc5becd308c64675ca8996": {
@@ -13884,7 +13883,7 @@
    "trendFoil": 5.15
   },
   "tcg": {
-   "usdFoil": 4.03
+   "usdFoil": 4.08
   }
  },
  "69bc5bedd308c64675ca8998": {
@@ -13901,7 +13900,7 @@
    "trendFoil": 0.92
   },
   "tcg": {
-   "usdFoil": 0.46
+   "usdFoil": 0.44
   }
  },
  "69bc5bedd308c64675ca8999": {
@@ -13943,7 +13942,7 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.2,
+   "mid": 0.19,
    "usd": 0.1,
    "usdFoil": 0.22
   }
@@ -13962,7 +13961,7 @@
    "trendFoil": 2.29
   },
   "tcg": {
-   "usdFoil": 1.78
+   "usdFoil": 1.77
   }
  },
  "69bc5bedd308c64675ca899c": {
@@ -13996,7 +13995,7 @@
    "trendFoil": 1.86
   },
   "tcg": {
-   "usdFoil": 1.14
+   "usdFoil": 1.15
   }
  },
  "69bc5bedd308c64675ca899e": {
@@ -14013,7 +14012,7 @@
    "trendFoil": 1.22
   },
   "tcg": {
-   "usdFoil": 0.74
+   "usdFoil": 0.68
   }
  },
  "69bc5bedd308c64675ca899f": {
@@ -14030,7 +14029,7 @@
    "trendFoil": 4.33
   },
   "tcg": {
-   "usdFoil": 4.33
+   "usdFoil": 4.25
   }
  },
  "69bc5bedd308c64675ca89a0": {
@@ -14108,7 +14107,7 @@
    "trendFoil": 3.27
   },
   "tcg": {
-   "usdFoil": 2.18
+   "usdFoil": 2.21
   }
  },
  "69bc5bedd308c64675ca89a4": {
@@ -14125,7 +14124,7 @@
    "trendFoil": 1.18
   },
   "tcg": {
-   "usdFoil": 0.57
+   "usdFoil": 0.56
   }
  },
  "69bc5bedd308c64675ca89a5": {
@@ -14162,9 +14161,9 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.26,
-   "usd": 0.22,
-   "usdFoil": 1.04
+   "mid": 0.25,
+   "usd": 0.24,
+   "usdFoil": 1.03
   }
  },
  "69bc5bedd308c64675ca89a7": {
@@ -14229,8 +14228,8 @@
    "high": 45,
    "low": 0.01,
    "mid": 0.25,
-   "usd": 0.2,
-   "usdFoil": 0.81
+   "usd": 0.21,
+   "usdFoil": 0.83
   }
  },
  "69bc5bedd308c64675ca89aa": {
@@ -14247,7 +14246,7 @@
    "trendFoil": 14.06
   },
   "tcg": {
-   "usdFoil": 18.55
+   "usdFoil": 18.06
   }
  },
  "69bc5beed308c64675ca89ab": {
@@ -14264,7 +14263,7 @@
    "trendFoil": 0.81
   },
   "tcg": {
-   "usdFoil": 0.42
+   "usdFoil": 0.39
   }
  },
  "69bc5beed308c64675ca89ac": {
@@ -14306,7 +14305,7 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.17,
+   "mid": 0.16,
    "usd": 0.11,
    "usdFoil": 0.24
   }
@@ -14442,7 +14441,7 @@
    "trendFoil": 0.94
   },
   "tcg": {
-   "usdFoil": 0.59
+   "usdFoil": 0.55
   }
  },
  "69bc5beed308c64675ca89b5": {
@@ -14459,7 +14458,7 @@
    "trendFoil": 64.57
   },
   "tcg": {
-   "usdFoil": 94.92
+   "usdFoil": 94.4
   }
  },
  "69bc5beed308c64675ca89b6": {
@@ -14527,7 +14526,7 @@
    "trendFoil": 84.99
   },
   "tcg": {
-   "usdFoil": 90.76
+   "usdFoil": 90.11
   }
  },
  "69bc5beed308c64675ca89ba": {
@@ -14568,7 +14567,7 @@
   "tcg": {
    "high": 89.99,
    "low": 2,
-   "mid": 5.8,
+   "mid": 5.94,
    "usd": 3.58
   }
  },
@@ -14691,7 +14690,7 @@
    "trendFoil": 47.81
   },
   "tcg": {
-   "usdFoil": 36.08
+   "usdFoil": 36.05
   }
  },
  "69bc5befd308c64675ca89c9": {
@@ -14725,12 +14724,12 @@
    "trendFoil": 323.44
   },
   "tcg": {
-   "usdFoil": 43.37
+   "usdFoil": 42.85
   }
  },
  "69bc5befd308c64675ca89cc": {
   "tcg": {
-   "usdFoil": 22.1
+   "usdFoil": 23.26
   }
  },
  "69bc5befd308c64675ca89cd": {
@@ -14762,7 +14761,7 @@
  },
  "69bc5befd308c64675ca89d0": {
   "tcg": {
-   "usdFoil": 105.61
+   "usdFoil": 102.67
   }
  },
  "69bc5befd308c64675ca89d1": {
@@ -14784,7 +14783,7 @@
  },
  "69bc5bf0d308c64675ca89d3": {
   "tcg": {
-   "usdFoil": 18.85
+   "usdFoil": 19.32
   }
  },
  "69bc5bf0d308c64675ca89d4": {
@@ -14823,7 +14822,7 @@
    "trendFoil": 3.63
   },
   "tcg": {
-   "usdFoil": 4.55
+   "usdFoil": 4.45
   }
  },
  "69bc5bf0d308c64675ca89d8": {
@@ -14840,7 +14839,7 @@
    "trendFoil": 2.9
   },
   "tcg": {
-   "usdFoil": 3.29
+   "usdFoil": 3.18
   }
  },
  "69bc5bf0d308c64675ca89d9": {
@@ -14857,7 +14856,7 @@
    "trendFoil": 1.89
   },
   "tcg": {
-   "usdFoil": 2.66
+   "usdFoil": 2.65
   }
  },
  "69bc5bf0d308c64675ca89da": {
@@ -14874,7 +14873,7 @@
    "trendFoil": 3.89
   },
   "tcg": {
-   "usdFoil": 3.72
+   "usdFoil": 3.6
   }
  },
  "69bc5bf0d308c64675ca89db": {
@@ -14891,7 +14890,7 @@
    "trendFoil": 3.42
   },
   "tcg": {
-   "usdFoil": 2.68
+   "usdFoil": 2.65
   }
  },
  "69bc5bf0d308c64675ca89dc": {
@@ -14942,7 +14941,7 @@
    "trendFoil": 0.29
   },
   "tcg": {
-   "usdFoil": 1.14
+   "usdFoil": 1.13
   }
  },
  "69bc5bf0d308c64675ca89df": {
@@ -14976,7 +14975,7 @@
    "trendFoil": 0.12
   },
   "tcg": {
-   "usdFoil": 0.33
+   "usdFoil": 0.34
   }
  },
  "69bc5bf0d308c64675ca89e1": {
@@ -14993,7 +14992,7 @@
    "trendFoil": 0.67
   },
   "tcg": {
-   "usdFoil": 0.62
+   "usdFoil": 0.6
   }
  },
  "69bc5bf0d308c64675ca89e2": {
@@ -15010,7 +15009,7 @@
    "trendFoil": 0.31
   },
   "tcg": {
-   "usdFoil": 0.59
+   "usdFoil": 0.57
   }
  },
  "69bc5bf0d308c64675ca89e3": {
@@ -15078,7 +15077,7 @@
    "trendFoil": 0.11
   },
   "tcg": {
-   "usdFoil": 0.2
+   "usdFoil": 0.19
   }
  },
  "69bc5bf1d308c64675ca89e7": {
@@ -15163,7 +15162,7 @@
    "trendFoil": 3.27
   },
   "tcg": {
-   "usdFoil": 3.48
+   "usdFoil": 3.59
   }
  },
  "69bc5bf1d308c64675ca89ec": {
@@ -15180,7 +15179,7 @@
    "trendFoil": 0.29
   },
   "tcg": {
-   "usdFoil": 0.56
+   "usdFoil": 0.54
   }
  },
  "69bc5bf1d308c64675ca89ed": {
@@ -15226,7 +15225,7 @@
    "trendFoil": 0.35
   },
   "tcg": {
-   "usdFoil": 1
+   "usdFoil": 0.88
   }
  },
  "69bc5bf1d308c64675ca89f0": {
@@ -15243,7 +15242,7 @@
    "trendFoil": 5.24
   },
   "tcg": {
-   "usdFoil": 6.45
+   "usdFoil": 6.27
   }
  },
  "69bc5bf1d308c64675ca89f2": {
@@ -15336,12 +15335,12 @@
    "high": 12,
    "low": 0.51,
    "mid": 1.29,
-   "usd": 1.08
+   "usd": 1.13
   }
  },
  "69bc5bf2d308c64675ca8a02": {
   "tcg": {
-   "usdFoil": 23.97
+   "usdFoil": 23.86
   }
  },
  "69bc5bf2d308c64675ca8a03": {
@@ -15358,7 +15357,7 @@
  },
  "69bc5bf2d308c64675ca8a04": {
   "tcg": {
-   "usdFoil": 37.17
+   "usdFoil": 37.07
   }
  },
  "69bc5bf2d308c64675ca8a05": {
@@ -15375,7 +15374,7 @@
    "trendFoil": 2.46
   },
   "tcg": {
-   "usdFoil": 1.31
+   "usdFoil": 1.32
   }
  },
  "69bc5bf2d308c64675ca8a06": {
@@ -15397,7 +15396,7 @@
    "trendFoil": 2.73
   },
   "tcg": {
-   "usdFoil": 3.81
+   "usdFoil": 3.78
   }
  },
  "69bc5bf2d308c64675ca8a08": {
@@ -15572,7 +15571,7 @@
    "trendFoil": 0.14
   },
   "tcg": {
-   "usdFoil": 0.24
+   "usdFoil": 0.23
   }
  },
  "69bc5bf3d308c64675ca8a13": {
@@ -15623,7 +15622,7 @@
    "trendFoil": 0.22
   },
   "tcg": {
-   "usdFoil": 0.45
+   "usdFoil": 0.44
   }
  },
  "69bc5bf3d308c64675ca8a16": {
@@ -15691,7 +15690,7 @@
    "trendFoil": 5.17
   },
   "tcg": {
-   "usdFoil": 5.5
+   "usdFoil": 5.61
   }
  },
  "69bc5bf3d308c64675ca8a1a": {
@@ -15708,7 +15707,7 @@
    "trendFoil": 0.12
   },
   "tcg": {
-   "usdFoil": 0.35
+   "usdFoil": 0.36
   }
  },
  "69bc5bf3d308c64675ca8a1b": {
@@ -15725,7 +15724,7 @@
    "trendFoil": 0.34
   },
   "tcg": {
-   "usdFoil": 1.03
+   "usdFoil": 1.06
   }
  },
  "69bc5bf3d308c64675ca8a1c": {
@@ -15742,7 +15741,7 @@
    "trendFoil": 0.16
   },
   "tcg": {
-   "usdFoil": 0.26
+   "usdFoil": 0.25
   }
  },
  "69bc5bf3d308c64675ca8a1d": {
@@ -15827,7 +15826,7 @@
    "trendFoil": 19.69
   },
   "tcg": {
-   "usdFoil": 23.58
+   "usdFoil": 22.99
   }
  },
  "69bc5bf4d308c64675ca8a22": {
@@ -15861,7 +15860,7 @@
    "trendFoil": 0.25
   },
   "tcg": {
-   "usdFoil": 0.58
+   "usdFoil": 0.57
   }
  },
  "69bc5bf4d308c64675ca8a24": {
@@ -15953,10 +15952,10 @@
   },
   "tcg": {
    "high": 40,
-   "low": 0.01,
+   "low": 0.15,
    "mid": 0.3,
    "usd": 0.23,
-   "usdFoil": 1.38
+   "usdFoil": 1.31
   }
  },
  "69bd162140ff39fe1396df8a": {
@@ -15977,7 +15976,7 @@
    "high": 3,
    "low": 0.05,
    "mid": 0.2,
-   "usd": 0.15,
+   "usd": 0.14,
    "usdFoil": 0.24
   }
  },
@@ -16042,9 +16041,9 @@
   "tcg": {
    "high": 3.3,
    "low": 0.1,
-   "mid": 0.32,
+   "mid": 0.31,
    "usd": 0.27,
-   "usdFoil": 3.23
+   "usdFoil": 3.21
   }
  },
  "69bd162140ff39fe1396df8e": {
@@ -16061,7 +16060,7 @@
    "trendFoil": 21.25
   },
   "tcg": {
-   "usdFoil": 25.02
+   "usdFoil": 25.28
   }
  },
  "69bd162140ff39fe1396df8f": {
@@ -16078,7 +16077,7 @@
    "trendFoil": 0.95
   },
   "tcg": {
-   "usdFoil": 0.58
+   "usdFoil": 0.57
   }
  },
  "69bff35458d0fbca04e93715": {
@@ -16095,7 +16094,7 @@
    "trendFoil": 13.82
   },
   "tcg": {
-   "usdFoil": 9.59
+   "usdFoil": 9.5
   }
  },
  "69bff35558d0fbca04e93716": {
@@ -16178,7 +16177,7 @@
    "low": 0.01,
    "mid": 0.18,
    "usd": 0.07,
-   "usdFoil": 0.2
+   "usdFoil": 0.21
   }
  },
  "69bff35558d0fbca04e9371a": {
@@ -16200,7 +16199,7 @@
    "low": 0.03,
    "mid": 0.2,
    "usd": 0.11,
-   "usdFoil": 0.29
+   "usdFoil": 0.27
   }
  },
  "69bff35558d0fbca04e9371b": {
@@ -16220,7 +16219,7 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.17,
+   "mid": 0.16,
    "usd": 0.09,
    "usdFoil": 0.2
   }
@@ -16239,7 +16238,7 @@
    "trendFoil": 13.28
   },
   "tcg": {
-   "usdFoil": 15.92
+   "usdFoil": 15.73
   }
  },
  "69bff35658d0fbca04e9371d": {
@@ -16256,7 +16255,7 @@
    "trendFoil": 15.09
   },
   "tcg": {
-   "usdFoil": 19.03
+   "usdFoil": 19.09
   }
  },
  "69bff35658d0fbca04e9371e": {
@@ -16317,7 +16316,7 @@
    "trendFoil": 17.59
   },
   "tcg": {
-   "usdFoil": 22.73
+   "usdFoil": 23.37
   }
  },
  "69bff35658d0fbca04e93721": {
@@ -16338,7 +16337,7 @@
    "high": 3,
    "low": 0.08,
    "mid": 0.25,
-   "usd": 0.16,
+   "usd": 0.15,
    "usdFoil": 1.06
   }
  },
@@ -16360,7 +16359,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.12,
+   "usd": 0.14,
    "usdFoil": 0.22
   }
  },
@@ -16382,7 +16381,7 @@
    "high": 3,
    "low": 0.03,
    "mid": 0.22,
-   "usd": 0.15,
+   "usd": 0.17,
    "usdFoil": 0.39
   }
  },
@@ -16425,7 +16424,7 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.18,
+   "mid": 0.17,
    "usd": 0.07,
    "usdFoil": 0.18
   }
@@ -16444,7 +16443,7 @@
    "trendFoil": 0.11
   },
   "tcg": {
-   "usdFoil": 0.16
+   "usdFoil": 0.17
   }
  },
  "69bff35658d0fbca04e93727": {
@@ -16461,7 +16460,7 @@
    "trendFoil": 0.31
   },
   "tcg": {
-   "usdFoil": 0.24
+   "usdFoil": 0.27
   }
  },
  "69bff35658d0fbca04e93728": {
@@ -16478,7 +16477,7 @@
    "trendFoil": 11.82
   },
   "tcg": {
-   "usdFoil": 19.35
+   "usdFoil": 20.18
   }
  },
  "69bff35658d0fbca04e93729": {
@@ -16495,7 +16494,7 @@
    "trendFoil": 0.15
   },
   "tcg": {
-   "usdFoil": 0.23
+   "usdFoil": 0.22
   }
  },
  "69bff35658d0fbca04e9372a": {
@@ -16515,7 +16514,7 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.17,
+   "mid": 0.16,
    "usd": 0.11,
    "usdFoil": 0.16
   }
@@ -16583,7 +16582,7 @@
    "low": 0.01,
    "mid": 0.15,
    "usd": 0.08,
-   "usdFoil": 0.23
+   "usdFoil": 0.24
   }
  },
  "69bff35758d0fbca04e9372e": {
@@ -16622,7 +16621,7 @@
    "trendFoil": 0.11
   },
   "tcg": {
-   "usdFoil": 0.16
+   "usdFoil": 0.17
   }
  },
  "69bff35758d0fbca04e93730": {
@@ -16661,7 +16660,7 @@
    "trendFoil": 11.4
   },
   "tcg": {
-   "usdFoil": 4.65
+   "usdFoil": 4.61
   }
  },
  "69bff35758d0fbca04e93732": {
@@ -16680,10 +16679,10 @@
   },
   "tcg": {
    "high": 3,
-   "low": 0.1,
-   "mid": 0.49,
-   "usd": 0.42,
-   "usdFoil": 1.43
+   "low": 0.19,
+   "mid": 0.48,
+   "usd": 0.41,
+   "usdFoil": 1.38
   }
  },
  "69bff35758d0fbca04e93733": {
@@ -16700,7 +16699,7 @@
    "trendFoil": 0.24
   },
   "tcg": {
-   "usdFoil": 0.33
+   "usdFoil": 0.31
   }
  },
  "69bff35758d0fbca04e93734": {
@@ -16717,7 +16716,7 @@
    "trendFoil": 2.91
   },
   "tcg": {
-   "usdFoil": 2.49
+   "usdFoil": 2.44
   }
  },
  "69bff35758d0fbca04e93735": {
@@ -16778,7 +16777,7 @@
    "trendFoil": 6.94
   },
   "tcg": {
-   "usdFoil": 4.99
+   "usdFoil": 5
   }
  },
  "69bff35758d0fbca04e93738": {
@@ -16795,7 +16794,7 @@
    "trendFoil": 9.21
   },
   "tcg": {
-   "usdFoil": 11.85
+   "usdFoil": 11.61
   }
  },
  "69bff35758d0fbca04e93739": {
@@ -16834,7 +16833,7 @@
    "trendFoil": 0.27
   },
   "tcg": {
-   "usdFoil": 0.35
+   "usdFoil": 0.33
   }
  },
  "69c43cd2c2f7428c5d24b4e1": {
@@ -16851,7 +16850,7 @@
    "trendFoil": 1.02
   },
   "tcg": {
-   "usdFoil": 0.72
+   "usdFoil": 0.77
   }
  },
  "69c43cd2c2f7428c5d24b4e2": {
@@ -16868,7 +16867,7 @@
    "trendFoil": 3.77
   },
   "tcg": {
-   "usdFoil": 5.36
+   "usdFoil": 5.32
   }
  },
  "69c43cd2c2f7428c5d24b4e3": {
@@ -16960,7 +16959,7 @@
    "trendFoil": 27.48
   },
   "tcg": {
-   "usdFoil": 31.65
+   "usdFoil": 31.73
   }
  },
  "69c43cd3c2f7428c5d24b4e9": {
@@ -16981,7 +16980,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.06,
+   "usd": 0.07,
    "usdFoil": 0.16
   }
  },
@@ -17025,7 +17024,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.16,
-   "usd": 0.11,
+   "usd": 0.1,
    "usdFoil": 0.18
   }
  },
@@ -17087,7 +17086,7 @@
    "trendFoil": 0.35
   },
   "tcg": {
-   "usdFoil": 0.34
+   "usdFoil": 0.38
   }
  },
  "69c43cd3c2f7428c5d24b4ef": {
@@ -17165,7 +17164,7 @@
    "trendFoil": 0.38
   },
   "tcg": {
-   "usdFoil": 0.37
+   "usdFoil": 0.33
   }
  },
  "69c43cd3c2f7428c5d24b4f3": {
@@ -17182,7 +17181,7 @@
    "trendFoil": 3.85
   },
   "tcg": {
-   "usdFoil": 2.77
+   "usdFoil": 2.94
   }
  },
  "69c43cd3c2f7428c5d24b4f4": {
@@ -17216,7 +17215,7 @@
    "trendFoil": 0.12
   },
   "tcg": {
-   "usdFoil": 0.22
+   "usdFoil": 0.21
   }
  },
  "69c43cd3c2f7428c5d24b4f6": {
@@ -17254,7 +17253,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.17,
+   "usd": 0.2,
    "usdFoil": 0.39
   }
  },
@@ -17348,7 +17347,7 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.2,
+   "mid": 0.19,
    "usd": 0.06,
    "usdFoil": 0.21
   }
@@ -17411,7 +17410,7 @@
    "trendFoil": 0.17
   },
   "tcg": {
-   "usdFoil": 0.2
+   "usdFoil": 0.21
   }
  },
  "69c4407d9288b1e85d94de91": {
@@ -17428,7 +17427,7 @@
    "trendFoil": 2.62
   },
   "tcg": {
-   "usdFoil": 1.41
+   "usdFoil": 1.43
   }
  },
  "69c4407d9288b1e85d94de92": {
@@ -17448,9 +17447,9 @@
   "tcg": {
    "high": 24,
    "low": 3.15,
-   "mid": 7.24,
-   "usd": 6.55,
-   "usdFoil": 9.42
+   "mid": 7.25,
+   "usd": 5.94,
+   "usdFoil": 9.43
   }
  },
  "69c4407d9288b1e85d94de93": {
@@ -17471,7 +17470,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.04,
+   "usd": 0.05,
    "usdFoil": 0.19
   }
  },
@@ -17511,7 +17510,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.12,
-   "usdFoil": 0.33
+   "usdFoil": 0.32
   }
  },
  "69c4407d9288b1e85d94de96": {
@@ -17572,7 +17571,7 @@
    "trendFoil": 3.81
   },
   "tcg": {
-   "usdFoil": 3.54
+   "usdFoil": 3.4
   }
  },
  "69c4407d9288b1e85d94de99": {
@@ -17589,7 +17588,7 @@
    "trendFoil": 11.1
   },
   "tcg": {
-   "usdFoil": 12.88
+   "usdFoil": 13.13
   }
  },
  "69c4407d9288b1e85d94de9a": {
@@ -17657,7 +17656,7 @@
    "trendFoil": 5.7
   },
   "tcg": {
-   "usdFoil": 4.03
+   "usdFoil": 3.83
   }
  },
  "69c4407d9288b1e85d94de9e": {
@@ -17759,7 +17758,7 @@
    "trendFoil": 94.07
   },
   "tcg": {
-   "usdFoil": 152.57
+   "usdFoil": 152.97
   }
  },
  "69c4407e9288b1e85d94dea4": {
@@ -17793,7 +17792,7 @@
    "trendFoil": 99.12
   },
   "tcg": {
-   "usdFoil": 123.2
+   "usdFoil": 123.16
   }
  },
  "69c4407e9288b1e85d94dea6": {
@@ -17831,7 +17830,7 @@
    "high": 3,
    "low": 0.03,
    "mid": 0.2,
-   "usd": 0.13,
+   "usd": 0.12,
    "usdFoil": 0.24
   }
  },
@@ -17849,7 +17848,7 @@
    "trendFoil": 1.05
   },
   "tcg": {
-   "usdFoil": 0.87
+   "usdFoil": 0.95
   }
  },
  "69c4407e9288b1e85d94dea9": {
@@ -17883,7 +17882,7 @@
    "trendFoil": 1.07
   },
   "tcg": {
-   "usdFoil": 0.53
+   "usdFoil": 0.56
   }
  },
  "69c4407e9288b1e85d94deab": {
@@ -18036,7 +18035,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.07,
+   "usd": 0.08,
    "usdFoil": 0.21
   }
  },
@@ -18058,8 +18057,8 @@
    "high": 3,
    "low": 0.03,
    "mid": 0.2,
-   "usd": 0.13,
-   "usdFoil": 0.31
+   "usd": 0.16,
+   "usdFoil": 0.3
   }
  },
  "69c56c6d7700f78fff1c7576": {
@@ -18081,7 +18080,7 @@
    "low": 0.02,
    "mid": 0.2,
    "usd": 0.14,
-   "usdFoil": 0.3
+   "usdFoil": 0.29
   }
  },
  "69c56c6d7700f78fff1c7577": {
@@ -18142,7 +18141,7 @@
    "trendFoil": 0.06
   },
   "tcg": {
-   "usdFoil": 0.24
+   "usdFoil": 0.23
   }
  },
  "69c56c6d7700f78fff1c757a": {
@@ -18159,7 +18158,7 @@
    "trendFoil": 0.16
   },
   "tcg": {
-   "usdFoil": 0.2
+   "usdFoil": 0.19
   }
  },
  "69c56c6d7700f78fff1c757b": {
@@ -18218,9 +18217,9 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.16,
+   "mid": 0.15,
    "usd": 0.08,
-   "usdFoil": 0.19
+   "usdFoil": 0.2
   }
  },
  "69c5be69bf82ff7cb69f428b": {
@@ -18232,7 +18231,7 @@
    "trendFoil": 1321.32
   },
   "tcg": {
-   "usdFoil": 1992.55
+   "usdFoil": 1980.56
   }
  },
  "69c5be69bf82ff7cb69f428c": {
@@ -18254,7 +18253,7 @@
    "low": 0.05,
    "mid": 0.2,
    "usd": 0.13,
-   "usdFoil": 0.31
+   "usdFoil": 0.32
   }
  },
  "69c5be69bf82ff7cb69f428d": {
@@ -18297,7 +18296,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.15,
+   "usd": 0.14,
    "usdFoil": 0.27
   }
  },
@@ -18319,8 +18318,8 @@
    "high": 3,
    "low": 0.02,
    "mid": 0.2,
-   "usd": 0.11,
-   "usdFoil": 0.28
+   "usd": 0.13,
+   "usdFoil": 0.26
   }
  },
  "69c5be69bf82ff7cb69f4290": {
@@ -18341,8 +18340,8 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.07,
-   "usdFoil": 0.26
+   "usd": 0.08,
+   "usdFoil": 0.25
   }
  },
  "69c5be69bf82ff7cb69f4291": {
@@ -18447,7 +18446,7 @@
    "trendFoil": 1.12
   },
   "tcg": {
-   "usdFoil": 0.72
+   "usdFoil": 0.67
   }
  },
  "69c5be6abf82ff7cb69f4296": {
@@ -18464,7 +18463,7 @@
    "trendFoil": 0.88
   },
   "tcg": {
-   "usdFoil": 0.86
+   "usdFoil": 0.69
   }
  },
  "69c5be6abf82ff7cb69f4297": {
@@ -18481,7 +18480,7 @@
    "trendFoil": 0.33
   },
   "tcg": {
-   "usdFoil": 0.26
+   "usdFoil": 0.25
   }
  },
  "69c5be6abf82ff7cb69f4298": {
@@ -18515,7 +18514,7 @@
    "trendFoil": 23.72
   },
   "tcg": {
-   "usdFoil": 25.93
+   "usdFoil": 24.98
   }
  },
  "69c5be6abf82ff7cb69f429a": {
@@ -18532,7 +18531,7 @@
    "trendFoil": 34.19
   },
   "tcg": {
-   "usdFoil": 41.66
+   "usdFoil": 41.8
   }
  },
  "69c5be6abf82ff7cb69f429b": {
@@ -18637,7 +18636,7 @@
    "low": 0.01,
    "mid": 0.15,
    "usd": 0.07,
-   "usdFoil": 0.16
+   "usdFoil": 0.17
   }
  },
  "69c8378d2c3db56eb7d760bb": {
@@ -18658,7 +18657,7 @@
    "high": 5,
    "low": 0.05,
    "mid": 0.2,
-   "usd": 0.15,
+   "usd": 0.14,
    "usdFoil": 0.38
   }
  },
@@ -18681,7 +18680,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.09,
-   "usdFoil": 0.22
+   "usdFoil": 0.21
   }
  },
  "69c8378d2c3db56eb7d760bd": {
@@ -18723,7 +18722,7 @@
   "tcg": {
    "high": 3,
    "low": 0.01,
-   "mid": 0.17,
+   "mid": 0.16,
    "usd": 0.05,
    "usdFoil": 0.17
   }
@@ -18746,7 +18745,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.18,
+   "usd": 0.17,
    "usdFoil": 0.27
   }
  },
@@ -18786,7 +18785,7 @@
    "trendFoil": 0.27
   },
   "tcg": {
-   "usdFoil": 0.26
+   "usdFoil": 0.25
   }
  },
  "69c8378d2c3db56eb7d760c2": {
@@ -18864,7 +18863,7 @@
    "trendFoil": 0.17
   },
   "tcg": {
-   "usdFoil": 0.17
+   "usdFoil": 0.15
   }
  },
  "69c8378d2c3db56eb7d760c6": {
@@ -18932,7 +18931,7 @@
    "trendFoil": 5.29
   },
   "tcg": {
-   "usdFoil": 8.17
+   "usdFoil": 8.29
   }
  },
  "69c8378d2c3db56eb7d760ca": {
@@ -18973,9 +18972,9 @@
   },
   "tcg": {
    "high": 3,
-   "low": 0.1,
-   "mid": 0.48,
-   "usd": 0.45,
+   "low": 0.25,
+   "mid": 0.49,
+   "usd": 0.48,
    "usdFoil": 2.33
   }
  },
@@ -19010,7 +19009,7 @@
    "trendFoil": 5.48
   },
   "tcg": {
-   "usdFoil": 4.45
+   "usdFoil": 4.56
   }
  },
  "69c8378e2c3db56eb7d760ce": {
@@ -19027,7 +19026,7 @@
    "trendFoil": 1.69
   },
   "tcg": {
-   "usdFoil": 1.32
+   "usdFoil": 1.3
   }
  },
  "69c8378e2c3db56eb7d760cf": {
@@ -19048,7 +19047,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.16,
-   "usd": 0.09,
+   "usd": 0.1,
    "usdFoil": 0.22
   }
  },
@@ -19092,8 +19091,8 @@
    "high": 3,
    "low": 0.07,
    "mid": 0.24,
-   "usd": 0.18,
-   "usdFoil": 0.52
+   "usd": 0.17,
+   "usdFoil": 0.53
   }
  },
  "69c8378e2c3db56eb7d760d2": {
@@ -19114,7 +19113,7 @@
    "high": 4.99,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.11,
+   "usd": 0.09,
    "usdFoil": 0.28
   }
  },
@@ -19192,8 +19191,8 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.14,
-   "usdFoil": 0.28
+   "usd": 0.12,
+   "usdFoil": 0.29
   }
  },
  "69c8378e2c3db56eb7d760d7": {
@@ -19276,7 +19275,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.1,
-   "usdFoil": 0.2
+   "usdFoil": 0.21
   }
  },
  "6a5175fcad64d2d80a4f0356": {
@@ -19312,9 +19311,9 @@
   },
   "tcg": {
    "high": 12.75,
-   "low": 0.75,
-   "mid": 1.7,
-   "usd": 0.9
+   "low": 0.2,
+   "mid": 1.64,
+   "usd": 0.79
   }
  },
  "6a517602ad64d2d80a4f0358": {
@@ -19331,7 +19330,7 @@
    "trendFoil": 0.84
   },
   "tcg": {
-   "usdFoil": 0.77
+   "usdFoil": 0.78
   }
  },
  "6a517602ad64d2d80a4f0359": {
@@ -19348,7 +19347,7 @@
    "trendFoil": 0.07
   },
   "tcg": {
-   "usdFoil": 0.26
+   "usdFoil": 0.25
   }
  },
  "6a517602ad64d2d80a4f035a": {
@@ -19399,7 +19398,7 @@
    "trendFoil": 0.09
   },
   "tcg": {
-   "usdFoil": 0.32
+   "usdFoil": 0.31
   }
  },
  "6a517602ad64d2d80a4f035d": {
@@ -19518,7 +19517,7 @@
    "trendFoil": 0.43
   },
   "tcg": {
-   "usdFoil": 0.53
+   "usdFoil": 0.52
   }
  },
  "6a517602ad64d2d80a4f0364": {
@@ -19586,7 +19585,7 @@
    "trendFoil": 0.14
   },
   "tcg": {
-   "usdFoil": 0.19
+   "usdFoil": 0.21
   }
  },
  "6a517603ad64d2d80a4f0368": {
@@ -19620,7 +19619,7 @@
    "trendFoil": 0.14
   },
   "tcg": {
-   "usdFoil": 0.66
+   "usdFoil": 0.64
   }
  },
  "6a517603ad64d2d80a4f036a": {
@@ -19642,7 +19641,7 @@
  },
  "6a517603ad64d2d80a4f036b": {
   "tcg": {
-   "usdFoil": 14.54
+   "usdFoil": 14.44
   }
  },
  "6a517603ad64d2d80a4f036c": {
@@ -19671,7 +19670,7 @@
    "trendFoil": 84.26
   },
   "tcg": {
-   "usdFoil": 52.45
+   "usdFoil": 52.65
   }
  },
  "6a517603ad64d2d80a4f036e": {
@@ -19722,7 +19721,7 @@
    "trendFoil": 43.29
   },
   "tcg": {
-   "usdFoil": 1.44
+   "usdFoil": 1.21
   }
  },
  "6a517603ad64d2d80a4f0371": {
@@ -19763,7 +19762,7 @@
    "trendFoil": 39.73
   },
   "tcg": {
-   "usdFoil": 27.14
+   "usdFoil": 27.2
   }
  },
  "6a56ab94ff602fd324f475f9": {
@@ -19780,7 +19779,7 @@
    "trendFoil": 7.77
   },
   "tcg": {
-   "usdFoil": 5.31
+   "usdFoil": 5.26
   }
  },
  "6a56ab94ff602fd324f475fa": {
@@ -19797,7 +19796,7 @@
    "trendFoil": 1.4
   },
   "tcg": {
-   "usdFoil": 0.62
+   "usdFoil": 0.61
   }
  },
  "6a56ab94ff602fd324f475fb": {
@@ -19814,7 +19813,7 @@
    "trendFoil": 8.2
   },
   "tcg": {
-   "usdFoil": 4.85
+   "usdFoil": 4.91
   }
  },
  "6a56ab94ff602fd324f475fc": {
@@ -19848,7 +19847,7 @@
    "trendFoil": 0.81
   },
   "tcg": {
-   "usdFoil": 0.32
+   "usdFoil": 0.31
   }
  },
  "6a56ab94ff602fd324f475fe": {
@@ -19865,7 +19864,7 @@
    "trendFoil": 2.79
   },
   "tcg": {
-   "usdFoil": 1.1
+   "usdFoil": 1.09
   }
  },
  "6a56ab94ff602fd324f475ff": {
@@ -19886,7 +19885,7 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.05,
+   "usd": 0.04,
    "usdFoil": 0.18
   }
  },
@@ -20050,7 +20049,7 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.03,
+   "usd": 0.04,
    "usdFoil": 0.15
   }
  },
@@ -20085,7 +20084,7 @@
    "trendFoil": 77.2
   },
   "tcg": {
-   "usdFoil": 92.57
+   "usdFoil": 92.6
   }
  },
  "6a56ab95ff602fd324f4760b": {
@@ -20123,7 +20122,7 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.08,
+   "usd": 0.07,
    "usdFoil": 0.16
   }
  },
@@ -20141,7 +20140,7 @@
    "trendFoil": 1.46
   },
   "tcg": {
-   "usdFoil": 0.47
+   "usdFoil": 0.48
   }
  },
  "6a56ab95ff602fd324f4760e": {
@@ -20175,7 +20174,7 @@
    "trendFoil": 1.22
   },
   "tcg": {
-   "usdFoil": 0.78
+   "usdFoil": 0.9
   }
  },
  "6a56ab95ff602fd324f47610": {
@@ -20192,7 +20191,7 @@
    "trendFoil": 0.17
   },
   "tcg": {
-   "usdFoil": 0.13
+   "usdFoil": 0.12
   }
  },
  "6a56ab95ff602fd324f47611": {
@@ -20209,7 +20208,7 @@
    "trendFoil": 0.92
   },
   "tcg": {
-   "usdFoil": 0.44
+   "usdFoil": 0.46
   }
  },
  "6a56ab95ff602fd324f47612": {
@@ -20260,7 +20259,7 @@
    "trendFoil": 39.73
   },
   "tcg": {
-   "usdFoil": 61.5
+   "usdFoil": 61.49
   }
  },
  "6a56ab95ff602fd324f47615": {
@@ -20277,7 +20276,7 @@
    "trendFoil": 0.07
   },
   "tcg": {
-   "usdFoil": 0.18
+   "usdFoil": 0.17
   }
  },
  "6a56ab96ff602fd324f47616": {
@@ -20367,7 +20366,7 @@
    "trendFoil": 0.17
   },
   "tcg": {
-   "usdFoil": 0.22
+   "usdFoil": 0.16
   }
  },
  "6a56ab96ff602fd324f4761b": {
@@ -20384,7 +20383,7 @@
    "trendFoil": 0.1
   },
   "tcg": {
-   "usdFoil": 0.11
+   "usdFoil": 0.17
   }
  },
  "6a56ab96ff602fd324f4761c": {
@@ -20440,7 +20439,7 @@
    "trendFoil": 0.12
   },
   "tcg": {
-   "usdFoil": 0.14
+   "usdFoil": 0.19
   }
  },
  "6a56ab96ff602fd324f4761f": {
@@ -20479,7 +20478,7 @@
    "trendFoil": 0.12
   },
   "tcg": {
-   "usdFoil": 0.28
+   "usdFoil": 0.27
   }
  },
  "6a56ab96ff602fd324f47621": {
@@ -20591,7 +20590,7 @@
    "trendFoil": 0.83
   },
   "tcg": {
-   "usdFoil": 0.35
+   "usdFoil": 0.36
   }
  },
  "6a56ab97ff602fd324f47627": {
@@ -20608,7 +20607,7 @@
    "trendFoil": 2.19
   },
   "tcg": {
-   "usdFoil": 1.45
+   "usdFoil": 1.37
   }
  },
  "6a56ab97ff602fd324f47628": {
@@ -20642,7 +20641,7 @@
    "trendFoil": 1.63
   },
   "tcg": {
-   "usdFoil": 0.52
+   "usdFoil": 0.49
   }
  },
  "6a56ab97ff602fd324f4762a": {
@@ -20654,7 +20653,7 @@
    "trendFoil": 62.92
   },
   "tcg": {
-   "usdFoil": 65.16
+   "usdFoil": 64.55
   }
  },
  "6a56ab97ff602fd324f4762b": {
@@ -20710,7 +20709,7 @@
    "trendFoil": 3.24
   },
   "tcg": {
-   "usdFoil": 2.49
+   "usdFoil": 2.46
   }
  },
  "6a56ab97ff602fd324f4762e": {
@@ -20744,7 +20743,7 @@
    "trendFoil": 1.81
   },
   "tcg": {
-   "usdFoil": 0.68
+   "usdFoil": 0.69
   }
  },
  "6a56ab97ff602fd324f47630": {
@@ -20777,8 +20776,8 @@
    "high": 20,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.12,
-   "usdFoil": 0.35
+   "usd": 0.13,
+   "usdFoil": 0.34
   }
  },
  "6a56ab97ff602fd324f47632": {
@@ -20822,7 +20821,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.11,
-   "usdFoil": 0.34
+   "usdFoil": 0.35
   }
  },
  "6a56ab97ff602fd324f47634": {
@@ -20839,7 +20838,7 @@
    "trendFoil": 8.81
   },
   "tcg": {
-   "usdFoil": 3.39
+   "usdFoil": 3.29
   }
  },
  "6a56ab97ff602fd324f47635": {
@@ -20856,7 +20855,7 @@
    "trendFoil": 15.48
   },
   "tcg": {
-   "usdFoil": 9.09
+   "usdFoil": 9.94
   }
  },
  "6a56ab97ff602fd324f47636": {
@@ -20873,7 +20872,7 @@
    "trendFoil": 0.09
   },
   "tcg": {
-   "usdFoil": 0.19
+   "usdFoil": 0.18
   }
  },
  "6a56ab97ff602fd324f47637": {
@@ -20885,7 +20884,7 @@
    "trendFoil": 108.93
   },
   "tcg": {
-   "usdFoil": 123.07
+   "usdFoil": 123.23
   }
  },
  "6a56ab97ff602fd324f47638": {
@@ -20902,7 +20901,7 @@
    "trendFoil": 0.08
   },
   "tcg": {
-   "usdFoil": 0.16
+   "usdFoil": 0.17
   }
  },
  "6a56ab98ff602fd324f47639": {
@@ -20936,7 +20935,7 @@
    "trendFoil": 2.06
   },
   "tcg": {
-   "usdFoil": 0.83
+   "usdFoil": 0.85
   }
  },
  "6a56ab98ff602fd324f4763b": {
@@ -20953,7 +20952,7 @@
    "trendFoil": 0.13
   },
   "tcg": {
-   "usdFoil": 0.13
+   "usdFoil": 0.16
   }
  },
  "6a56ab98ff602fd324f4763c": {
@@ -20970,7 +20969,7 @@
    "trendFoil": 1.6
   },
   "tcg": {
-   "usdFoil": 0.54
+   "usdFoil": 0.55
   }
  },
  "6a56ab98ff602fd324f4763d": {
@@ -21026,7 +21025,7 @@
    "high": 20,
    "low": 0.03,
    "mid": 0.2,
-   "usd": 0.11,
+   "usd": 0.12,
    "usdFoil": 6.28
   }
  },
@@ -21065,7 +21064,7 @@
    "high": 20,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.07,
+   "usd": 0.06,
    "usdFoil": 0.24
   }
  },
@@ -21117,7 +21116,7 @@
    "trendFoil": 0.13
   },
   "tcg": {
-   "usdFoil": 0.17
+   "usdFoil": 0.18
   }
  },
  "6a56ab98ff602fd324f47645": {
@@ -21134,7 +21133,7 @@
    "trendFoil": 1.2
   },
   "tcg": {
-   "usdFoil": 0.85
+   "usdFoil": 0.84
   }
  },
  "6a56ab98ff602fd324f47646": {
@@ -21154,7 +21153,7 @@
   "tcg": {
    "high": 20,
    "low": 0.01,
-   "mid": 0.18,
+   "mid": 0.19,
    "usd": 0.1,
    "usdFoil": 0.26
   }
@@ -21195,7 +21194,7 @@
    "trendFoil": 2.48
   },
   "tcg": {
-   "usdFoil": 1.47
+   "usdFoil": 1.61
   }
  },
  "6a56ab98ff602fd324f47649": {
@@ -21216,7 +21215,7 @@
    "high": 20,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.06,
+   "usd": 0.05,
    "usdFoil": 0.24
   }
  },
@@ -21233,7 +21232,7 @@
   "tcg": {
    "high": 20,
    "low": 0.02,
-   "mid": 0.18,
+   "mid": 0.16,
    "usd": 0.11
   }
  },
@@ -21256,7 +21255,7 @@
    "low": 0.01,
    "mid": 0.25,
    "usd": 0.22,
-   "usdFoil": 0.32
+   "usdFoil": 0.31
   }
  },
  "6a56ab99ff602fd324f4764c": {
@@ -21361,7 +21360,7 @@
    "trendFoil": 0.13
   },
   "tcg": {
-   "usdFoil": 0.23
+   "usdFoil": 0.24
   }
  },
  "6a56ab99ff602fd324f47651": {
@@ -21381,9 +21380,9 @@
   "tcg": {
    "high": 20,
    "low": 0.01,
-   "mid": 0.36,
-   "usd": 0.33,
-   "usdFoil": 4.05
+   "mid": 0.35,
+   "usd": 0.35,
+   "usdFoil": 4.22
   }
  },
  "6a56ab99ff602fd324f47652": {
@@ -21478,7 +21477,7 @@
    "trendFoil": 1.7
   },
   "tcg": {
-   "usdFoil": 0.97
+   "usdFoil": 0.94
   }
  },
  "6a56ab99ff602fd324f47657": {
@@ -21551,7 +21550,7 @@
    "trendFoil": 0.13
   },
   "tcg": {
-   "usdFoil": 0.11
+   "usdFoil": 0.12
   }
  },
  "6a56ab99ff602fd324f4765b": {
@@ -21629,7 +21628,7 @@
    "trendFoil": 10.12
   },
   "tcg": {
-   "usdFoil": 7.44
+   "usdFoil": 7.46
   }
  },
  "6a56ab9aff602fd324f4765f": {
@@ -21651,7 +21650,7 @@
    "low": 0.01,
    "mid": 0.15,
    "usd": 0.07,
-   "usdFoil": 0.19
+   "usdFoil": 0.2
   }
  },
  "6a56ab9aff602fd324f47660": {
@@ -21712,7 +21711,7 @@
    "trendFoil": 1.8
   },
   "tcg": {
-   "usdFoil": 1.02
+   "usdFoil": 1.01
   }
  },
  "6a56ab9aff602fd324f47663": {
@@ -21729,7 +21728,7 @@
    "trendFoil": 2.5
   },
   "tcg": {
-   "usdFoil": 0.97
+   "usdFoil": 0.98
   }
  },
  "6a56ab9aff602fd324f47664": {
@@ -21763,7 +21762,7 @@
    "trendFoil": 1.11
   },
   "tcg": {
-   "usdFoil": 0.42
+   "usdFoil": 0.41
   }
  },
  "6a56ab9aff602fd324f47666": {
@@ -21797,7 +21796,7 @@
    "trendFoil": 6.77
   },
   "tcg": {
-   "usdFoil": 4.05
+   "usdFoil": 4.09
   }
  },
  "6a56ab9aff602fd324f47668": {
@@ -21853,7 +21852,7 @@
    "trendFoil": 15.12
   },
   "tcg": {
-   "usdFoil": 15.5
+   "usdFoil": 15.38
   }
  },
  "6a56ab9aff602fd324f4766b": {
@@ -21887,7 +21886,7 @@
    "trendFoil": 0.06
   },
   "tcg": {
-   "usdFoil": 0.14
+   "usdFoil": 0.17
   }
  },
  "6a56ab9aff602fd324f4766d": {
@@ -21904,7 +21903,7 @@
    "trendFoil": 0.44
   },
   "tcg": {
-   "usdFoil": 0.26
+   "usdFoil": 0.22
   }
  },
  "6a56ab9aff602fd324f4766e": {
@@ -21921,7 +21920,7 @@
    "trendFoil": 0.99
   },
   "tcg": {
-   "usdFoil": 0.63
+   "usdFoil": 0.76
   }
  },
  "6a56ab9aff602fd324f4766f": {
@@ -21942,7 +21941,7 @@
    "high": 20,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.14,
+   "usd": 0.13,
    "usdFoil": 0.31
   }
  },
@@ -21964,7 +21963,7 @@
    "high": 20,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.07,
+   "usd": 0.06,
    "usdFoil": 0.16
   }
  },
@@ -21986,8 +21985,8 @@
    "high": 20,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.13,
-   "usdFoil": 0.28
+   "usd": 0.09,
+   "usdFoil": 0.29
   }
  },
  "6a56ab9aff602fd324f47672": {
@@ -22038,7 +22037,7 @@
    "trendFoil": 0.1
   },
   "tcg": {
-   "usdFoil": 0.15
+   "usdFoil": 0.16
   }
  },
  "6a56ab9bff602fd324f47675": {
@@ -22111,7 +22110,7 @@
    "trendFoil": 2.68
   },
   "tcg": {
-   "usdFoil": 1.38
+   "usdFoil": 1.41
   }
  },
  "6a56ab9bff602fd324f47679": {
@@ -22179,7 +22178,7 @@
    "trendFoil": 33.92
   },
   "tcg": {
-   "usdFoil": 34.76
+   "usdFoil": 34.48
   }
  },
  "6a56ab9fff602fd324f4767d": {
@@ -22240,7 +22239,7 @@
    "trendFoil": 0.17
   },
   "tcg": {
-   "usdFoil": 0.21
+   "usdFoil": 0.2
   }
  },
  "6a56aba0ff602fd324f47680": {
@@ -22257,7 +22256,7 @@
    "trendFoil": 0.94
   },
   "tcg": {
-   "usdFoil": 0.67
+   "usdFoil": 0.73
   }
  },
  "6a56aba0ff602fd324f47681": {
@@ -22312,7 +22311,7 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.1,
+   "usd": 0.11,
    "usdFoil": 0.43
   }
  },
@@ -22352,7 +22351,7 @@
    "trendFoil": 0.9
   },
   "tcg": {
-   "usdFoil": 0.41
+   "usdFoil": 0.4
   }
  },
  "6a56aba0ff602fd324f47686": {
@@ -22369,7 +22368,7 @@
    "trendFoil": 0.15
   },
   "tcg": {
-   "usdFoil": 0.17
+   "usdFoil": 0.16
   }
  },
  "6a56aba0ff602fd324f47687": {
@@ -22403,7 +22402,7 @@
    "trendFoil": 57.5
   },
   "tcg": {
-   "usdFoil": 69.54
+   "usdFoil": 69.42
   }
  },
  "6a56aba0ff602fd324f47689": {
@@ -22420,7 +22419,7 @@
    "trendFoil": 0.33
   },
   "tcg": {
-   "usdFoil": 0.28
+   "usdFoil": 0.3
   }
  },
  "6a56aba0ff602fd324f4768a": {
@@ -22532,7 +22531,7 @@
    "trendFoil": 2.26
   },
   "tcg": {
-   "usdFoil": 0.74
+   "usdFoil": 0.73
   }
  },
  "6a56aba0ff602fd324f47690": {
@@ -22571,7 +22570,7 @@
    "trendFoil": 0.68
   },
   "tcg": {
-   "usdFoil": 0.35
+   "usdFoil": 0.34
   }
  },
  "6a56aba1ff602fd324f47692": {
@@ -22632,7 +22631,7 @@
    "trendFoil": 1.22
   },
   "tcg": {
-   "usdFoil": 0.59
+   "usdFoil": 0.55
   }
  },
  "6a590eef0e5d4c92d5d1efdf": {
@@ -22731,8 +22730,8 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.11,
-   "usdFoil": 0.35
+   "usd": 0.13,
+   "usdFoil": 0.34
   }
  },
  "6a590eef0e5d4c92d5d1efe4": {
@@ -22749,7 +22748,7 @@
    "trendFoil": 0.58
   },
   "tcg": {
-   "usdFoil": 0.32
+   "usdFoil": 0.33
   }
  },
  "6a590eef0e5d4c92d5d1efe5": {
@@ -22770,7 +22769,7 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.1,
+   "usd": 0.09,
    "usdFoil": 0.19
   }
  },
@@ -22788,7 +22787,7 @@
    "trendFoil": 0.56
   },
   "tcg": {
-   "usdFoil": 0.36
+   "usdFoil": 0.33
   }
  },
  "6a590eef0e5d4c92d5d1efe7": {
@@ -22828,10 +22827,10 @@
    "trendFoil": 0.21
   },
   "tcg": {
-   "high": 6.99,
+   "high": 10,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.11,
+   "usd": 0.1,
    "usdFoil": 0.23
   }
  },
@@ -22853,7 +22852,7 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.19,
-   "usd": 0.09,
+   "usd": 0.07,
    "usdFoil": 0.28
   }
  },
@@ -22875,7 +22874,7 @@
    "high": 20,
    "low": 0.03,
    "mid": 0.2,
-   "usd": 0.15,
+   "usd": 0.13,
    "usdFoil": 0.34
   }
  },
@@ -22958,7 +22957,7 @@
    "high": 20,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.07,
+   "usd": 0.08,
    "usdFoil": 0.17
   }
  },
@@ -22980,7 +22979,7 @@
    "high": 20,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.05,
+   "usd": 0.04,
    "usdFoil": 0.19
   }
  },
@@ -22998,7 +22997,7 @@
    "trendFoil": 4.15
   },
   "tcg": {
-   "usdFoil": 2.1
+   "usdFoil": 2.07
   }
  },
  "6a590ef00e5d4c92d5d1eff1": {
@@ -23015,7 +23014,7 @@
    "trendFoil": 7.82
   },
   "tcg": {
-   "usdFoil": 7.24
+   "usdFoil": 6.91
   }
  },
  "6a590ef00e5d4c92d5d1eff2": {
@@ -23036,7 +23035,7 @@
    "high": 20,
    "low": 0.01,
    "mid": 0.19,
-   "usd": 0.1,
+   "usd": 0.11,
    "usdFoil": 0.21
   }
  },
@@ -23120,7 +23119,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.15,
-   "usdFoil": 0.35
+   "usdFoil": 0.36
   }
  },
  "6a590ef10e5d4c92d5d1eff7": {
@@ -23242,7 +23241,7 @@
    "trendFoil": 1.46
   },
   "tcg": {
-   "usdFoil": 0.56
+   "usdFoil": 0.55
   }
  },
  "6a590ef10e5d4c92d5d1effd": {
@@ -23359,7 +23358,7 @@
    "low": 0.01,
    "mid": 0.25,
    "usd": 0.17,
-   "usdFoil": 0.36
+   "usdFoil": 0.34
   }
  },
  "6a590ef10e5d4c92d5d1f003": {
@@ -23401,9 +23400,9 @@
   "tcg": {
    "high": 3.99,
    "low": 0.01,
-   "mid": 0.2,
-   "usd": 0.15,
-   "usdFoil": 0.55
+   "mid": 0.21,
+   "usd": 0.16,
+   "usdFoil": 0.56
   }
  },
  "6a590ef20e5d4c92d5d1f005": {
@@ -23525,7 +23524,7 @@
    "trendFoil": 0.52
   },
   "tcg": {
-   "usdFoil": 0.31
+   "usdFoil": 0.37
   }
  },
  "6a5a92b3fe2355878c40cc88": {
@@ -23559,7 +23558,7 @@
    "trendFoil": 51.7
   },
   "tcg": {
-   "usdFoil": 46.39
+   "usdFoil": 46.13
   }
  },
  "6a5a92b4fe2355878c40cc8a": {
@@ -23659,7 +23658,7 @@
    "trendFoil": 90.73
   },
   "tcg": {
-   "usdFoil": 82.96
+   "usdFoil": 84.38
   }
  },
  "6a5a92b4fe2355878c40cc8f": {
@@ -23803,7 +23802,7 @@
    "low": 0.01,
    "mid": 0.15,
    "usd": 0.05,
-   "usdFoil": 0.16
+   "usdFoil": 0.17
   }
  },
  "6a5a92b5fe2355878c40cc96": {
@@ -23845,7 +23844,7 @@
   "tcg": {
    "high": 20,
    "low": 0.01,
-   "mid": 0.17,
+   "mid": 0.18,
    "usd": 0.07,
    "usdFoil": 0.25
   }
@@ -23868,7 +23867,7 @@
    "high": 20,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.09,
+   "usd": 0.11,
    "usdFoil": 0.32
   }
  },
@@ -23890,7 +23889,7 @@
    "high": 20,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.1,
+   "usd": 0.11,
    "usdFoil": 0.37
   }
  },
@@ -23930,7 +23929,7 @@
    "trendFoil": 41.32
   },
   "tcg": {
-   "usdFoil": 33.07
+   "usdFoil": 33.06
   }
  },
  "6a5a92b5fe2355878c40cc9c": {
@@ -23969,7 +23968,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.08,
-   "usdFoil": 0.27
+   "usdFoil": 0.28
   }
  },
  "6a5a92b6fe2355878c40cc9e": {
@@ -23990,8 +23989,8 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.13,
-   "usdFoil": 0.33
+   "usd": 0.1,
+   "usdFoil": 0.3
   }
  },
  "6a5a92b6fe2355878c40cc9f": {
@@ -24008,7 +24007,7 @@
    "trendFoil": 0.19
   },
   "tcg": {
-   "usdFoil": 0.25
+   "usdFoil": 0.24
   }
  },
  "6a5fd1037dd422cf1aaca13c": {
@@ -24150,7 +24149,7 @@
    "trendFoil": 2.88
   },
   "tcg": {
-   "usdFoil": 5.67
+   "usdFoil": 5.72
   }
  },
  "sup-opp-v-058-c-219": {
@@ -24167,7 +24166,7 @@
    "trendFoil": 1.06
   },
   "tcg": {
-   "usdFoil": 124.74
+   "usdFoil": 99.53
   }
  },
  "sup-opp-v-120-c-219": {
@@ -24196,7 +24195,7 @@
    "trendFoil": 45.22
   },
   "tcg": {
-   "usdFoil": 92.44
+   "usdFoil": 92.3
   }
  },
  "sup-opp-v-139-t-221": {
@@ -24213,7 +24212,7 @@
    "trendFoil": 2.17
   },
   "tcg": {
-   "usdFoil": 7.68
+   "usdFoil": 7.62
   }
  },
  "sup-opp-v-181-m-219": {
@@ -24256,9 +24255,9 @@
  },
  "sup-opp-v-199-m-219": {
   "tcg": {
-   "high": 3420,
+   "high": 3400,
    "low": 3000,
-   "mid": 3400,
+   "mid": 3200,
    "usd": 2400
   }
  },
@@ -24298,7 +24297,7 @@
  },
  "sup-opp-ven-029": {
   "tcg": {
-   "usdFoil": 0.38
+   "usdFoil": 0.35
   }
  },
  "sup-opp-ven-037": {
@@ -24323,32 +24322,32 @@
  },
  "sup-opp-ven-058": {
   "tcg": {
-   "usdFoil": 1.01
+   "usdFoil": 1.04
   }
  },
  "sup-opp-ven-069b": {
   "tcg": {
-   "usdFoil": 64.53
+   "usdFoil": 64.42
   }
  },
  "sup-opp-ven-071": {
   "tcg": {
-   "usdFoil": 0.18
+   "usdFoil": 0.17
   }
  },
  "sup-opp-ven-076": {
   "tcg": {
-   "usdFoil": 0.26
+   "usdFoil": 0.25
   }
  },
  "sup-opp-ven-082": {
   "tcg": {
-   "usdFoil": 0.19
+   "usdFoil": 0.18
   }
  },
  "sup-opp-ven-097": {
   "tcg": {
-   "usdFoil": 1.18
+   "usdFoil": 1.15
   }
  },
  "sup-opp-ven-099": {
@@ -24358,12 +24357,12 @@
  },
  "sup-opp-ven-101": {
   "tcg": {
-   "usdFoil": 0.29
+   "usdFoil": 0.28
   }
  },
  "sup-opp-ven-118": {
   "tcg": {
-   "usdFoil": 0.16
+   "usdFoil": 0.15
   }
  },
  "sup-opp-ven-123": {
@@ -24390,7 +24389,7 @@
    "trendFoil": 3.74
   },
   "tcg": {
-   "usdFoil": 7.24
+   "usdFoil": 7.49
   }
  },
  "sup-opp-ven-r02b": {
@@ -24407,7 +24406,7 @@
    "trendFoil": 3.66
   },
   "tcg": {
-   "usdFoil": 7.14
+   "usdFoil": 7.1
   }
  },
  "sup-opp-ven-r03b": {
@@ -24424,7 +24423,7 @@
    "trendFoil": 4.88
   },
   "tcg": {
-   "usdFoil": 9.74
+   "usdFoil": 9.58
   }
  },
  "sup-opp-ven-r04b": {
@@ -24441,7 +24440,7 @@
    "trendFoil": 2.4
   },
   "tcg": {
-   "usdFoil": 1.78
+   "usdFoil": 1.75
   }
  },
  "sup-opp-ven-r05b": {
@@ -24475,7 +24474,7 @@
    "trendFoil": 2.75
   },
   "tcg": {
-   "usdFoil": 5.53
+   "usdFoil": 5.37
   }
  },
  "sup-opp-x-022-221": {
@@ -24492,7 +24491,7 @@
    "trendFoil": 0.77
   },
   "tcg": {
-   "usdFoil": 0.99
+   "usdFoil": 1.08
   }
  },
  "sup-opp-x-025-221": {
@@ -24518,7 +24517,7 @@
    "trendFoil": 22.58
   },
   "tcg": {
-   "usdFoil": 34.02
+   "usdFoil": 34.19
   }
  },
  "sup-opp-x-171-298": {
@@ -24581,7 +24580,7 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.16,
+   "mid": 0.15,
    "usd": 0.04,
    "usdFoil": 0.26
   }
@@ -24627,7 +24626,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.13,
-   "usdFoil": 0.43
+   "usdFoil": 0.4
   }
  },
  "sup-rad-004": {
@@ -24669,9 +24668,9 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.17,
+   "mid": 0.16,
    "usd": 0.06,
-   "usdFoil": 0.17
+   "usdFoil": 0.16
   }
  },
  "sup-rad-006": {
@@ -24713,7 +24712,7 @@
   "tcg": {
    "high": 10,
    "low": 0.01,
-   "mid": 0.17,
+   "mid": 0.15,
    "usd": 0.07,
    "usdFoil": 0.23
   }
@@ -24824,8 +24823,8 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.1,
-   "usdFoil": 0.38
+   "usd": 0.12,
+   "usdFoil": 0.37
   }
  },
  "sup-rad-013": {
@@ -24843,11 +24842,11 @@
    "trendFoil": 0.28
   },
   "tcg": {
-   "high": 3.46,
+   "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.14,
-   "usdFoil": 0.47
+   "usd": 0.15,
+   "usdFoil": 0.44
   }
  },
  "sup-rad-014": {
@@ -24868,8 +24867,8 @@
    "high": 30,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.13,
-   "usdFoil": 0.33
+   "usd": 0.16,
+   "usdFoil": 0.32
   }
  },
  "sup-rad-015": {
@@ -24941,7 +24940,7 @@
    "trendFoil": 0.14
   },
   "tcg": {
-   "usdFoil": 0.17
+   "usdFoil": 0.16
   }
  },
  "sup-rad-020a": {
@@ -24953,7 +24952,7 @@
    "trendFoil": 2.09
   },
   "tcg": {
-   "usdFoil": 0.95
+   "usdFoil": 0.96
   }
  },
  "sup-rad-021": {
@@ -24965,7 +24964,7 @@
    "trendFoil": 1.84
   },
   "tcg": {
-   "usdFoil": 0.94
+   "usdFoil": 0.97
   }
  },
  "sup-rad-021a": {
@@ -24977,7 +24976,7 @@
    "trendFoil": 4.58
   },
   "tcg": {
-   "usdFoil": 2.82
+   "usdFoil": 2.81
   }
  },
  "sup-rad-022": {
@@ -25001,7 +25000,7 @@
    "trendFoil": 0.87
   },
   "tcg": {
-   "usdFoil": 0.58
+   "usdFoil": 0.61
   }
  },
  "sup-rad-023a": {
@@ -25013,7 +25012,7 @@
    "trendFoil": 2.56
   },
   "tcg": {
-   "usdFoil": 2.57
+   "usdFoil": 2.55
   }
  },
  "sup-rad-024": {
@@ -25099,7 +25098,7 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.16,
+   "mid": 0.15,
    "usd": 0.09,
    "usdFoil": 0.24
   }
@@ -25144,8 +25143,8 @@
    "high": 4,
    "low": 0.01,
    "mid": 0.18,
-   "usd": 0.1,
-   "usdFoil": 0.3
+   "usd": 0.09,
+   "usdFoil": 0.31
   }
  },
  "sup-rad-030": {
@@ -25189,7 +25188,7 @@
    "low": 0.01,
    "mid": 0.15,
    "usd": 0.06,
-   "usdFoil": 0.23
+   "usdFoil": 0.22
   }
  },
  "sup-rad-032": {
@@ -25210,7 +25209,7 @@
    "high": 4,
    "low": 0.01,
    "mid": 0.25,
-   "usd": 0.18,
+   "usd": 0.16,
    "usdFoil": 0.74
   }
  },
@@ -25254,8 +25253,8 @@
    "high": 4,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.16,
-   "usdFoil": 0.36
+   "usd": 0.15,
+   "usdFoil": 0.37
   }
  },
  "sup-rad-035": {
@@ -25319,7 +25318,7 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.19,
+   "mid": 0.18,
    "usd": 0.06,
    "usdFoil": 0.23
   }
@@ -25357,7 +25356,7 @@
    "trendFoil": 0.11
   },
   "tcg": {
-   "usdFoil": 0.14
+   "usdFoil": 0.12
   }
  },
  "sup-rad-041": {
@@ -25369,7 +25368,7 @@
    "trendFoil": 0.51
   },
   "tcg": {
-   "usdFoil": 0.35
+   "usdFoil": 0.37
   }
  },
  "sup-rad-042": {
@@ -25381,7 +25380,7 @@
    "trendFoil": 0.25
   },
   "tcg": {
-   "usdFoil": 0.23
+   "usdFoil": 0.25
   }
  },
  "sup-rad-042a": {
@@ -25393,7 +25392,7 @@
    "trendFoil": 4.53
   },
   "tcg": {
-   "usdFoil": 9.36
+   "usdFoil": 9.58
   }
  },
  "sup-rad-043": {
@@ -25417,7 +25416,7 @@
    "trendFoil": 1.74
   },
   "tcg": {
-   "usdFoil": 2.4
+   "usdFoil": 2.41
   }
  },
  "sup-rad-044": {
@@ -25429,7 +25428,7 @@
    "trendFoil": 1.44
   },
   "tcg": {
-   "usdFoil": 1.14
+   "usdFoil": 1.36
   }
  },
  "sup-rad-045": {
@@ -25441,7 +25440,7 @@
    "trendFoil": 2.3
   },
   "tcg": {
-   "usdFoil": 0.39
+   "usdFoil": 0.4
   }
  },
  "sup-rad-045a": {
@@ -25453,7 +25452,7 @@
    "trendFoil": 0.92
   },
   "tcg": {
-   "usdFoil": 1.2
+   "usdFoil": 1.19
   }
  },
  "sup-rad-046": {
@@ -25465,7 +25464,7 @@
    "trendFoil": 1.19
   },
   "tcg": {
-   "usdFoil": 1.12
+   "usdFoil": 1.1
   }
  },
  "sup-rad-047": {
@@ -25485,7 +25484,7 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.16,
+   "mid": 0.15,
    "usd": 0.05,
    "usdFoil": 0.19
   }
@@ -25509,7 +25508,7 @@
    "low": 0.01,
    "mid": 0.15,
    "usd": 0.05,
-   "usdFoil": 0.23
+   "usdFoil": 0.22
   }
  },
  "sup-rad-049": {
@@ -25617,7 +25616,7 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.18,
+   "mid": 0.17,
    "usd": 0.08,
    "usdFoil": 0.18
   }
@@ -25683,9 +25682,9 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.16,
+   "mid": 0.15,
    "usd": 0.08,
-   "usdFoil": 0.19
+   "usdFoil": 0.2
   }
  },
  "sup-rad-057": {
@@ -25772,8 +25771,8 @@
    "high": 4.99,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.18,
-   "usdFoil": 2.27
+   "usd": 0.19,
+   "usdFoil": 2.48
   }
  },
  "sup-rad-061": {
@@ -25785,7 +25784,7 @@
    "trendFoil": 0.12
   },
   "tcg": {
-   "usdFoil": 0.16
+   "usdFoil": 0.15
   }
  },
  "sup-rad-061a": {
@@ -25797,7 +25796,7 @@
    "trendFoil": 1.78
   },
   "tcg": {
-   "usdFoil": 0.88
+   "usdFoil": 0.84
   }
  },
  "sup-rad-062": {
@@ -25809,7 +25808,7 @@
    "trendFoil": 0.12
   },
   "tcg": {
-   "usdFoil": 0.21
+   "usdFoil": 0.2
   }
  },
  "sup-rad-063": {
@@ -25821,7 +25820,7 @@
    "trendFoil": 0.21
   },
   "tcg": {
-   "usdFoil": 0.16
+   "usdFoil": 0.15
   }
  },
  "sup-rad-064": {
@@ -25845,7 +25844,7 @@
    "trendFoil": 0.1
   },
   "tcg": {
-   "usdFoil": 0.12
+   "usdFoil": 0.13
   }
  },
  "sup-rad-065a": {
@@ -25857,7 +25856,7 @@
    "trendFoil": 2.1
   },
   "tcg": {
-   "usdFoil": 0.86
+   "usdFoil": 0.82
   }
  },
  "sup-rad-066": {
@@ -25869,7 +25868,7 @@
    "trendFoil": 0.12
   },
   "tcg": {
-   "usdFoil": 0.13
+   "usdFoil": 0.14
   }
  },
  "sup-rad-067": {
@@ -25893,7 +25892,7 @@
    "trendFoil": 1.1
   },
   "tcg": {
-   "usdFoil": 0.51
+   "usdFoil": 0.54
   }
  },
  "sup-rad-068a": {
@@ -25905,7 +25904,7 @@
    "trendFoil": 4.2
   },
   "tcg": {
-   "usdFoil": 3.49
+   "usdFoil": 3.32
   }
  },
  "sup-rad-069": {
@@ -25917,7 +25916,7 @@
    "trendFoil": 0.59
   },
   "tcg": {
-   "usdFoil": 0.4
+   "usdFoil": 0.42
   }
  },
  "sup-rad-070": {
@@ -25937,8 +25936,8 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.18,
-   "usd": 0.1,
+   "mid": 0.17,
+   "usd": 0.09,
    "usdFoil": 0.34
   }
  },
@@ -25959,8 +25958,8 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.17,
-   "usd": 0.13,
+   "mid": 0.16,
+   "usd": 0.12,
    "usdFoil": 0.26
   }
  },
@@ -26003,7 +26002,7 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.18,
+   "mid": 0.17,
    "usd": 0.07,
    "usdFoil": 0.26
   }
@@ -26025,7 +26024,7 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.16,
+   "mid": 0.15,
    "usd": 0.03,
    "usdFoil": 0.22
   }
@@ -26048,7 +26047,7 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.07,
+   "usd": 0.06,
    "usdFoil": 0.27
   }
  },
@@ -26071,7 +26070,7 @@
    "low": 0.01,
    "mid": 0.17,
    "usd": 0.1,
-   "usdFoil": 0.17
+   "usdFoil": 0.18
   }
  },
  "sup-rad-077": {
@@ -26113,7 +26112,7 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.2,
+   "mid": 0.19,
    "usd": 0.07,
    "usdFoil": 0.22
   }
@@ -26136,8 +26135,8 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.12,
-   "usdFoil": 0.24
+   "usd": 0.13,
+   "usdFoil": 0.23
   }
  },
  "sup-rad-080": {
@@ -26180,7 +26179,7 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.19,
-   "usd": 0.11,
+   "usd": 0.1,
    "usdFoil": 0.3
   }
  },
@@ -26201,7 +26200,7 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.16,
+   "mid": 0.15,
    "usd": 0.07,
    "usdFoil": 0.32
   }
@@ -26224,7 +26223,7 @@
    "high": 3,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.13,
+   "usd": 0.14,
    "usdFoil": 0.34
   }
  },
@@ -26249,7 +26248,7 @@
    "trendFoil": 0.34
   },
   "tcg": {
-   "usdFoil": 0.33
+   "usdFoil": 0.37
   }
  },
  "sup-rad-086": {
@@ -26261,7 +26260,7 @@
    "trendFoil": 0.19
   },
   "tcg": {
-   "usdFoil": 0.19
+   "usdFoil": 0.18
   }
  },
  "sup-rad-086a": {
@@ -26273,7 +26272,7 @@
    "trendFoil": 2.49
   },
   "tcg": {
-   "usdFoil": 2.52
+   "usdFoil": 2.54
   }
  },
  "sup-rad-087": {
@@ -26285,7 +26284,7 @@
    "trendFoil": 0.25
   },
   "tcg": {
-   "usdFoil": 0.24
+   "usdFoil": 0.2
   }
  },
  "sup-rad-088": {
@@ -26321,7 +26320,7 @@
    "trendFoil": 1.19
   },
   "tcg": {
-   "usdFoil": 0.56
+   "usdFoil": 0.53
   }
  },
  "sup-rad-090a": {
@@ -26333,7 +26332,7 @@
    "trendFoil": 4.01
   },
   "tcg": {
-   "usdFoil": 3.53
+   "usdFoil": 3.63
   }
  },
  "sup-rad-091": {
@@ -26345,7 +26344,7 @@
    "trendFoil": 0.99
   },
   "tcg": {
-   "usdFoil": 0.48
+   "usdFoil": 0.49
   }
  },
  "sup-rad-091a": {
@@ -26357,7 +26356,7 @@
    "trendFoil": 2.9
   },
   "tcg": {
-   "usdFoil": 1.38
+   "usdFoil": 1.37
   }
  },
  "sup-rad-092": {
@@ -26369,7 +26368,7 @@
    "trendFoil": 6.47
   },
   "tcg": {
-   "usdFoil": 4.95
+   "usdFoil": 5.28
   }
  },
  "sup-rad-093": {
@@ -26389,7 +26388,7 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.16,
+   "mid": 0.15,
    "usd": 0.06,
    "usdFoil": 0.24
   }
@@ -26435,7 +26434,7 @@
    "low": 0.01,
    "mid": 0.17,
    "usd": 0.07,
-   "usdFoil": 0.26
+   "usdFoil": 0.25
   }
  },
  "sup-rad-096": {
@@ -26456,7 +26455,7 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.18,
-   "usd": 0.08,
+   "usd": 0.07,
    "usdFoil": 0.17
   }
  },
@@ -26478,7 +26477,7 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.06,
+   "usd": 0.07,
    "usdFoil": 0.2
   }
  },
@@ -26543,9 +26542,9 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.17,
+   "mid": 0.16,
    "usd": 0.09,
-   "usdFoil": 0.19
+   "usdFoil": 0.2
   }
  },
  "sup-rad-101": {
@@ -26563,10 +26562,10 @@
    "trendFoil": 1.64
   },
   "tcg": {
-   "high": 3.25,
+   "high": 3,
    "low": 0.01,
    "mid": 0.3,
-   "usd": 0.25,
+   "usd": 0.23,
    "usdFoil": 1.29
   }
  },
@@ -26610,7 +26609,7 @@
    "high": 25,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.14,
+   "usd": 0.15,
    "usdFoil": 0.45
   }
  },
@@ -26651,11 +26650,11 @@
    "trendFoil": 1.33
   },
   "tcg": {
-   "high": 3.46,
+   "high": 3,
    "low": 0.01,
    "mid": 0.25,
-   "usd": 0.22,
-   "usdFoil": 1.26
+   "usd": 0.2,
+   "usdFoil": 1.27
   }
  },
  "sup-rad-106": {
@@ -26676,8 +26675,8 @@
    "high": 4,
    "low": 0.01,
    "mid": 0.25,
-   "usd": 0.22,
-   "usdFoil": 2.33
+   "usd": 0.21,
+   "usdFoil": 2.43
   }
  },
  "sup-rad-107": {
@@ -26689,7 +26688,7 @@
    "trendFoil": 1.31
   },
   "tcg": {
-   "usdFoil": 0.82
+   "usdFoil": 0.91
   }
  },
  "sup-rad-108": {
@@ -26713,7 +26712,7 @@
    "trendFoil": 0.13
   },
   "tcg": {
-   "usdFoil": 0.19
+   "usdFoil": 0.21
   }
  },
  "sup-rad-109a": {
@@ -26749,7 +26748,7 @@
    "trendFoil": 0.08
   },
   "tcg": {
-   "usdFoil": 0.13
+   "usdFoil": 0.14
   }
  },
  "sup-rad-112": {
@@ -26761,7 +26760,7 @@
    "trendFoil": 0.11
   },
   "tcg": {
-   "usdFoil": 0.12
+   "usdFoil": 0.11
   }
  },
  "sup-rad-112a": {
@@ -26773,7 +26772,7 @@
    "trendFoil": 2.66
   },
   "tcg": {
-   "usdFoil": 1.9
+   "usdFoil": 1.78
   }
  },
  "sup-rad-113": {
@@ -26797,7 +26796,7 @@
    "trendFoil": 2.47
   },
   "tcg": {
-   "usdFoil": 0.99
+   "usdFoil": 1.04
   }
  },
  "sup-rad-114a": {
@@ -26809,7 +26808,7 @@
    "trendFoil": 6.98
   },
   "tcg": {
-   "usdFoil": 6.79
+   "usdFoil": 6.91
   }
  },
  "sup-rad-115": {
@@ -26821,7 +26820,7 @@
    "trendFoil": 0.94
   },
   "tcg": {
-   "usdFoil": 0.63
+   "usdFoil": 0.64
   }
  },
  "sup-rad-116": {
@@ -26842,8 +26841,8 @@
    "high": 3.25,
    "low": 0.01,
    "mid": 0.19,
-   "usd": 0.09,
-   "usdFoil": 0.34
+   "usd": 0.11,
+   "usdFoil": 0.35
   }
  },
  "sup-rad-117": {
@@ -26863,9 +26862,9 @@
   "tcg": {
    "high": 25,
    "low": 0.01,
-   "mid": 0.17,
-   "usd": 0.1,
-   "usdFoil": 0.18
+   "mid": 0.15,
+   "usd": 0.09,
+   "usdFoil": 0.2
   }
  },
  "sup-rad-118": {
@@ -26885,7 +26884,7 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.16,
+   "mid": 0.15,
    "usd": 0.06,
    "usdFoil": 0.21
   }
@@ -26908,8 +26907,8 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.16,
-   "usd": 0.08,
-   "usdFoil": 0.26
+   "usd": 0.1,
+   "usdFoil": 0.27
   }
  },
  "sup-rad-120": {
@@ -26951,9 +26950,9 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.16,
+   "mid": 0.15,
    "usd": 0.07,
-   "usdFoil": 0.26
+   "usdFoil": 0.27
   }
  },
  "sup-rad-122": {
@@ -26975,7 +26974,7 @@
    "low": 0.01,
    "mid": 0.15,
    "usd": 0.06,
-   "usdFoil": 0.22
+   "usdFoil": 0.21
   }
  },
  "sup-rad-123": {
@@ -27040,7 +27039,7 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.19,
-   "usd": 0.08,
+   "usd": 0.09,
    "usdFoil": 0.25
   }
  },
@@ -27105,7 +27104,7 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.18,
+   "mid": 0.17,
    "usd": 0.06,
    "usdFoil": 0.21
   }
@@ -27127,9 +27126,9 @@
   "tcg": {
    "high": 6.55,
    "low": 0.01,
-   "mid": 0.66,
-   "usd": 0.6,
-   "usdFoil": 2.48
+   "mid": 0.67,
+   "usd": 0.64,
+   "usdFoil": 2.51
   }
  },
  "sup-rad-130": {
@@ -27183,7 +27182,7 @@
    "trendFoil": 0.17
   },
   "tcg": {
-   "usdFoil": 0.12
+   "usdFoil": 0.13
   }
  },
  "sup-rad-133a": {
@@ -27195,7 +27194,7 @@
    "trendFoil": 2
   },
   "tcg": {
-   "usdFoil": 1.16
+   "usdFoil": 1.31
   }
  },
  "sup-rad-134": {
@@ -27207,7 +27206,7 @@
    "trendFoil": 0.12
   },
   "tcg": {
-   "usdFoil": 0.18
+   "usdFoil": 0.17
   }
  },
  "sup-rad-135": {
@@ -27219,7 +27218,7 @@
    "trendFoil": 0.1
   },
   "tcg": {
-   "usdFoil": 0.25
+   "usdFoil": 0.26
   }
  },
  "sup-rad-136": {
@@ -27231,7 +27230,7 @@
    "trendFoil": 2.18
   },
   "tcg": {
-   "usdFoil": 1.17
+   "usdFoil": 1.13
   }
  },
  "sup-rad-137": {
@@ -27243,7 +27242,7 @@
    "trendFoil": 4.03
   },
   "tcg": {
-   "usdFoil": 13.81
+   "usdFoil": 12.51
   }
  },
  "sup-rad-137a": {
@@ -27255,7 +27254,7 @@
    "trendFoil": 6.57
   },
   "tcg": {
-   "usdFoil": 17.12
+   "usdFoil": 18.4
   }
  },
  "sup-rad-138": {
@@ -27267,7 +27266,7 @@
    "trendFoil": 0.61
   },
   "tcg": {
-   "usdFoil": 0.39
+   "usdFoil": 0.36
   }
  },
  "sup-rad-138a": {
@@ -27279,7 +27278,7 @@
    "trendFoil": 3.37
   },
   "tcg": {
-   "usdFoil": 2.71
+   "usdFoil": 2.72
   }
  },
  "sup-rad-139": {
@@ -27296,7 +27295,7 @@
    "trendFoil": 1.33
   },
   "tcg": {
-   "usdFoil": 0.8
+   "usdFoil": 0.74
   }
  },
  "sup-rad-141": {
@@ -27313,12 +27312,12 @@
    "trendFoil": 2.1
   },
   "tcg": {
-   "usdFoil": 1.61
+   "usdFoil": 1.8
   }
  },
  "sup-rad-143": {
   "tcg": {
-   "usdFoil": 0.1
+   "usdFoil": 0.12
   }
  },
  "sup-rad-144": {
@@ -27330,7 +27329,7 @@
    "trendFoil": 8.91
   },
   "tcg": {
-   "usdFoil": 11.94
+   "usdFoil": 11.02
   }
  },
  "sup-rad-145": {
@@ -27347,7 +27346,7 @@
    "trendFoil": 6.81
   },
   "tcg": {
-   "usdFoil": 5.2
+   "usdFoil": 5.04
   }
  },
  "sup-rad-147": {
@@ -27386,12 +27385,12 @@
    "trendFoil": 10.68
   },
   "tcg": {
-   "usdFoil": 11.93
+   "usdFoil": 12.04
   }
  },
  "sup-rad-151": {
   "tcg": {
-   "usdFoil": 0.18
+   "usdFoil": 0.2
   }
  },
  "sup-rad-152": {
@@ -27403,7 +27402,7 @@
    "trendFoil": 1.95
   },
   "tcg": {
-   "usdFoil": 2.28
+   "usdFoil": 2.19
   }
  },
  "sup-rad-153": {
@@ -27420,7 +27419,7 @@
    "trendFoil": 2.84
   },
   "tcg": {
-   "usdFoil": 3.21
+   "usdFoil": 2.97
   }
  },
  "sup-rad-155": {
@@ -27437,7 +27436,7 @@
    "trendFoil": 2.71
   },
   "tcg": {
-   "usdFoil": 2.23
+   "usdFoil": 2.2
   }
  },
  "sup-rad-157": {
@@ -27458,7 +27457,7 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.1,
+   "usd": 0.11,
    "usdFoil": 0.33
   }
  },
@@ -27524,7 +27523,7 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.09,
+   "usd": 0.1,
    "usdFoil": 0.25
   }
  },
@@ -27546,7 +27545,7 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.11,
+   "usd": 0.12,
    "usdFoil": 0.26
   }
  },
@@ -27590,8 +27589,8 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.14,
-   "usdFoil": 0.55
+   "usd": 0.15,
+   "usdFoil": 0.53
   }
  },
  "sup-rad-164": {
@@ -27612,8 +27611,8 @@
    "high": 6.99,
    "low": 0.01,
    "mid": 0.2,
-   "usd": 0.13,
-   "usdFoil": 0.44
+   "usd": 0.14,
+   "usdFoil": 0.45
   }
  },
  "sup-rad-165": {
@@ -27635,7 +27634,7 @@
    "low": 0.01,
    "mid": 0.2,
    "usd": 0.13,
-   "usdFoil": 0.29
+   "usdFoil": 0.28
   }
  },
  "sup-rad-166": {
@@ -27655,7 +27654,7 @@
   "tcg": {
    "high": 6.99,
    "low": 0.01,
-   "mid": 0.21,
+   "mid": 0.2,
    "usd": 0.11,
    "usdFoil": 0.29
   }
@@ -27669,22 +27668,22 @@
    "trendFoil": 5.21
   },
   "tcg": {
-   "usdFoil": 4.39
+   "usdFoil": 4.32
   }
  },
  "sup-rad-168": {
   "tcg": {
-   "usdFoil": 37.04
+   "usdFoil": 36.93
   }
  },
  "sup-rad-169": {
   "tcg": {
-   "usdFoil": 82.29
+   "usdFoil": 82.49
   }
  },
  "sup-rad-170": {
   "tcg": {
-   "usdFoil": 107.49
+   "usdFoil": 107.51
   }
  },
  "sup-rad-171": {
@@ -27694,7 +27693,7 @@
  },
  "sup-rad-172": {
   "tcg": {
-   "usdFoil": 37.73
+   "usdFoil": 37.86
   }
  },
  "sup-rad-173": {
@@ -27704,17 +27703,17 @@
  },
  "sup-rad-174": {
   "tcg": {
-   "usdFoil": 86.99
+   "usdFoil": 88.06
   }
  },
  "sup-rad-175": {
   "tcg": {
-   "usdFoil": 126.4
+   "usdFoil": 126.56
   }
  },
  "sup-rad-176": {
   "tcg": {
-   "usdFoil": 38.28
+   "usdFoil": 38.2
   }
  },
  "sup-rad-177": {
@@ -27726,7 +27725,7 @@
    "trendFoil": 41.55
   },
   "tcg": {
-   "usdFoil": 47.05
+   "usdFoil": 47.25
   }
  },
  "sup-rad-178": {
@@ -27738,7 +27737,7 @@
    "trendFoil": 31.7
   },
   "tcg": {
-   "usdFoil": 42.34
+   "usdFoil": 42.87
   }
  },
  "sup-rad-179": {
@@ -27750,7 +27749,7 @@
    "trendFoil": 26.87
   },
   "tcg": {
-   "usdFoil": 40.06
+   "usdFoil": 40.1
   }
  },
  "sup-rad-180": {
@@ -27762,7 +27761,7 @@
    "trendFoil": 33.61
   },
   "tcg": {
-   "usdFoil": 45.14
+   "usdFoil": 45.62
   }
  },
  "sup-rad-181": {
@@ -27774,7 +27773,7 @@
    "trendFoil": 29.08
   },
   "tcg": {
-   "usdFoil": 40.52
+   "usdFoil": 41.34
   }
  },
  "sup-rad-182": {
@@ -27786,7 +27785,7 @@
    "trendFoil": 31.1
   },
   "tcg": {
-   "usdFoil": 37.34
+   "usdFoil": 37.44
   }
  },
  "sup-rad-183": {
@@ -27810,7 +27809,7 @@
    "trendFoil": 225.41
   },
   "tcg": {
-   "usdFoil": 383.1
+   "usdFoil": 381.2
   }
  },
  "sup-rad-r01": {
@@ -27839,7 +27838,7 @@
    "trendFoil": 2.42
   },
   "tcg": {
-   "usdFoil": 3.08
+   "usdFoil": 3.14
   }
  },
  "sup-rad-r02": {
@@ -27868,7 +27867,7 @@
    "trendFoil": 2.71
   },
   "tcg": {
-   "usdFoil": 3.61
+   "usdFoil": 3.71
   }
  },
  "sup-rad-r03": {
@@ -27897,7 +27896,7 @@
    "trendFoil": 2.46
   },
   "tcg": {
-   "usdFoil": 3.46
+   "usdFoil": 3.55
   }
  },
  "sup-rad-r04": {
@@ -27926,7 +27925,7 @@
    "trendFoil": 2.29
   },
   "tcg": {
-   "usdFoil": 2.36
+   "usdFoil": 2.45
   }
  },
  "sup-rad-r05": {
@@ -27955,7 +27954,7 @@
    "trendFoil": 2.79
   },
   "tcg": {
-   "usdFoil": 4.29
+   "usdFoil": 4.57
   }
  },
  "sup-rad-r06": {
@@ -27984,7 +27983,7 @@
    "trendFoil": 2.67
   },
   "tcg": {
-   "usdFoil": 3.15
+   "usdFoil": 3.21
   }
  },
  "sup-rad-sp1": {
@@ -27996,7 +27995,7 @@
    "trendFoil": 19.37
   },
   "tcg": {
-   "usdFoil": 23.08
+   "usdFoil": 23.13
   }
  },
  "sup-rad-sp2": {
@@ -28020,7 +28019,7 @@
    "trendFoil": 15.43
   },
   "tcg": {
-   "usdFoil": 12.4
+   "usdFoil": 12.36
   }
  },
  "sup-rad-sp4": {
@@ -28032,7 +28031,7 @@
    "trendFoil": 11.32
   },
   "tcg": {
-   "usdFoil": 13.43
+   "usdFoil": 13.47
   }
  },
  "sup-rad-sp5": {
@@ -28044,7 +28043,7 @@
    "trendFoil": 11.97
   },
   "tcg": {
-   "usdFoil": 8.05
+   "usdFoil": 8.11
   }
  },
  "sup-sfd-r01": {
@@ -28060,7 +28059,7 @@
   "tcg": {
    "high": 1.28,
    "low": 0.02,
-   "mid": 0.2,
+   "mid": 0.19,
    "usd": 0.09
   }
  },
@@ -28078,7 +28077,7 @@
    "trendFoil": 2.42
   },
   "tcg": {
-   "usdFoil": 2.25
+   "usdFoil": 2.3
   }
  },
  "sup-sfd-r02": {
@@ -28112,7 +28111,7 @@
    "trendFoil": 4.18
   },
   "tcg": {
-   "usdFoil": 4.75
+   "usdFoil": 5.17
   }
  },
  "sup-sfd-r03": {
@@ -28146,7 +28145,7 @@
    "trendFoil": 3.73
   },
   "tcg": {
-   "usdFoil": 4.81
+   "usdFoil": 4.9
   }
  },
  "sup-sfd-r04": {
@@ -28180,7 +28179,7 @@
    "trendFoil": 3.03
   },
   "tcg": {
-   "usdFoil": 2.48
+   "usdFoil": 2.49
   }
  },
  "sup-sfd-r05": {
@@ -28248,7 +28247,7 @@
    "trendFoil": 3.71
   },
   "tcg": {
-   "usdFoil": 3.68
+   "usdFoil": 3.58
   }
  },
  "sup-sfd-t01": {
@@ -28265,7 +28264,7 @@
    "high": 1.88,
    "low": 0.01,
    "mid": 0.15,
-   "usd": 0.08
+   "usd": 0.09
   }
  },
  "sup-sfd-t02": {
@@ -28282,7 +28281,7 @@
    "high": 12.88,
    "low": 0.02,
    "mid": 0.35,
-   "usd": 0.34
+   "usd": 0.35
   }
  },
  "sup-unl-r01": {
@@ -28315,7 +28314,7 @@
    "trendFoil": 3.61
   },
   "tcg": {
-   "usdFoil": 3.85
+   "usdFoil": 3.57
   }
  },
  "sup-unl-r02": {
@@ -28349,7 +28348,7 @@
    "trendFoil": 5.37
   },
   "tcg": {
-   "usdFoil": 10.25
+   "usdFoil": 10.08
   }
  },
  "sup-unl-r03": {
@@ -28364,8 +28363,8 @@
   },
   "tcg": {
    "high": 0.6,
-   "low": 0.06,
-   "mid": 0.17,
+   "low": 0.05,
+   "mid": 0.15,
    "usd": 0.11
   }
  },
@@ -28383,7 +28382,7 @@
    "trendFoil": 3.73
   },
   "tcg": {
-   "usdFoil": 4.09
+   "usdFoil": 4.07
   }
  },
  "sup-unl-r04": {
@@ -28417,7 +28416,7 @@
    "trendFoil": 4.78
   },
   "tcg": {
-   "usdFoil": 5.24
+   "usdFoil": 5.21
   }
  },
  "sup-unl-r05": {
@@ -28451,7 +28450,7 @@
    "trendFoil": 6.03
   },
   "tcg": {
-   "usdFoil": 9.61
+   "usdFoil": 9.56
   }
  },
  "sup-unl-r06": {
@@ -28485,7 +28484,7 @@
    "trendFoil": 3.5
   },
   "tcg": {
-   "usdFoil": 3.37
+   "usdFoil": 3.47
   }
  },
  "sup-unl-t01": {
@@ -28591,7 +28590,7 @@
    "trendFoil": 194.69
   },
   "tcg": {
-   "usdFoil": 323.81
+   "usdFoil": 315.81
   }
  },
  "sup-ven-191s": {
@@ -28627,7 +28626,7 @@
    "trendFoil": 273.83
   },
   "tcg": {
-   "usdFoil": 482.12
+   "usdFoil": 462.56
   }
  },
  "sup-ven-194s": {
@@ -28697,7 +28696,7 @@
    "trendFoil": 6.01
   },
   "tcg": {
-   "usdFoil": 8.35
+   "usdFoil": 8.26
   }
  },
  "sup-ven-r02a": {
@@ -28714,7 +28713,7 @@
    "trendFoil": 6.08
   },
   "tcg": {
-   "usdFoil": 8.96
+   "usdFoil": 8.66
   }
  },
  "sup-ven-r03a": {
@@ -28731,7 +28730,7 @@
    "trendFoil": 5.43
   },
   "tcg": {
-   "usdFoil": 5.32
+   "usdFoil": 5.22
   }
  },
  "sup-ven-r04a": {
@@ -28748,7 +28747,7 @@
    "trendFoil": 5.44
   },
   "tcg": {
-   "usdFoil": 7.68
+   "usdFoil": 7.65
   }
  },
  "sup-ven-r05a": {
@@ -28765,7 +28764,7 @@
    "trendFoil": 7.1
   },
   "tcg": {
-   "usdFoil": 10.79
+   "usdFoil": 10.59
   }
  },
  "sup-ven-r06a": {
@@ -28782,7 +28781,7 @@
    "trendFoil": 6.28
   },
   "tcg": {
-   "usdFoil": 5.66
+   "usdFoil": 5.63
   }
  },
  "sup-ven-t01": {
