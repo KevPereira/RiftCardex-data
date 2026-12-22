@@ -5499,6 +5499,18 @@
   }
  },
  "69bc5bd5d308c64675ca87d0": {
+  "cm": {
+   "avg1": 0.19,
+   "avg30": 0.74,
+   "avg7": 0.47,
+   "avgFoil": 0.82,
+   "eur": 0.74,
+   "eurFoil": 0.82,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trend": 0.7,
+   "trendFoil": 0.67
+  },
   "tcg": {
    "usdFoil": 0.56
   }
@@ -6423,11 +6435,29 @@
   }
  },
  "69bc5bd7d308c64675ca8800": {
+  "cm": {
+   "avg1": 144,
+   "avg30": 144,
+   "avg7": 144,
+   "avgFoil": 207.4,
+   "eur": 144,
+   "eurFoil": 207.4,
+   "low": 70,
+   "lowFoil": 70,
+   "trend": 144,
+   "trendFoil": 216.59
+  },
   "tcg": {
    "usdFoil": 203.88
   }
  },
  "69bc5bd7d308c64675ca8801": {
+  "cm": {
+   "eurFoil": 2548.67,
+   "low": 980,
+   "lowFoil": 980,
+   "trendFoil": 2572.24
+  },
   "tcg": {
    "usdFoil": 4330.77
   }
@@ -6690,6 +6720,17 @@
   }
  },
  "69bc5bd8d308c64675ca8812": {
+  "cm": {
+   "avg": 0.05,
+   "avg1": 0.1,
+   "avg30": 0.06,
+   "avg7": 0.07,
+   "eur": 0.05,
+   "eurFoil": 0.27,
+   "low": 0.02,
+   "trend": 0.06,
+   "trendFoil": 0.08
+  },
   "tcg": {
    "high": 3,
    "low": 0.01,
@@ -6698,6 +6739,18 @@
   }
  },
  "69bc5bd8d308c64675ca8813": {
+  "cm": {
+   "avg": 0.08,
+   "avg1": 0.2,
+   "avg30": 0.08,
+   "avg7": 0.09,
+   "avgFoil": 0.25,
+   "eur": 0.08,
+   "eurFoil": 0.25,
+   "low": 0.02,
+   "trend": 0.1,
+   "trendFoil": 0.25
+  },
   "tcg": {
    "high": 3,
    "low": 0.01,
@@ -6706,6 +6759,18 @@
   }
  },
  "69bc5bd8d308c64675ca8814": {
+  "cm": {
+   "avg": 0.06,
+   "avg1": 0.05,
+   "avg30": 0.07,
+   "avg7": 0.08,
+   "avgFoil": 0.25,
+   "eur": 0.06,
+   "eurFoil": 0.25,
+   "low": 0.02,
+   "trend": 0.08,
+   "trendFoil": 0.25
+  },
   "tcg": {
    "high": 3.03,
    "low": 0.02,
@@ -6714,6 +6779,16 @@
   }
  },
  "69bc5bd8d308c64675ca8815": {
+  "cm": {
+   "avg": 0.09,
+   "avg1": 0.1,
+   "avg30": 0.09,
+   "avg7": 0.1,
+   "eur": 0.09,
+   "low": 0.02,
+   "lowFoil": 0.3,
+   "trend": 0.12
+  },
   "tcg": {
    "high": 17,
    "low": 0.01,
@@ -14802,6 +14877,13 @@
   }
  },
  "69bc5bf0d308c64675ca89d6": {
+  "cm": {
+   "avgFoil": 888.89,
+   "eurFoil": 888.89,
+   "low": 460,
+   "lowFoil": 460,
+   "trendFoil": 554.78
+  },
   "tcg": {
    "usdFoil": 1260.9
   }
@@ -15337,6 +15419,18 @@
   }
  },
  "69bc5bf2d308c64675ca8a02": {
+  "cm": {
+   "avg1": 25,
+   "avg30": 22.6,
+   "avg7": 22.6,
+   "avgFoil": 16.17,
+   "eur": 22.6,
+   "eurFoil": 16.17,
+   "low": 3.5,
+   "lowFoil": 3.5,
+   "trend": 24.94,
+   "trendFoil": 15
+  },
   "tcg": {
    "usdFoil": 23.66
   }
@@ -15354,6 +15448,18 @@
   }
  },
  "69bc5bf2d308c64675ca8a04": {
+  "cm": {
+   "avg1": 24,
+   "avg30": 24,
+   "avg7": 24,
+   "avgFoil": 19.53,
+   "eur": 24,
+   "eurFoil": 19.53,
+   "low": 13,
+   "lowFoil": 13,
+   "trend": 24,
+   "trendFoil": 18.88
+  },
   "tcg": {
    "usdFoil": 37.14
   }
@@ -15376,6 +15482,13 @@
   }
  },
  "69bc5bf2d308c64675ca8a06": {
+  "cm": {
+   "avgFoil": 13.94,
+   "eurFoil": 13.94,
+   "low": 7.49,
+   "lowFoil": 7.49,
+   "trendFoil": 11.9
+  },
   "tcg": {
    "usdFoil": 19.65
   }
@@ -15398,6 +15511,18 @@
   }
  },
  "69bc5bf2d308c64675ca8a08": {
+  "cm": {
+   "avg1": 11,
+   "avg30": 5.5,
+   "avg7": 5.5,
+   "avgFoil": 5.16,
+   "eur": 5.5,
+   "eurFoil": 5.16,
+   "low": 3.49,
+   "lowFoil": 3.49,
+   "trend": 10.9,
+   "trendFoil": 5.23
+  },
   "tcg": {
    "usdFoil": 4.58
   }
@@ -18222,6 +18347,7 @@
  },
  "69c5be69bf82ff7cb69f428b": {
   "cm": {
+   "eurFoil": 1881.21,
    "low": 744.99,
    "lowFoil": 744.99,
    "trendFoil": 1321.32
@@ -24036,6 +24162,360 @@
    "usdFoil": 73.66
   }
  },
+ "sup-opp-rad-002": {
+  "cm": {
+   "avgFoil": 0.27,
+   "eurFoil": 0.27,
+   "low": 0.03,
+   "lowFoil": 0.03,
+   "trendFoil": 0.1
+  },
+  "tcg": {
+   "usdFoil": 0.68
+  }
+ },
+ "sup-opp-rad-008": {
+  "cm": {
+   "avgFoil": 0.34,
+   "eurFoil": 0.34,
+   "low": 0.03,
+   "lowFoil": 0.03,
+   "trendFoil": 0.02
+  },
+  "tcg": {
+   "usdFoil": 0.59
+  }
+ },
+ "sup-opp-rad-014": {
+  "cm": {
+   "avgFoil": 0.53,
+   "eurFoil": 0.53,
+   "low": 0.04,
+   "lowFoil": 0.04,
+   "trendFoil": 0.3
+  },
+  "tcg": {
+   "usdFoil": 0.63
+  }
+ },
+ "sup-opp-rad-019": {
+  "cm": {
+   "avgFoil": 0.44,
+   "eurFoil": 0.44,
+   "low": 0.1,
+   "lowFoil": 0.1,
+   "trendFoil": 0.2
+  },
+  "tcg": {
+   "usdFoil": 0.63
+  }
+ },
+ "sup-opp-rad-027": {
+  "cm": {
+   "avgFoil": 0.2,
+   "eurFoil": 0.2,
+   "low": 0.05,
+   "lowFoil": 0.05,
+   "trendFoil": 0.04
+  },
+  "tcg": {
+   "usdFoil": 0.39
+  }
+ },
+ "sup-opp-rad-029": {
+  "cm": {
+   "avgFoil": 0.43,
+   "eurFoil": 0.43,
+   "low": 0.03,
+   "lowFoil": 0.03,
+   "trendFoil": 0.33
+  },
+  "tcg": {
+   "usdFoil": 0.84
+  }
+ },
+ "sup-opp-rad-037": {
+  "cm": {
+   "avgFoil": 0.33,
+   "eurFoil": 0.33,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trendFoil": 0.23
+  },
+  "tcg": {
+   "usdFoil": 0.47
+  }
+ },
+ "sup-opp-rad-041": {
+  "cm": {
+   "avgFoil": 1.57,
+   "eurFoil": 1.57,
+   "low": 0.5,
+   "lowFoil": 0.5,
+   "trendFoil": 1.12
+  },
+  "tcg": {
+   "usdFoil": 1.73
+  }
+ },
+ "sup-opp-rad-048": {
+  "cm": {
+   "avgFoil": 0.31,
+   "eurFoil": 0.31,
+   "low": 0.05,
+   "lowFoil": 0.05,
+   "trendFoil": 0.09
+  },
+  "tcg": {
+   "usdFoil": 0.6
+  }
+ },
+ "sup-opp-rad-054": {
+  "cm": {
+   "avgFoil": 0.25,
+   "eurFoil": 0.25,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trendFoil": 0.11
+  },
+  "tcg": {
+   "usdFoil": 0.64
+  }
+ },
+ "sup-opp-rad-055": {
+  "cm": {
+   "avgFoil": 0.38,
+   "eurFoil": 0.38,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trendFoil": 0.12
+  },
+  "tcg": {
+   "usdFoil": 0.68
+  }
+ },
+ "sup-opp-rad-066": {
+  "cm": {
+   "avgFoil": 0.47,
+   "eurFoil": 0.47,
+   "low": 0.1,
+   "lowFoil": 0.1,
+   "trendFoil": 0.28
+  },
+  "tcg": {
+   "usdFoil": 0.75
+  }
+ },
+ "sup-opp-rad-070": {
+  "cm": {
+   "avgFoil": 0.56,
+   "eurFoil": 0.56,
+   "low": 0.03,
+   "lowFoil": 0.03,
+   "trendFoil": 0.31
+  },
+  "tcg": {
+   "usdFoil": 0.49
+  }
+ },
+ "sup-opp-rad-076": {
+  "cm": {
+   "avgFoil": 0.31,
+   "eurFoil": 0.31,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trendFoil": 0.1
+  },
+  "tcg": {
+   "usdFoil": 0.67
+  }
+ },
+ "sup-opp-rad-083": {
+  "cm": {
+   "avgFoil": 0.4,
+   "eurFoil": 0.4,
+   "low": 0.08,
+   "lowFoil": 0.08,
+   "trendFoil": 0.28
+  },
+  "tcg": {
+   "usdFoil": 0.62
+  }
+ },
+ "sup-opp-rad-087": {
+  "cm": {
+   "avgFoil": 0.91,
+   "eurFoil": 0.91,
+   "low": 0.15,
+   "lowFoil": 0.15,
+   "trendFoil": 0.57
+  },
+  "tcg": {
+   "usdFoil": 0.76
+  }
+ },
+ "sup-opp-rad-094": {
+  "cm": {
+   "avgFoil": 0.26,
+   "eurFoil": 0.26,
+   "low": 0.05,
+   "lowFoil": 0.05,
+   "trendFoil": 0.15
+  },
+  "tcg": {
+   "usdFoil": 0.73
+  }
+ },
+ "sup-opp-rad-096": {
+  "cm": {
+   "avgFoil": 0.32,
+   "eurFoil": 0.32,
+   "low": 0.03,
+   "lowFoil": 0.03,
+   "trendFoil": 0.02
+  },
+  "tcg": {
+   "usdFoil": 0.63
+  }
+ },
+ "sup-opp-rad-105": {
+  "cm": {
+   "avgFoil": 1.72,
+   "eurFoil": 1.72,
+   "low": 0.65,
+   "lowFoil": 0.65,
+   "trendFoil": 1.15
+  },
+  "tcg": {
+   "usdFoil": 4.46
+  }
+ },
+ "sup-opp-rad-107": {
+  "cm": {
+   "avgFoil": 2.11,
+   "eurFoil": 2.11,
+   "low": 0.65,
+   "lowFoil": 0.65,
+   "trendFoil": 1.49
+  },
+  "tcg": {
+   "usdFoil": 2.47
+  }
+ },
+ "sup-opp-rad-110a": {
+  "cm": {
+   "avgFoil": 63.37,
+   "eurFoil": 63.37,
+   "low": 45,
+   "lowFoil": 45,
+   "trendFoil": 50.56
+  },
+  "tcg": {
+   "usdFoil": 116.33
+  }
+ },
+ "sup-opp-rad-119": {
+  "cm": {
+   "avgFoil": 0.47,
+   "eurFoil": 0.47,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trendFoil": 0.28
+  },
+  "tcg": {
+   "usdFoil": 0.61
+  }
+ },
+ "sup-opp-rad-122": {
+  "cm": {
+   "avgFoil": 0.3,
+   "eurFoil": 0.3,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trendFoil": 0.19
+  },
+  "tcg": {
+   "usdFoil": 0.6
+  }
+ },
+ "sup-opp-rad-127": {
+  "cm": {
+   "avgFoil": 0.43,
+   "eurFoil": 0.43,
+   "low": 0.05,
+   "lowFoil": 0.05,
+   "trendFoil": 0.3
+  },
+  "tcg": {
+   "usdFoil": 0.36
+  }
+ },
+ "sup-opp-rad-130": {
+  "cm": {
+   "avgFoil": 0.51,
+   "eurFoil": 0.51,
+   "low": 0.1,
+   "lowFoil": 0.1,
+   "trendFoil": 0.18
+  },
+  "tcg": {
+   "usdFoil": 0.49
+  }
+ },
+ "sup-opp-rad-r01b": {
+  "cm": {
+   "avgFoil": 3.33,
+   "eurFoil": 3.33,
+   "low": 1.5,
+   "lowFoil": 1.5,
+   "trendFoil": 2.28
+  }
+ },
+ "sup-opp-rad-r02b": {
+  "cm": {
+   "avgFoil": 3.24,
+   "eurFoil": 3.24,
+   "low": 1.5,
+   "lowFoil": 1.5,
+   "trendFoil": 2.1
+  }
+ },
+ "sup-opp-rad-r03b": {
+  "cm": {
+   "avgFoil": 3.4,
+   "eurFoil": 3.4,
+   "low": 1.95,
+   "lowFoil": 1.95,
+   "trendFoil": 2.73
+  }
+ },
+ "sup-opp-rad-r04b": {
+  "cm": {
+   "avgFoil": 3.07,
+   "eurFoil": 3.07,
+   "low": 0.55,
+   "lowFoil": 0.55,
+   "trendFoil": 1.82
+  }
+ },
+ "sup-opp-rad-r05b": {
+  "cm": {
+   "avgFoil": 3.8,
+   "eurFoil": 3.8,
+   "low": 1.9,
+   "lowFoil": 1.9,
+   "trendFoil": 2.64
+  }
+ },
+ "sup-opp-rad-r06b": {
+  "cm": {
+   "avgFoil": 2.99,
+   "eurFoil": 2.99,
+   "low": 1.5,
+   "lowFoil": 1.5,
+   "trendFoil": 2.23
+  }
+ },
  "sup-opp-sfd-rune-r01b": {
   "cm": {
    "avg1": 6.23,
@@ -24288,31 +24768,103 @@
   }
  },
  "sup-opp-ven-002": {
+  "cm": {
+   "avg1": 0.33,
+   "avg30": 0.21,
+   "avg7": 0.18,
+   "avgFoil": 0.1,
+   "eur": 0.21,
+   "eurFoil": 0.1,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trend": 0.06,
+   "trendFoil": 0.08
+  },
   "tcg": {
    "usdFoil": 0.23
   }
  },
  "sup-opp-ven-004": {
+  "cm": {
+   "avg1": 0.05,
+   "avg30": 0.44,
+   "avg7": 0.44,
+   "avgFoil": 0.11,
+   "eur": 0.44,
+   "eurFoil": 0.11,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trend": 0.02,
+   "trendFoil": 0.09
+  },
   "tcg": {
    "usdFoil": 0.15
   }
  },
  "sup-opp-ven-013": {
+  "cm": {
+   "avg1": 0.17,
+   "avg30": 0.45,
+   "avg7": 0.45,
+   "avgFoil": 0.13,
+   "eur": 0.45,
+   "eurFoil": 0.13,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trend": 0.02,
+   "trendFoil": 0.16
+  },
   "tcg": {
    "usdFoil": 0.28
   }
  },
  "sup-opp-ven-026": {
+  "cm": {
+   "avg1": 0.17,
+   "avg30": 0.36,
+   "avg7": 0.36,
+   "avgFoil": 0.18,
+   "eur": 0.36,
+   "eurFoil": 0.18,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trend": 0.07,
+   "trendFoil": 0.18
+  },
   "tcg": {
    "usdFoil": 0.18
   }
  },
  "sup-opp-ven-029": {
+  "cm": {
+   "avg1": 0.9,
+   "avg30": 0.84,
+   "avg7": 0.84,
+   "avgFoil": 0.33,
+   "eur": 0.84,
+   "eurFoil": 0.33,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trend": 0.17,
+   "trendFoil": 0.21
+  },
   "tcg": {
    "usdFoil": 0.37
   }
  },
  "sup-opp-ven-037": {
+  "cm": {
+   "avg1": 0.62,
+   "avg30": 0.78,
+   "avg7": 0.74,
+   "avgFoil": 0.34,
+   "eur": 0.78,
+   "eurFoil": 0.34,
+   "low": 0.04,
+   "lowFoil": 0.04,
+   "trend": 0.55,
+   "trendFoil": 0.25
+  },
   "tcg": {
    "usdFoil": 0.47
   }
@@ -24323,66 +24875,222 @@
   }
  },
  "sup-opp-ven-048": {
+  "cm": {
+   "avg1": 0.32,
+   "avg30": 0.45,
+   "avg7": 0.45,
+   "avgFoil": 0.22,
+   "eur": 0.45,
+   "eurFoil": 0.22,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trend": 0.09,
+   "trendFoil": 0.17
+  },
   "tcg": {
    "usdFoil": 0.29
   }
  },
  "sup-opp-ven-050": {
+  "cm": {
+   "avg1": 0.14,
+   "avg30": 0.23,
+   "avg7": 0.23,
+   "avgFoil": 0.13,
+   "eur": 0.23,
+   "eurFoil": 0.13,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trend": 0.04,
+   "trendFoil": 0.13
+  },
   "tcg": {
    "usdFoil": 0.21
   }
  },
  "sup-opp-ven-058": {
+  "cm": {
+   "avg1": 0.63,
+   "avg30": 1.09,
+   "avg7": 1.19,
+   "avgFoil": 0.57,
+   "eur": 1.09,
+   "eurFoil": 0.57,
+   "low": 0.05,
+   "lowFoil": 0.05,
+   "trend": 1.25,
+   "trendFoil": 0.35
+  },
   "tcg": {
    "usdFoil": 1.15
   }
  },
  "sup-opp-ven-069b": {
+  "cm": {
+   "avg1": 239.99,
+   "avg30": 239.99,
+   "avg7": 239.99,
+   "avgFoil": 64.96,
+   "eur": 239.99,
+   "eurFoil": 64.96,
+   "low": 53,
+   "lowFoil": 53,
+   "trend": 239.99,
+   "trendFoil": 54.2
+  },
   "tcg": {
    "usdFoil": 62.59
   }
  },
  "sup-opp-ven-071": {
+  "cm": {
+   "avg1": 0.28,
+   "avg30": 0.24,
+   "avg7": 0.24,
+   "avgFoil": 0.14,
+   "eur": 0.24,
+   "eurFoil": 0.14,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trend": 0.03,
+   "trendFoil": 0.11
+  },
   "tcg": {
    "usdFoil": 0.17
   }
  },
  "sup-opp-ven-076": {
+  "cm": {
+   "avg1": 0.5,
+   "avg30": 0.4,
+   "avg7": 0.4,
+   "avgFoil": 0.14,
+   "eur": 0.4,
+   "eurFoil": 0.14,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trend": 0.34,
+   "trendFoil": 0.11
+  },
   "tcg": {
    "usdFoil": 0.23
   }
  },
  "sup-opp-ven-082": {
+  "cm": {
+   "avg1": 0.7,
+   "avg30": 0.73,
+   "avg7": 0.73,
+   "avgFoil": 0.18,
+   "eur": 0.73,
+   "eurFoil": 0.18,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trend": 0.49,
+   "trendFoil": 0.13
+  },
   "tcg": {
    "usdFoil": 0.18
   }
  },
  "sup-opp-ven-097": {
+  "cm": {
+   "avg1": 2.1,
+   "avg30": 1.57,
+   "avg7": 1.57,
+   "avgFoil": 0.66,
+   "eur": 1.57,
+   "eurFoil": 0.66,
+   "low": 0.3,
+   "lowFoil": 0.3,
+   "trend": 2,
+   "trendFoil": 0.41
+  },
   "tcg": {
    "usdFoil": 3.13
   }
  },
  "sup-opp-ven-099": {
+  "cm": {
+   "avg1": 0.9,
+   "avg30": 0.59,
+   "avg7": 0.52,
+   "avgFoil": 0.33,
+   "eur": 0.59,
+   "eurFoil": 0.33,
+   "low": 0.03,
+   "lowFoil": 0.03,
+   "trend": 0.51,
+   "trendFoil": 0.25
+  },
   "tcg": {
    "usdFoil": 0.58
   }
  },
  "sup-opp-ven-101": {
+  "cm": {
+   "avg1": 0.5,
+   "avg30": 0.89,
+   "avg7": 0.72,
+   "avgFoil": 0.27,
+   "eur": 0.89,
+   "eurFoil": 0.27,
+   "low": 0.04,
+   "lowFoil": 0.04,
+   "trend": 0.49,
+   "trendFoil": 0.18
+  },
   "tcg": {
    "usdFoil": 0.25
   }
  },
  "sup-opp-ven-118": {
+  "cm": {
+   "avg1": 0.18,
+   "avg30": 0.42,
+   "avg7": 0.42,
+   "avgFoil": 0.15,
+   "eur": 0.42,
+   "eurFoil": 0.15,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trend": 0.02,
+   "trendFoil": 0.14
+  },
   "tcg": {
    "usdFoil": 0.14
   }
  },
  "sup-opp-ven-123": {
+  "cm": {
+   "avg1": 0.1,
+   "avg30": 0.47,
+   "avg7": 0.47,
+   "avgFoil": 0.16,
+   "eur": 0.47,
+   "eurFoil": 0.16,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trend": 0.02,
+   "trendFoil": 0.11
+  },
   "tcg": {
    "usdFoil": 0.15
   }
  },
  "sup-opp-ven-125": {
+  "cm": {
+   "avg1": 0.16,
+   "avg30": 0.24,
+   "avg7": 0.24,
+   "avgFoil": 0.17,
+   "eur": 0.24,
+   "eurFoil": 0.17,
+   "low": 0.02,
+   "lowFoil": 0.02,
+   "trend": 0.03,
+   "trendFoil": 0.18
+  },
   "tcg": {
    "usdFoil": 0.2
   }
@@ -29046,6 +29754,7 @@
  },
  "sup-ven-196s": {
   "cm": {
+   "eurFoil": 418.32,
    "low": 240,
    "lowFoil": 240,
    "trendFoil": 266.62
