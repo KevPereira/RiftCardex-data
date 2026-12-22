@@ -13,8 +13,8 @@
                        24698,
                        24819
                    ],
-    "count":  1668,
-    "cotables":  1664,
+    "count":  1675,
+    "cotables":  1670,
     "cards":  [
                   {
                       "id":  "6a517603ad64d2d80a4f0372",
@@ -10023,6 +10023,48 @@
                       "cm":  "917665",
                       "tcg":  "724663",
                       "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-rad-t01",
+                      "cm":  "917614",
+                      "tcg":  null,
+                      "conf":  "CERTAIN"
+                  },
+                  {
+                      "id":  "sup-rad-t02",
+                      "cm":  "917491",
+                      "tcg":  null,
+                      "conf":  "CERTAIN"
+                  },
+                  {
+                      "id":  "sup-rad-t03",
+                      "cm":  "917616",
+                      "tcg":  null,
+                      "conf":  "CERTAIN"
+                  },
+                  {
+                      "id":  "sup-rad-t04",
+                      "cm":  "917615",
+                      "tcg":  null,
+                      "conf":  "CERTAIN"
+                  },
+                  {
+                      "id":  "sup-rad-t05",
+                      "cm":  null,
+                      "tcg":  null,
+                      "conf":  "ABSENT"
+                  },
+                  {
+                      "id":  "sup-rad-t06",
+                      "cm":  "917492",
+                      "tcg":  null,
+                      "conf":  "CERTAIN"
+                  },
+                  {
+                      "id":  "sup-rad-t07",
+                      "cm":  "917617",
+                      "tcg":  null,
+                      "conf":  "CERTAIN"
                   }
               ]
 }
