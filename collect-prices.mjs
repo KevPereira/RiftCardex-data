@@ -146,7 +146,11 @@ async function main() {
         // Garde anti-trend-fantome : le prix de reference est une colonne A VOLUME (avg), jamais trend/low seul.
         const eur = o.avg ?? o.avg30 ?? o.avg7 ?? o.avg1 ?? null;
         if (eur !== null) o.eur = eur;
-        if (o.avgFoil !== undefined) o.eurFoil = o.avgFoil;
+        // Meme repli que la colonne standard. Sans lui, une carte foil qui se vend trop
+        // rarement pour avoir une moyenne generale s affichait SANS prix (Baron Nashor
+        // Ultimate, signale par KP le 2026-12-22) alors que ses moyennes glissantes existent.
+        const eurFoil = o.avgFoil ?? num(pg['avg30-foil']) ?? num(pg['avg7-foil']) ?? num(pg['avg1-foil']);
+        if (eurFoil !== null) o.eurFoil = eurFoil;
         if (Object.keys(o).length) entry.cm = o;
       }
     }

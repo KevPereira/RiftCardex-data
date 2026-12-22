@@ -13,8 +13,8 @@
                        24698,
                        24819
                    ],
-    "count":  1675,
-    "cotables":  1670,
+    "count":  1706,
+    "cotables":  1701,
     "cards":  [
                   {
                       "id":  "6a517603ad64d2d80a4f0372",
@@ -72,21 +72,21 @@
                   },
                   {
                       "id":  "69bc5bd5d308c64675ca87d0",
-                      "cm":  null,
+                      "cm":  "847455",
                       "tcg":  "653053",
-                      "conf":  "DESACCORD"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bd7d308c64675ca8800",
-                      "cm":  null,
+                      "cm":  "847507",
                       "tcg":  "653101",
-                      "conf":  "DESACCORD"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bd7d308c64675ca8801",
-                      "cm":  null,
+                      "cm":  "847508",
                       "tcg":  "653102",
-                      "conf":  "DESACCORD"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bd3d308c64675ca87b3",
@@ -1326,21 +1326,21 @@
                   },
                   {
                       "id":  "69bc5bd8d308c64675ca8812",
-                      "cm":  null,
+                      "cm":  "847471",
                       "tcg":  "660169",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bd8d308c64675ca8813",
-                      "cm":  null,
+                      "cm":  "847472",
                       "tcg":  "660170",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bd8d308c64675ca8814",
-                      "cm":  null,
+                      "cm":  "847473",
                       "tcg":  "660171",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bcad308c64675ca86f9",
@@ -1602,9 +1602,9 @@
                   },
                   {
                       "id":  "69bc5bd8d308c64675ca8815",
-                      "cm":  null,
+                      "cm":  "847474",
                       "tcg":  "662994",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bccd308c64675ca871e",
@@ -2310,9 +2310,9 @@
                   },
                   {
                       "id":  "69bc5bf2d308c64675ca8a02",
-                      "cm":  null,
+                      "cm":  "874129",
                       "tcg":  "680247",
-                      "conf":  "AMBIGU"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bf2d308c64675ca89fd",
@@ -2364,9 +2364,9 @@
                   },
                   {
                       "id":  "sup-opp-ven-002",
-                      "cm":  null,
+                      "cm":  "898205",
                       "tcg":  "709727",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bf2d308c64675ca8a0a",
@@ -2460,9 +2460,9 @@
                   },
                   {
                       "id":  "sup-opp-ven-048",
-                      "cm":  null,
+                      "cm":  "898206",
                       "tcg":  "709733",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bf0d308c64675ca89e2",
@@ -2544,9 +2544,9 @@
                   },
                   {
                       "id":  "sup-opp-ven-004",
-                      "cm":  null,
+                      "cm":  "898203",
                       "tcg":  "709728",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "sup-opp-v-139-t-221",
@@ -2580,9 +2580,9 @@
                   },
                   {
                       "id":  "sup-opp-ven-026",
-                      "cm":  null,
+                      "cm":  "898208",
                       "tcg":  "709730",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bf2d308c64675ca8a07",
@@ -2604,9 +2604,9 @@
                   },
                   {
                       "id":  "sup-opp-ven-071",
-                      "cm":  null,
+                      "cm":  "898199",
                       "tcg":  "709736",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bf3d308c64675ca8a12",
@@ -2640,9 +2640,9 @@
                   },
                   {
                       "id":  "69bc5bf2d308c64675ca8a08",
-                      "cm":  null,
+                      "cm":  "874135",
                       "tcg":  "680266",
-                      "conf":  "AMBIGU"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bf2d308c64675ca8a00",
@@ -2664,9 +2664,9 @@
                   },
                   {
                       "id":  "sup-opp-ven-050",
-                      "cm":  null,
+                      "cm":  "898193",
                       "tcg":  "709734",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "sup-opp-v-051-t-221",
@@ -2682,9 +2682,9 @@
                   },
                   {
                       "id":  "sup-opp-ven-101",
-                      "cm":  null,
+                      "cm":  "898195",
                       "tcg":  "709741",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "6a517602ad64d2d80a4f035e",
@@ -2706,15 +2706,15 @@
                   },
                   {
                       "id":  "sup-opp-ven-118",
-                      "cm":  null,
+                      "cm":  "898202",
                       "tcg":  "709742",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "sup-opp-ven-125",
-                      "cm":  null,
+                      "cm":  "898197",
                       "tcg":  "709744",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "6a517602ad64d2d80a4f035d",
@@ -2898,9 +2898,9 @@
                   },
                   {
                       "id":  "69bc5bf2d308c64675ca8a06",
-                      "cm":  null,
+                      "cm":  "874133",
                       "tcg":  "680262",
-                      "conf":  "AMBIGU"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bf2d308c64675ca89ff",
@@ -2922,9 +2922,9 @@
                   },
                   {
                       "id":  "69bc5bf2d308c64675ca8a04",
-                      "cm":  null,
+                      "cm":  "874131",
                       "tcg":  "680257",
-                      "conf":  "AMBIGU"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bf2d308c64675ca89fe",
@@ -2940,9 +2940,9 @@
                   },
                   {
                       "id":  "sup-opp-ven-069b",
-                      "cm":  null,
+                      "cm":  "898211",
                       "tcg":  "709987",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bf0d308c64675ca89d7",
@@ -3012,9 +3012,9 @@
                   },
                   {
                       "id":  "sup-opp-ven-029",
-                      "cm":  null,
+                      "cm":  "898196",
                       "tcg":  "709731",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bf0d308c64675ca89d9",
@@ -3048,9 +3048,9 @@
                   },
                   {
                       "id":  "sup-opp-ven-058",
-                      "cm":  null,
+                      "cm":  "898198",
                       "tcg":  "709735",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "6a517603ad64d2d80a4f036b",
@@ -3078,9 +3078,9 @@
                   },
                   {
                       "id":  "sup-opp-ven-082",
-                      "cm":  null,
+                      "cm":  "898201",
                       "tcg":  "709738",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "sup-opp-v-185-m-219",
@@ -3138,9 +3138,9 @@
                   },
                   {
                       "id":  "sup-opp-ven-076",
-                      "cm":  null,
+                      "cm":  "898204",
                       "tcg":  "709737",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bf1d308c64675ca89e7",
@@ -3192,9 +3192,9 @@
                   },
                   {
                       "id":  "sup-opp-ven-013",
-                      "cm":  null,
+                      "cm":  "898207",
                       "tcg":  "709729",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "6a517602ad64d2d80a4f0361",
@@ -3210,9 +3210,9 @@
                   },
                   {
                       "id":  "sup-opp-ven-123",
-                      "cm":  null,
+                      "cm":  "901254",
                       "tcg":  "709743",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "6a517602ad64d2d80a4f0362",
@@ -3222,9 +3222,9 @@
                   },
                   {
                       "id":  "sup-opp-ven-097",
-                      "cm":  null,
+                      "cm":  "898210",
                       "tcg":  "709739",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bf0d308c64675ca89dd",
@@ -3264,9 +3264,9 @@
                   },
                   {
                       "id":  "69bc5bf0d308c64675ca89d6",
-                      "cm":  null,
+                      "cm":  "856102",
                       "tcg":  "662898",
-                      "conf":  "AMBIGU"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bf2d308c64675ca89f9",
@@ -3288,15 +3288,15 @@
                   },
                   {
                       "id":  "sup-opp-ven-037",
-                      "cm":  null,
+                      "cm":  "898194",
                       "tcg":  "709732",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "sup-opp-ven-099",
-                      "cm":  null,
+                      "cm":  "898209",
                       "tcg":  "709740",
-                      "conf":  "ABSENT"
+                      "conf":  "MANUEL"
                   },
                   {
                       "id":  "69bc5bf3d308c64675ca8a1b",
@@ -10065,6 +10065,192 @@
                       "cm":  "917617",
                       "tcg":  null,
                       "conf":  "CERTAIN"
+                  },
+                  {
+                      "id":  "sup-opp-rad-002",
+                      "cm":  "917623",
+                      "tcg":  "726159",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-008",
+                      "cm":  "917624",
+                      "tcg":  "726160",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-014",
+                      "cm":  "917625",
+                      "tcg":  "726161",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-019",
+                      "cm":  "917626",
+                      "tcg":  "726162",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-027",
+                      "cm":  "917627",
+                      "tcg":  "726163",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-029",
+                      "cm":  "917628",
+                      "tcg":  "726164",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-037",
+                      "cm":  "917629",
+                      "tcg":  "726165",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-041",
+                      "cm":  "917630",
+                      "tcg":  "726166",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-048",
+                      "cm":  "917631",
+                      "tcg":  "726167",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-054",
+                      "cm":  "917632",
+                      "tcg":  "726169",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-055",
+                      "cm":  "917633",
+                      "tcg":  "726179",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-066",
+                      "cm":  "917634",
+                      "tcg":  "726180",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-070",
+                      "cm":  "917635",
+                      "tcg":  "726181",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-076",
+                      "cm":  "917636",
+                      "tcg":  "726183",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-083",
+                      "cm":  "917637",
+                      "tcg":  "726184",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-087",
+                      "cm":  "917638",
+                      "tcg":  "726186",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-094",
+                      "cm":  "917639",
+                      "tcg":  "726187",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-096",
+                      "cm":  "917640",
+                      "tcg":  "726188",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-105",
+                      "cm":  "917641",
+                      "tcg":  "726189",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-107",
+                      "cm":  "917642",
+                      "tcg":  "726190",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-110a",
+                      "cm":  "917607",
+                      "tcg":  "726827",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-119",
+                      "cm":  "917643",
+                      "tcg":  "726191",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-122",
+                      "cm":  "917644",
+                      "tcg":  "726192",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-127",
+                      "cm":  "917645",
+                      "tcg":  "726193",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-130",
+                      "cm":  "917646",
+                      "tcg":  "726194",
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-r01b",
+                      "cm":  "917608",
+                      "tcg":  null,
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-r02b",
+                      "cm":  "917609",
+                      "tcg":  null,
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-r03b",
+                      "cm":  "917610",
+                      "tcg":  null,
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-r04b",
+                      "cm":  "917611",
+                      "tcg":  null,
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-r05b",
+                      "cm":  "917612",
+                      "tcg":  null,
+                      "conf":  "MANUEL"
+                  },
+                  {
+                      "id":  "sup-opp-rad-r06b",
+                      "cm":  "917613",
+                      "tcg":  null,
+                      "conf":  "MANUEL"
                   }
               ]
 }
