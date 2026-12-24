@@ -90,7 +90,9 @@ async function getJson(url, retries = 4) {
   for (let i = 0; ; i++) {
     try {
       const r = await fetch(url, { headers: { 'User-Agent': UA } });
-      if (r.status === 429 || r.status >= 500) {
+      // 403 : le defi Cloudflare que Riftcodex oppose aux machines de GitHub depuis
+      // novembre 2026. C'est leur porte, pas un bogue d'ici.
+      if (r.status === 403 || r.status === 429 || r.status >= 500) {
         const e = new Error(`${r.status} sur ${url}`);
         e.amont = true;
         throw e;

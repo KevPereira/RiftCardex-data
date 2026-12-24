@@ -64,12 +64,26 @@ jobs:
                 owner: context.repo.owner,
                 repo: context.repo.repo,
                 title: 'Prix : des cartes du catalogue ne sont pas cotees',
-                body: corps,
+                // Sans mention, l'issue n'envoie aucun mail et le job reste vert.
+                body: `@KevPereira\n\n${corps}`,
                 labels: ['couverture-prix'],
               });
             }
         env:
           ECART_CORPS: ${{ steps.collecte.outputs.ecart_corps }}
+
+      - name: Refermer l'alerte de couverture
+        if: steps.collecte.outputs.ecart_resorbe == '1'
+        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const ouvertes = await github.rest.issues.listForRepo({ owner, repo, state: 'open', labels: 'couverture-prix' });
+            for (const { number } of ouvertes.data) {
+              await github.rest.issues.createComment({ owner, repo, issue_number: number, body: 'Toutes les cartes du catalogue ont de nouveau leur place dans la table de prix.' });
+              await github.rest.issues.update({ owner, repo, issue_number: number, state: 'closed' });
+            }
+
       - name: Commit si les prix ont bouge
         run: |
           git config user.name "riftcardex-bot"

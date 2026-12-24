@@ -225,6 +225,11 @@ async function main() {
     }
   }
 
+  // Mesure AUJOURD'HUI a zero (jamais une valeur reportee) : l'alerte peut se refermer.
+  if (ecart && ecart.horsTable === 0 && process.env.GITHUB_OUTPUT) {
+    appendFileSync(process.env.GITHUB_OUTPUT, 'ecart_resorbe=1\n');
+  }
+
   // L horodatage pilote le RE-TELECHARGEMENT cote app (~376 Ko). Un ecart qui bouge est une
   // info de supervision, pas une donnee client : on reecrit le manifeste pour garder la
   // reference du prochain run, mais sans faire retelecharger le monde entier pour rien.
